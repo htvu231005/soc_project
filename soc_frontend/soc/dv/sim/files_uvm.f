@@ -1,0 +1,10 @@
++incdir+soc/dv
+soc/dv/if/clk_rst_if.sv
+soc/dv/if/axil_if.sv
+soc/dv/if/apb_if.sv
+soc/dv/if/uart_if.sv
+soc/dv/if/gpio_if.sv
+soc/dv/pkg/soc_pkg.sv
+soc/dv/sva/axil_sva.sv
+soc/dv/sva/soc_bind.sv
+soc/dv/tb/tb_top.sv

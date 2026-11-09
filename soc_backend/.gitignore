@@ -1,0 +1,30 @@
+# Ignore runtime temporary files and EDA tool logs
+work_syn/*
+!work_syn/.gitkeep
+work_pnr/*
+!work_pnr/.gitkeep
+sim/*
+!sim/.gitkeep
+formal/*
+!formal/.gitkeep
+
+# Cadence & Synopsys temporary files
+*.log
+*.cmd
+*.vcd
+*.fsdb
+*.shm/
+*.dsn
+*.key
+.simvision/
+INCA_libs/
+novas.*
+*.enc
+*.enc.dat
+
+# Preserve final baseline LEC evidence
+!outputs/synthesis/baseline_candidate_1794208321_98988/conformal_baseline.log
+!outputs/synthesis/baseline_candidate_1794208321_98988/conformal_console.log
+
+# Keep interrupted-run archives outside Git
+outputs/synthesis/baseline_candidate_1794208321_98988/interrupted_*/

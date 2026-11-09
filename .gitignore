@@ -1,0 +1,16 @@
+
+# Generated simulation and EDA data
+soc_backend/work_syn/
+soc_backend/work_pnr/
+soc_backend/outputs/checkpoints/
+soc_frontend/work/
+**/build/
+**/__pycache__/
+*.vcd
+*.fsdb
+*.wlf
+*.shm/
+
+# Generated Xilinx simulator cache
+soc_frontend/xelab.pb
+soc_frontend/xvlog.pb

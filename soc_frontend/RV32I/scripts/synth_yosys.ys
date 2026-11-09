@@ -1,0 +1,10 @@
+# Optional technology-independent structural synthesis; run from repository root.
+# yosys -l build/yosys.log scripts/synth_yosys.ys
+read_verilog -Irtl rtl/rv32i_alu.v rtl/rv32i_regfile.v rtl/rv32i_decode.v rtl/rv32i_fetch.v rtl/rv32i_core.v
+hierarchy -check -top rv32i_core
+synth -top rv32i_core
+check -assert
+select -assert-none t:$dlatch t:$_DLATCH_P_ t:$_DLATCH_N_
+stat
+write_verilog -noattr build/rv32i_core_generic.v
+write_json build/rv32i_core_generic.json

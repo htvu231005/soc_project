@@ -1,0 +1,248 @@
+library (sram_2k_macro_lib) {
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  pulling_resistance_unit : "1kohm";
+  leakage_power_unit : "1nW";
+  capacitive_load_unit (1, pf);
+
+  nom_process : 1.0;
+  nom_temperature : 25.0;
+  nom_voltage : 1.0;
+  voltage_map (VDD, 1.0);
+  voltage_map (VSS, 0.0);
+
+  /* Ngưỡng điện áp & Slew tiêu chuẩn GPDK 45nm */
+  input_threshold_pct_fall : 50;
+  input_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  slew_derate_from_library : 0.5;
+  slew_lower_threshold_pct_fall : 30;
+  slew_lower_threshold_pct_rise : 30;
+  slew_upper_threshold_pct_fall : 70;
+  slew_upper_threshold_pct_rise : 70;
+
+  default_max_transition : 0.28;
+  default_max_capacitance : 0.25;
+
+  /* NLDM Lookup Table Templates (tối thiểu 2 điểm để nội suy, triệt tiêu cảnh báo TECHLIB-1177) */
+  lu_table_template (timing_2x1) {
+    variable_1 : total_output_net_capacitance;
+    index_1 ("0.001, 0.25");
+  }
+
+  lu_table_template (constraint_2x1) {
+    variable_1 : related_pin_transition;
+    index_1 ("0.01, 0.28");
+  }
+
+  power_lut_template (power_2x1) {
+    variable_1 : input_transition_time;
+    index_1 ("0.01, 0.28");
+  }
+
+  type (addr_bus_type) {
+    base_type : array;
+    data_type : bit;
+    bit_width : 10;
+    bit_from : 9;
+    bit_to : 0;
+    downto : true;
+  }
+
+  type (data_bus_type) {
+    base_type : array;
+    data_type : bit;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0;
+    downto : true;
+  }
+
+  cell (sram_2k_macro) {
+    area : 8000.0;
+    is_macro_cell : true;
+    
+    /* 1. MÔ HÌNH CÔNG SUẤT TĨNH (LEAKAGE POWER CHUẨN 45nm) */
+    cell_leakage_power : 8500.0; /* 8.5 uW khi Active */
+
+    leakage_power () {
+      value : 1200.0; /* 1.2 uW khi Standby (CEN = 1) */
+      when : "CEN";
+      related_pg_pin : VDD;
+    }
+
+    leakage_power () {
+      value : 8500.0; /* 8.5 uW khi Active (CEN = 0) */
+      when : "!CEN";
+      related_pg_pin : VDD;
+    }
+
+    /* 2. KHAI BÁO CHÂN NGUỒN LIÊN KẾT */
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+
+    /* 3. CHÂN XUNG NHỊP (CLOCK) & CÔNG SUẤT ĐỘNG */
+    pin (CLK) {
+      direction : input;
+      capacitance : 0.02;
+      max_transition : 0.20;
+      clock : true;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+
+      /* Công suất động khi ĐỌC: ~2.2 mW @ 100MHz (22 pJ/cycle) */
+      internal_power () {
+        when : "!CEN & WEN";
+        rise_power (power_2x1) {
+          values ("0.022, 0.022");
+        }
+        fall_power (power_2x1) {
+          values ("0.022, 0.022");
+        }
+      }
+
+      /* Công suất động khi GHI: ~2.8 mW @ 100MHz (28 pJ/cycle) */
+      internal_power () {
+        when : "!CEN & !WEN";
+        rise_power (power_2x1) {
+          values ("0.028, 0.028");
+        }
+        fall_power (power_2x1) {
+          values ("0.028, 0.028");
+        }
+      }
+
+      /* Công suất động khi NGHỈ (Standby Clocking): ~0.05 mW */
+      internal_power () {
+        when : "CEN";
+        rise_power (power_2x1) {
+          values ("0.0005, 0.0005");
+        }
+        fall_power (power_2x1) {
+          values ("0.0005, 0.0005");
+        }
+      }
+
+      /* Ràng buộc độ rộng xung Clock tối thiểu (Min Pulse Width: 0.45ns -> Fmax ~ 1GHz) */
+      timing () {
+        timing_type : min_pulse_width;
+        related_pin : "CLK";
+        rise_constraint (constraint_2x1) { values ("0.45, 0.45"); }
+        fall_constraint (constraint_2x1) { values ("0.45, 0.45"); }
+      }
+    }
+
+    /* 4. CHÂN ĐIỀU KHIỂN & ĐỊA CHỈ (CONTROL & ADDRESS PINS) */
+    pin (CEN) {
+      direction : input;
+      capacitance : 0.01;
+      max_transition : 0.25;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+      timing () {
+        related_pin : "CLK";
+        timing_type : setup_rising;
+        rise_constraint (constraint_2x1) { values ("0.40, 0.40"); }
+        fall_constraint (constraint_2x1) { values ("0.40, 0.40"); }
+      }
+      timing () {
+        related_pin : "CLK";
+        timing_type : hold_rising;
+        rise_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+        fall_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+      }
+    }
+
+    pin (WEN) {
+      direction : input;
+      capacitance : 0.01;
+      max_transition : 0.25;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+      timing () {
+        related_pin : "CLK";
+        timing_type : setup_rising;
+        rise_constraint (constraint_2x1) { values ("0.40, 0.40"); }
+        fall_constraint (constraint_2x1) { values ("0.40, 0.40"); }
+      }
+      timing () {
+        related_pin : "CLK";
+        timing_type : hold_rising;
+        rise_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+        fall_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+      }
+    }
+
+    bus (A) {
+      bus_type : addr_bus_type;
+      direction : input;
+      capacitance : 0.01;
+      max_transition : 0.25;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+      timing () {
+        related_pin : "CLK";
+        timing_type : setup_rising;
+        rise_constraint (constraint_2x1) { values ("0.35, 0.35"); }
+        fall_constraint (constraint_2x1) { values ("0.35, 0.35"); }
+      }
+      timing () {
+        related_pin : "CLK";
+        timing_type : hold_rising;
+        rise_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+        fall_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+      }
+    }
+
+    bus (D) {
+      bus_type : data_bus_type;
+      direction : input;
+      capacitance : 0.01;
+      max_transition : 0.25;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+      timing () {
+        related_pin : "CLK";
+        timing_type : setup_rising;
+        rise_constraint (constraint_2x1) { values ("0.30, 0.30"); }
+        fall_constraint (constraint_2x1) { values ("0.30, 0.30"); }
+      }
+      timing () {
+        related_pin : "CLK";
+        timing_type : hold_rising;
+        rise_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+        fall_constraint (constraint_2x1) { values ("0.20, 0.20"); }
+      }
+    }
+
+    /* 5. BUS DỮ LIỆU ĐỌC RA (DATA OUTPUT BUS Q) */
+    bus (Q) {
+      bus_type : data_bus_type;
+      direction : output;
+      capacitance : 0.02;
+      max_capacitance : 0.25;
+      max_transition : 0.28;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+      timing () {
+        related_pin : "CLK";
+        timing_type : rising_edge;
+        timing_sense : non_unate;
+        cell_rise (timing_2x1) { values ("1.20, 1.20"); }
+        cell_fall (timing_2x1) { values ("1.20, 1.20"); }
+        rise_transition (timing_2x1) { values ("0.10, 0.10"); }
+        fall_transition (timing_2x1) { values ("0.10, 0.10"); }
+      }
+    }
+  }
+}

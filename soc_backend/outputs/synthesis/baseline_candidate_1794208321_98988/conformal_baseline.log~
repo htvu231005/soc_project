@@ -1,0 +1,247 @@
+                          CONFORMAL (R)
+                   Version 24.10-s300 (06-Dec-2024) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2024. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 702 days old. You can download the latest version from http://downloads.cadence.com.
+
+0
+// Command: usage -auto -elapse
+CPU time     : 0.30    seconds
+Elapse time  : 17      seconds
+Memory usage : 47.02   M bytes
+0
+// Command: set_verification_information fv_map_soc_top_baselinev_db
+// Note: Verification information fv_map_soc_top_baselinev_db does not exist. New directory created.
+// Verification information is set to /home/s23521798/soc_project/soc_backend/work_syn/fv_map_soc_top_baselinev_db.
+0
+// Command: read_implementation_information fv/soc_top -golden fv_map -revised soc_top_baselinev
+// Reading implementation information from fv/soc_top ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+// Note: Implementation information 'soc_top_baselinev.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                          5644
+       Sequential optimization                             0
+        Sequential duplication                             0
+         Boundary optimization                            21
+            Synthesis equation                            45
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+// Command: set_parallel_option -threads 1 -norelease_license
+// Number of threads is set to 1,1.
+0
+// Command: set_compare_options -threads 1
+Set computing threads of compare to 1,1.
+0
+// Command: set env(RC_VERSION)     "21.10-p002_1"
+21.10-p002_1
+// Command: set env(CDN_SYNTH_ROOT) "/home/eda/cadence/GENUS211/tools.lnx86"
+/home/eda/cadence/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/home/eda/cadence/GENUS211/tools.lnx86"
+/home/eda/cadence/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware"
+/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware"
+/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_notranslate_modules -library -both sram_2k_macro
+0
+// Command: add_search_path /home/s23521798/PDK_GPDK45/lib -library -both
+0
+// Command: read_library -liberty -both /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
+// Parsing file /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib ...
+// Parsing file /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib ...
+// Warning: (RTL9.17) Cell doesn't have any output pins or all output pins are undriven (blackboxed) (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:16)
+// Note: (HRC1.2) Module/entity is not translated (blackboxed) (occurrence:1)
+// Note: Read Liberty library successfully
+0
+CPU time     : 0.58    seconds
+Elapse time  : 74      seconds
+Memory usage : 75.99   M bytes
+// Command: read_design -verilog95   -golden -lastmod -noelab fv/soc_top/fv_map.v.gz
+// Parsing file fv/soc_top/fv_map.v.gz ...
+0
+CPU time     : 0.89    seconds
+Elapse time  : 74      seconds
+Memory usage : 98.84   M bytes
+// Command: elaborate_design -golden -root {soc_top}
+// Golden root module is set to 'soc_top'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:79)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:11)
+// Warning: Total black box modules referenced in Golden = 1
+0
+CPU time     : 1.07    seconds
+Elapse time  : 75      seconds
+Memory usage : 90.56   M bytes
+// Command: read_design -verilog95   -revised -lastmod -noelab /home/s23521798/soc_project/soc_backend/outputs/synthesis/baseline_candidate_1794208321_98988/soc_top_baseline.v
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/baseline_candidate_1794208321_98988/soc_top_baseline.v ...
+0
+CPU time     : 1.46    seconds
+Elapse time  : 75      seconds
+Memory usage : 109.50  M bytes
+// Command: elaborate_design -revised -root {soc_top}
+// Revised root module is set to 'soc_top'
+// Warning: (RTL2.13) Undriven pin is detected (occurrence:69)
+// Warning: (RTL14) Signal has input but it has no output (occurrence:69)
+// Warning: Total black box modules referenced in Revised = 1
+// Warning: There are 69 undriven nets in Revised
+// Warning: There are 69 undriven pins in Revised
+0
+CPU time     : 1.69    seconds
+Elapse time  : 75      seconds
+Memory usage : 101.43  M bytes
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules        57              12
+Library-cells      15271           15025
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              34                   34
+--------------------------------------------
+AND        *     12961                12926
+BUF                 43                   43
+DFF               2818                 2818
+INV        *      3581                 3402
+NAND       *      3814                 3750
+NOR        *      3972                 3935
+OR         *      5297                 5236
+XNOR               178                  178
+XOR               1095                 1095
+------ word-level --------------------------
+BBOX                 4                    4
+--------------------------------------------
+Total            33763                33387
+
+0
+// Command: report_black_box
+SYSTEM: (G R) sram_2k_macro
+0
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      45
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+CPU time     : 2.16    seconds
+Elapse time  : 127     seconds
+Memory usage : 104.70  M bytes
+// Command: set_analyze_option -auto -report_map
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling (auto) mapped 5636 out of 5636 DFF/DLATs
+// (F28) Converted 69 internal output port(s) to inout port(s)
+CPU time     : 4.27    seconds
+Elapse time  : 129     seconds
+Memory usage : 143.85  M bytes
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2818   4         2875    
+--------------------------------------------------------------------------------
+Revised           19     34     2818   4         2875    
+================================================================================
+CPU time     : 5.15    seconds
+Elapse time  : 130     seconds
+Memory usage : 148.80  M bytes
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2818   4         2875    
+--------------------------------------------------------------------------------
+Revised           19     34     2818   4         2875    
+================================================================================
+// Automatic setup finished.
+0
+CPU time     : 9.35    seconds
+Elapse time  : 134     seconds
+Memory usage : 149.50  M bytes
+// Command: report_unmapped_points -summary
+There is no unmapped point
+0
+// Command: report_unmapped_points -notmapped
+There is no unmapped point
+0
+// Command: add_compared_points -all
+// 2856 compared points added to compare list
+0
+// Command: compare
+Control-C received...
+Multi-threaded processing interrupted due to CTRL_C signal.                     
+
+// Process interrupted
+================================================================================
+Compared points      PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Equivalent           34     2707   4         2745    
+--------------------------------------------------------------------------------
+Not-compared         0      111    0         111     
+================================================================================
+1
+    while executing
+"compare"
+CPU time     : 14.97   seconds
+Elapse time  : 298     seconds
+Memory usage : 157.20  M bytes
+// 'dofile /home/s23521798/soc_project/soc_backend/outputs/synthesis/baseline_candidate_1794208321_98988/rtl_to_baseline_1cpu.do' is aborted at line 112
+// Warning: Error exit from dofile '/home/s23521798/soc_project/soc_backend/outputs/synthesis/baseline_candidate_1794208321_98988/rtl_to_baseline_1cpu.do' due to 'set dofile abort exit' command
