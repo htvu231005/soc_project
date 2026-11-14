@@ -14,3 +14,5 @@ soc_frontend/work/
 # Generated Xilinx simulator cache
 soc_frontend/xelab.pb
 soc_frontend/xvlog.pb
+
+soc_backend/work_syn_100mhz/

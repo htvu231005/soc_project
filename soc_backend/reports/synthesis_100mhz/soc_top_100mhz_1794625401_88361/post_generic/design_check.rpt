@@ -1,0 +1,212 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'soc_top'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'soc_top'
+
+No empty modules in design 'soc_top'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'soc_top'
+
+No unloaded port in 'soc_top'
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+No unloaded combinational element in 'soc_top'
+
+ Assigns
+ ------- 
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_add_216_59/Z[2]' in module add_unsigned_2382
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_add_216_59/Z[1]' in module add_unsigned_2382
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_add_216_59/Z[0]' in module add_unsigned_2382
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_alu_sra_16_44/Z[31]' in module arith_shift_right_vlog_signed
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_lt_111_51_Y_u_cpu_gte_112_51/GT' in module gt_leq_signed_3842
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_lt_113_42_Y_u_cpu_gte_114_42/GT' in module gt_leq_unsigned_774_3843
+Encountered an assign statement at hport 'hport:soc_top/inc_u_fabric_u_timer_add_44_36/Z[0]' in module increment_unsigned_5553_5997
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[7]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[6]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[5]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[4]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[3]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[2]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[1]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/a_out[0]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[7]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[6]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[5]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[4]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[3]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[2]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[1]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/b_out[0]' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/valid_out' in module pe
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[7]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[6]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[5]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[4]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[3]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[2]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[1]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/a_out[0]' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/valid_out' in module pe_1895
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[7]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[6]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[5]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[4]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[3]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[2]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[1]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/a_out[0]' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/valid_out' in module pe_1899
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[7]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[6]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[5]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[4]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[3]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[2]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[1]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/b_out[0]' in module pe_1901
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[7]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[6]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[5]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[4]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[3]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[2]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[1]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/b_out[0]' in module pe_1902
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs1[4]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs1[3]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs1[2]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs1[1]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs1[0]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs2[4]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs2[3]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs2[2]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs2[1]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rs2[0]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rd[4]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rd[3]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rd[2]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rd[1]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/rd[0]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/funct3[2]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/funct3[1]' in module rv32i_decode
+Encountered an assign statement at hport 'hport:soc_top/u_cpu_decoder/funct3[0]' in module rv32i_decode
+Total number of assign statements in design 'soc_top' : 76
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+No undriven combinational pin in 'soc_top'
+
+No undriven sequential pin in 'soc_top'
+
+No undriven hierarchical pin in 'soc_top'
+
+No undriven port in 'soc_top'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'soc_top'
+
+No multidriven sequential pin in 'soc_top'
+
+No multidriven hierarchical pin in 'soc_top'
+
+No multidriven ports in 'soc_top'
+
+No multidriven unloaded nets in 'soc_top'
+
+  Constant Pin(s)
+  ----------------
+No constant combinational pin(s) in design 'soc_top'
+
+No constant sequential pin(s) in design 'soc_top'
+
+design 'soc_top' has the following constant input hierarchical pin(s)
+hpin:soc_top/inc_u_fabric_u_timer_add_44_36/CI 	 (fanout : 0)
+hpin:soc_top/u_cpu_add_216_59/A[1] 	 (fanout : 0)
+hpin:soc_top/u_cpu_add_216_59/A[0] 	 (fanout : 0)
+hpin:soc_top/u_cpu_add_216_59/B[2] 	 (fanout : 0)
+hpin:soc_top/u_cpu_add_216_59/B[1] 	 (fanout : 0)
+hpin:soc_top/u_cpu_add_216_59/B[0] 	 (fanout : 0)
+hpin:soc_top/u_cpu_fetch_add_48_40/A[1] 	 (fanout : 0)
+hpin:soc_top/u_cpu_fetch_add_48_40/A[0] 	 (fanout : 0)
+hpin:soc_top/u_cpu_fetch_add_48_40/B[2] 	 (fanout : 0)
+hpin:soc_top/u_cpu_fetch_add_48_40/B[1] 	 (fanout : 0)
+hpin:soc_top/u_cpu_fetch_add_48_40/B[0] 	 (fanout : 0)
+Total number of constant hierarchical pins in design 'soc_top' : 11
+
+No constant connected ports in design 'soc_top'
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'soc_top'
+No preserved sequential instance(s) in design 'soc_top'
+No preserved hierarchical instance(s) in design 'soc_top'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'soc_top'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+design 'soc_top' has following logical only instance(s)
+inst:soc_top/u_fabric_u_sram_g_bank[0].u_macro
+inst:soc_top/u_fabric_u_sram_g_bank[1].u_macro
+inst:soc_top/u_fabric_u_sram_g_bank[2].u_macro
+inst:soc_top/u_fabric_u_sram_g_bank[3].u_macro
+Total number of logical only instances in design 'soc_top' : 4
+
+design 'soc_top' has the following logical only libcells linked to above instance(s)
+lib_cell:default_emulate_libset_max/sram_2k_macro_lib/sram_2k_macro
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+
+No physical (LEF) cells found.
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                             0
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)                0
+Assigns                                     76
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         0
+Undriven hierarchical pin(s)                 0
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             0
+Constant Leaf Pin(s)                         0
+Constant hierarchical Pin(s)                11
+Preserved leaf instance(s)                   0
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell         0
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                     4
+
+  Done Checking the design.

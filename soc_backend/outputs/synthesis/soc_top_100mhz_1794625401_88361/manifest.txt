@@ -1,0 +1,11 @@
+Top: soc_top; period 10 ns / 100 MHz; medium/medium/medium
+Working directory (keep fv here): /home/s23521798/soc_project/soc_backend/work_syn_100mhz
+Libraries: /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
+SDC source: /home/s23521798/soc_project/soc_backend/sdc/sdc_top_100mhz.sdc
+RTL snapshot: /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_1794625401_88361/inputs/rtl
+RTL parameters are not overridden; inspect defaults in the snapshot.
+Reviewed defaults: SRAM_BANKS=4 GPIO_W=16 UART_DIV=434.
+For actual 100 MHz and 115200 baud, configure UART DIV around 868.
+IO/slew/load/margins are academic; no VCD/SAIF loaded by this script.
+Known open items: raw reset coverage; SRAM model/PVT mismatch.
+No physical synthesis or signoff claim; LEC must run separately.
