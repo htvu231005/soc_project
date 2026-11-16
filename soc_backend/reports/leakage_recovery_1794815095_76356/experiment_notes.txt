@@ -1,0 +1,5 @@
+Experiment: leakage recovery after clock gating.
+leakage_power_effort: high
+max_leakage_power: 0.0
+HVT/LVT usage has NOT been confirmed.
+Decision: keep the pre-leakage clock-gating candidate for PD validation.

@@ -1,0 +1,10 @@
+Design: soc_top; 100 MHz; medium/medium/medium; datapath extreme.
+Clock gating: enabled before elaborate; minimum bank size 4 FF.
+RTL and SDC reference: /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_1794625401_88361
+Working directory for LEC: /home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz
+Libraries: /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
+No retiming, manual ungroup, physical synthesis or Multi-Vt.
+Power uses default activity; no VCD/SAIF is loaded.
+Inherited open items: SRAM characterization/PVT mismatch and raw reset coverage.
+Inherited SDC has clock-gating setup check 0.0; review ICG timing before acceptance.
+Synthesis completion does not mean LEC or signoff PASS.

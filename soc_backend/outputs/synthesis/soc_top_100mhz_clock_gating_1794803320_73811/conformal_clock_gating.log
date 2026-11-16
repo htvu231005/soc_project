@@ -1,0 +1,2819 @@
+                          CONFORMAL (R)
+                   Version 24.10-s300 (06-Dec-2024) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2024. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 709 days old. You can download the latest version from http://downloads.cadence.com.
+
+0
+// Command: usage -auto -elapse
+CPU time     : 0.34    seconds
+Elapse time  : 2       seconds
+Memory usage : 45.22   M bytes
+0
+// Command: set_verification_information fv_map_soc_top_100mhz_clock_gatingv_db
+// Note: Verification information fv_map_soc_top_100mhz_clock_gatingv_db does not exist. New directory created.
+// Verification information is set to /home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz/fv_map_soc_top_100mhz_clock_gatingv_db.
+0
+// Command: read_implementation_information fv/soc_top -golden fv_map -revised soc_top_100mhz_clock_gatingv
+// Reading implementation information from fv/soc_top ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+// Note: Implementation information 'soc_top_100mhz_clock_gatingv.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                          5820
+       Sequential optimization                             0
+        Sequential duplication                             0
+         Boundary optimization                            53
+            Synthesis equation                            29
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+CPU time     : 0.45    seconds
+Elapse time  : 6       seconds
+Memory usage : 56.29   M bytes
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.10-p002_1"
+21.10-p002_1
+// Command: set env(CDN_SYNTH_ROOT) "/home/eda/cadence/GENUS211/tools.lnx86"
+/home/eda/cadence/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/home/eda/cadence/GENUS211/tools.lnx86"
+/home/eda/cadence/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware"
+/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware"
+/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_notranslate_modules -library -both sram_2k_macro
+0
+// Command: add_search_path /home/s23521798/PDK_GPDK45/lib -library -both
+0
+// Command: read_library -liberty -both /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
+// Parsing file /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib ...
+// Parsing file /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib ...
+// Warning: (RTL9.17) Cell doesn't have any output pins or all output pins are undriven (blackboxed) (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:16)
+// Note: (HRC1.2) Module/entity is not translated (blackboxed) (occurrence:1)
+// Note: Read Liberty library successfully
+0
+CPU time     : 0.65    seconds
+Elapse time  : 6       seconds
+Memory usage : 74.79   M bytes
+// Command: read_design -verilog95   -golden -lastmod -noelab fv/soc_top/fv_map.v.gz
+// Parsing file fv/soc_top/fv_map.v.gz ...
+0
+CPU time     : 1.02    seconds
+Elapse time  : 7       seconds
+Memory usage : 96.59   M bytes
+// Command: elaborate_design -golden -root {soc_top}
+// Golden root module is set to 'soc_top'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:79)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:43)
+// Warning: Total black box modules referenced in Golden = 1
+0
+CPU time     : 1.24    seconds
+Elapse time  : 7       seconds
+Memory usage : 88.69   M bytes
+// Command: read_design -verilog95   -revised -lastmod -noelab /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/soc_top_100mhz_clock_gating.v
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/soc_top_100mhz_clock_gating.v ...
+0
+CPU time     : 1.60    seconds
+Elapse time  : 8       seconds
+Memory usage : 106.43  M bytes
+// Command: elaborate_design -revised -root {soc_top}
+// Revised root module is set to 'soc_top'
+// Warning: (RTL2.13) Undriven pin is detected (occurrence:69)
+// Warning: (RTL14) Signal has input but it has no output (occurrence:69)
+// Warning: (RTL14.1) Fanout load of the signal is removed (occurrence:1)
+// Warning: Total black box modules referenced in Revised = 1
+// Warning: There are 69 undriven nets in Revised
+// Warning: There are 69 undriven pins in Revised
+0
+CPU time     : 1.87    seconds
+Elapse time  : 8       seconds
+Memory usage : 98.75   M bytes
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules       134             103
+Library-cells      14513           13598
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              34                   34
+--------------------------------------------
+AND        *     11309                11101
+BUF                 52                   52
+DFF               2813                 2813
+DLAT       *        94                   92
+INV        *      3838                 3499
+NAND       *      2440                 2379
+NOR        *      5150                 4657
+OR         *      3436                 3300
+XNOR               133                  133
+XOR        *      1213                 1165
+------ word-level --------------------------
+BBOX                 4                    4
+--------------------------------------------
+Total            30482                29195
+
+0
+// Command: report_black_box
+SYSTEM: (G R) sram_2k_macro
+0
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set_flatten_model -gated_clock
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      29
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+CPU time     : 2.30    seconds
+Elapse time  : 12      seconds
+Memory usage : 102.04  M bytes
+// Command: set_analyze_option -auto -report_map
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling (auto) mapped 5808 out of 5812 DFF/DLATs
+// (F14) Remodeled 2528 gated-clock DFF/DLAT(s)
+// (F14) Remodeled 2528 gated-clock DFF/DLAT(s)
+// (F28) Converted 69 internal output port(s) to inout port(s)
+CPU time     : 4.61    seconds
+Elapse time  : 14      seconds
+Memory usage : 140.08  M bytes
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 2964
+// Revised key points = 2962
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2813   4         2870    
+--------------------------------------------------------------------------------
+Revised           19     34     2813   4         2870    
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       94        94      
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       92        92      
+================================================================================
+CPU time     : 6.00    seconds
+Elapse time  : 16      seconds
+Memory usage : 143.91  M bytes
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2813   4         2870    
+--------------------------------------------------------------------------------
+Revised           19     34     2813   4         2870    
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       94        94      
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       92        92      
+================================================================================
+// Automatic setup finished.
+0
+CPU time     : 10.57   seconds
+Elapse time  : 20      seconds
+Memory usage : 144.58  M bytes
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       94        94      
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       92        92      
+================================================================================
+0
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+0
+// Command: add_compared_points -all
+// 2851 compared points added to compare list
+0
+// Command: compare
+================================================================================
+Compared points      PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Equivalent           34     2813   4         2851    
+================================================================================
+0
+CPU time     : 15.60   seconds
+Elapse time  : 29      seconds
+Memory usage : 153.35  M bytes
+// Command: report_compare_data -class nonequivalent -class abort -class notcompared
+0 Non-equivalent point(s) reported
+0 Abort point(s) reported
+0 Not-compared point(s) reported
+0 compared point(s) reported
+================================================================================
+Compared points      PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Equivalent           34     2813   4         2851    
+================================================================================
+0
+// Command: report_verification -verbose
+================================================================================
+                            Verification Report
+--------------------------------------------------------------------------------
+Category                                                                  Count
+--------------------------------------------------------------------------------
+1. Non-standard modeling options used:                                      0
+     Tri-stated output:                                        checked
+     Revised X signals set to E:                               yes
+     Floating signals tied to Z:                               yes
+     Command "add clock" for clock-gating:                     not used
+--------------------------------------------------------------------------------
+2. Incomplete verification:                                                 0
+     All primary outputs are mapped:                           yes
+     Not-mapped DFF/DLAT is detected:                          no
+     All mapped points are added as compare points:            yes
+     All compared points are compared:                         yes
+     User added black box:                                     no
+     Black box mapped with different module name:              no
+     Empty module is not black boxed:                          no
+     Command "add ignore outputs" used:                        no
+     Always false constraints detected:                        no
+--------------------------------------------------------------------------------
+3. User modification to design:                                             0
+     Change gate type:                                         no
+     Change wire:                                              no
+     Primary input added by user:                              no
+--------------------------------------------------------------------------------
+4. Conformal Constraint Designer clock domain crossing checks recommended:  0
+     Multiple clocks in the design:                            no
+--------------------------------------------------------------------------------
+5. Design ambiguity:                                                        0
+     Duplicate module definition:                              no
+     Black box due to undefined cells:                         no
+     Golden design has abnormal ratio of unreachable gates:    no
+     Ratio of golden unreachable gates:                        0%
+     Revised design has abnormal ratio of unreachable gates:   no
+     Ratio of revised unreachable gates:                       0%
+     All primary input bus ordering is consistent:             yes
+     All primary output bus ordering is consistent:            yes
+     DFF/DLAT not compared due to disabled clock port(s):        0
+     Always X compared point is detected:                      not checked
+--------------------------------------------------------------------------------
+6. Compare Results:                                                        PASS
+     Number of EQ compare points:                              2851
+     Number of NON-EQ compare points:                          0
+     Number of Aborted compare points:                         0
+     Number of Uncompared compare points :                     0
+================================================================================
+pass
+// Command: report_statistics
+Mapping and compare statistics
+================================================================================
+                     Compare Result       Golden            Revised
+--------------------------------------------------------------------------------
+Root module name                          soc_top           soc_top           
+
+Primary inputs                                19                 19
+   Mapped                                     19                 19
+
+Primary outputs                               34                 34
+   Mapped                                     34                 34
+      Equivalent                 34
+
+Black-box key points                           4                  4
+   Mapped                                      4                  4
+      Equivalent                  4
+
+State key points                            2907               2905
+   Mapped                                   2813               2813
+      Equivalent               2813
+   Unmapped                                   94                 92
+      Unreachable                             94                 92
+================================================================================
+0
+// Command: if {![is_pass]} {
+//              error "// ERROR: Compare was not equivalent."
+//          }
+// Command: write_verification_information
+// Verification information is written to fv_map_soc_top_100mhz_clock_gatingv_db.
+0
+// Command: report_verification_information
+// Generating reports on verification information at /home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz/fv_map_soc_top_100mhz_clock_gatingv_db...
+LEC run scores:
+================================================================================
+Step                Score     Range          
+--------------------------------------------------------------------------------
+result_status       10        10             
+runtime             10        10             
+mapping             10        10             
+sequential_constant 5         10             
+sequential_merge    5         10             
+sequential_phase    10        10             
+datapath_analysis   5         10             
+combinational_loop  5         10             
+mismatch_detection  5         10             
+overall             65        90             
+================================================================================
+LEC results versus attributes:
+================================================================================
+Attribute           Total     Inconsistency  Combined Table                
+--------------------------------------------------------------------------------
+sequential_constant 0         0                                            
+sequential_merge    0         0                                            
+sequential_phase    2813      0              sequential_phase.json         
+================================================================================
+The tables can be viewed directly using web interface.
+// Done with reporting verification information.
+0
+// Command: set lec_version_required "18.20330"
+18.20330
+// Command: if {$lec_version >= $lec_version_required} {
+//              report_implementation_information
+//          }
+// Command: report_implementation_information
+// Reporting implementation information...
+// Information summary:
+================================================================================
+        Information Category     Total      Used    Unused  Rejected     Abort
+--------------------------------------------------------------------------------
+   Sequential instance phase      5820      5808        12         0         0
+               Phase mapping         0         0         0         0         0
+         Sequential constant         0         0         0         0         0
+            Sequential merge         0         0         0         0         0
+      Sequential unreachable         0         0         0         0         0
+      Sequential duplication         0         0         0         0         0
+       Boundary optimization        53         0        53         0         0
+          Synthesis equation        29        29         0         0         0
+  Combinational loop breaker         0         0         0         0         0
+================================================================================
+0
+// Command: reset
+// Warning: Reset the system and deleting all design data
+// Warning: Existing golden design has been deleted
+// Warning: Existing golden library has been deleted
+// Warning: Existing revised design has been deleted
+// Warning: Existing revised library has been deleted
+0
+// Command: set_verification_information rtl_fv_map_db
+// Note: Verification information rtl_fv_map_db does not exist. New directory created.
+// Verification information is set to /home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz/rtl_fv_map_db.
+0
+// Command: read_implementation_information fv/soc_top -revised fv_map
+// Reading implementation information from fv/soc_top ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                          2911
+       Sequential optimization                           611
+        Sequential duplication                             0
+         Boundary optimization                           122
+            Synthesis equation                            29
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.10-p002_1"
+21.10-p002_1
+// Command: set env(CDN_SYNTH_ROOT) "/home/eda/cadence/GENUS211/tools.lnx86"
+/home/eda/cadence/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/home/eda/cadence/GENUS211/tools.lnx86"
+/home/eda/cadence/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware"
+/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware"
+/home/eda/cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_notranslate_modules -library -both sram_2k_macro
+0
+// Command: add_search_path /home/s23521798/PDK_GPDK45/lib -library -both
+0
+// Command: read_library -liberty -both /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
+// Parsing file /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib ...
+// Parsing file /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib ...
+// Warning: (RTL9.17) Cell doesn't have any output pins or all output pins are undriven (blackboxed) (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:16)
+// Note: (HRC1.2) Module/entity is not translated (blackboxed) (occurrence:1)
+// Note: Read Liberty library successfully
+0
+CPU time     : 16.24   seconds
+Elapse time  : 31      seconds
+Memory usage : 134.24  M bytes
+// Command: set_undriven_signal 0 -golden
+0
+// Command: set lec_version_required "16.20100"
+16.20100
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_naming_style genus -golden
+//          } else {
+//              set_naming_style rc -golden
+//          }
+// Command: set_naming_style genus -golden
+0
+// Command: set_naming_rule "%s\[%d\]" -instance_array -golden
+0
+// Command: set_naming_rule "%s_reg" -register -golden
+0
+// Command: set_naming_rule "%L.%s" "%L\[%d\].%s" "%s" -instance -golden
+0
+// Command: set_naming_rule "%L.%s" "%L\[%d\].%s" "%s" -variable -golden
+0
+// Command: set lec_version_required "17.10200"
+17.10200
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_naming_rule -ungroup_separator {_} -golden
+//          }
+// Command: set_naming_rule -ungroup_separator _ -golden
+0
+// Command: set lec_version_required "17.20301"
+17.20301
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_hdl_options -const_port_extend
+//          }
+// Command: set_hdl_options -const_port_extend
+0
+// Command: set_hdl_options -VERILOG_INCLUDE_DIR "sep:src:cwd"
+0
+// Command: delete_search_path -all -design -golden
+0
+// Command: add_search_path /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl -design -golden
+0
+// Command: read_design  -define SYNTHESIS  -merge bbox -golden -lastmod -noelab -verilog2k  /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_alu.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_regfile.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_decode.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_fetch.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_core.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/pe.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/accelerator_top.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_accel.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_reset_sync.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_core2axil.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil_xbar.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil_sram.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_sram_wrap.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil2apb.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil_regif.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_apb_mux.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_fifo.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_timer.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_uart.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_gpio.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_fabric.v /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_top.v
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_alu.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_defs.vh ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_regfile.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_decode.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_defs.vh ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_fetch.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_core.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/rv32i_defs.vh ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/pe.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/accelerator_top.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_accel.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_reset_sync.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_core2axil.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil_xbar.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil_sram.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_sram_wrap.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil2apb.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_axil_regif.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_apb_mux.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_fifo.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_timer.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_uart.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_gpio.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_fabric.v ...
+// Parsing file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/inputs/rtl/soc_top.v ...
+0
+// Command: elaborate_design -golden -root {soc_top} -rootonly -rootonly  
+// Golden root module is set to 'soc_top'
+// Warning: (RTL1.2) Variable/signal is assigned by multiple non-blocking assignments (occurrence:26)
+// Warning: (RTL1.5a) Assignment with RHS bit width is greater than LHS bit width (occurrence:7)
+// Warning: (RTL1.5b) Potential loss of RHS msb or carry-out bit (occurrence:18)
+// Warning: (RTL5.3) Case expressions/items are resized (occurrence:7)
+// Note: (RTL5.5a) Default case item with non-X assignment(s) (occurrence:18)
+// Note: (RTL5.7) Default case item with inconsistent assignment(s). (occurrence:9)
+// Warning: (RTL7.3) Array index in RHS might be out of range (occurrence:40)
+// Warning: (RTL7.4) Array index in LHS might be out of range (occurrence:13)
+// Warning: (RTL7.10a) Comparison with different data sizes (occurrence:11)
+// Warning: (RTL7.10d) Comparison with positive constant of different signedness (occurrence:2)
+// Warning: (RTL7.11b) Unsigned reference with index/part selection to a signed variable (occurrence:2)
+// Note: (RTL8.1) Multiple multipliers/dividers are in module/entity (occurrence:1)
+// Warning: (RTL8.3) Unreachable DFF/DLAT is removed (occurrence:33)
+// Warning: (RTL14) Signal has input but it has no output (occurrence:202)
+// Warning: (RTL14.1) Fanout load of the signal is removed (occurrence:103)
+// Warning: (RTL16.1) Non-local variable is read in a function body (occurrence:8)
+// Warning: (RTL25) Non-automatic task/function (occurrence:4)
+// Note: (VLG9.2) The `define macro is used (occurrence:13)
+// Warning: (DIR3.1) synthesis/translate/compile on/off directive is detected (occurrence:2)
+// Warning: (DIR4.2) Design includes one or more HDL directives or pragmas that Conformal supports (occurrence:2)
+// Warning: (DIR6.2) Supported compiler directive is detected (occurrence:36)
+// Note: (DIR6.3) Conditional compiler directive clause is effective (occurrence:1)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:132)
+// Warning: Total black box modules referenced in Golden = 1
+// Warning: Total black box modules referenced in Golden = 1
+0
+CPU time     : 16.60   seconds
+Elapse time  : 33      seconds
+Memory usage : 154.12  M bytes
+// Command: read_design -verilog95   -revised -lastmod -noelab fv/soc_top/fv_map.v.gz
+// Parsing file fv/soc_top/fv_map.v.gz ...
+0
+CPU time     : 16.97   seconds
+Elapse time  : 33      seconds
+Memory usage : 172.05  M bytes
+// Command: elaborate_design -revised -root {soc_top}
+// Revised root module is set to 'soc_top'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:79)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:43)
+// Warning: Total black box modules referenced in Revised = 1
+0
+CPU time     : 17.27   seconds
+Elapse time  : 34      seconds
+Memory usage : 162.26  M bytes
+// Command: uniquify -all -nolib -golden
+Uniquified 14 instance(s) referring to module 'pe' in Golden
+Uniquified 1 module(s)
+0
+CPU time     : 17.39   seconds
+Elapse time  : 34      seconds
+Memory usage : 163.09  M bytes
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules        87             134
+Library-cells        810           14513
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              34                   34
+--------------------------------------------
+AND        *     13843                11309
+BUF        *       379                   52
+DFF        *      3424                 2813
+DLAT       *         0                   94
+INV        *      2080                 3838
+MUX        *     11290                    0
+NAND       *        66                 2440
+NOR        *       979                 5150
+OR         *      3758                 3436
+WIRE       *       673                    0
+XNOR       *      1482                  133
+XOR        *      5566                 1213
+------ word-level --------------------------
+ADD        *        51                    0
+EQ         *        11                    0
+GE         *        22                    0
+GT         *        32                    0
+LE         *         3                    0
+LT         *        35                    0
+MULT       *        28                    0
+NE         *         3                    0
+SLL        *         5                    0
+SRA        *         1                    0
+SRL        *         2                    0
+SUBTRACT   *        21                    0
+WAND       *        22                    0
+WINV       *         5                    0
+WMUX       *       494                    0
+WOR        *        12                    0
+WSEL       *       105                    0
+WXOR       *         2                    0
+BBOX                 4                    4
+------ don't care --------------------------
+X-assignments      164                    0
+--------------------------------------------
+Total            43708                30482
+
+0
+// Command: report_black_box
+SYSTEM: (G R) sram_2k_macro
+0
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set_flatten_model -gated_clock
+0
+// Command: set_flatten_model -balanced_modeling
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     21
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        10
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      29
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+// Command: set_analyze_option -auto -report_map
+0
+// Command: write_hier_compare_dofile hier_tmp2.lec.do -verbose -noexact_pin_match -constraint -usage \
+//          -replace -balanced_extraction -input_output_pin_equivalence \
+//          -prepend_string "report_design_data; report_unmapped_points -summary; report_unmapped_points -notmapped; analyze_datapath -module -verbose; eval analyze_datapath $DATAPATH_SOLVER_OPTION -verbose"
+// The following settings are used for hierarchical dofile generation:
+// Modeling Options:
+    Auto setup disabled
+// Mapping Method:
+    Name Only
+--------------------------------------------------------------------------------
+// Flattening Golden and Revised designs ...
+--------------------------------------------------------------------------------
+// Read in 10 merge group(s) from verification information.
+// Processing Golden ...
+// Modeling Golden ...
+// Warning: (F34) Converted 164 X assignment(s) as don't care(s)
+// (F21) Merged 10 DFF/DLAT(s) due to added instance equivalences (flatten)
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 5626 out of 6331 DFF/DLATs
+// Collected 21 sequential constant(s) via setup info for Golden
+// (F18) Converted 99 DFF/DLAT(s) in (G) to ZERO/ONE
+// Converted 11 DFF/DLAT(s) in (G) to ZERO/ONE
+// (F14) Remodeled 2528 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 3481
+// Revised key points = 2964
+// Warning: Automatic key point mapping is skipped
+// Command: MAP KEy Points
+// Mapping key points ...
+// Warning: Golden has 5 unmapped key points
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2813   4         2870    
+--------------------------------------------------------------------------------
+Revised           19     34     2813   4         2870    
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 5 key point groups
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       599       599     
+Not-mapped        5         5       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       94        94      
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 3 key point groups
+// Warning: Key point mapping is incomplete
+CPU time     : 21.85   seconds
+Elapse time  : 42      seconds
+Memory usage : 183.01  M bytes
+--------------------------------------------------------------------------------
+// Starting hierarchical dofile generation ...
+--------------------------------------------------------------------------------
+// Total Matching Module Instance Pairs =  11
+// Module Instantiation Ratio in Golden = 1.00
+// Module Instantiation Ratio in Revised = 1.00
+// Gathering Instance Boundary Information ...
+// Extracting Constraints in Golden ...
+// Extracting Constraints in Revised ...
+// Extracting logic-cone properties of pins ...
+// Balancing Constraints ...
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs1[4] instr[19]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs1[3] instr[18]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs1[2] instr[17]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs1[1] instr[16]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs1[0] instr[15]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs2[4] instr[24]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs2[3] instr[23]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs2[2] instr[22]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs2[1] instr[21]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rs2[0] instr[20]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rd[4] instr[11]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rd[3] instr[10]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rd[2] instr[9]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rd[1] instr[8]
+// Golden module 'rv32i_decode' has input-output equivalent pins: rd[0] instr[7]
+// Golden module 'rv32i_decode' has input-output equivalent pins: funct3[2] instr[14]
+// Golden module 'rv32i_decode' has input-output equivalent pins: funct3[1] instr[13]
+// Golden module 'rv32i_decode' has input-output equivalent pins: funct3[0] instr[12]
+// Extracted 18 input-output pin equivalences
+// Extracted equivalences (Input-Output) using medium effort
+// boundary_change values use the revised names to match.
+// Checking constraints with verification information ...
+Module: pe_1902
+    Instance u_fabric/u_accel/u_array/ROW[3].COL[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_1901
+    Instance u_fabric/u_accel/u_array/ROW[3].COL[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_1894
+    Instance u_fabric/u_accel/u_array/ROW[1].COL[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_1899
+    Instance u_fabric/u_accel/u_array/ROW[2].COL[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_1895
+    Instance u_fabric/u_accel/u_array/ROW[1].COL[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_1893
+    Instance u_fabric/u_accel/u_array/ROW[1].COL[1].u_pe
+// Checking constraints with verification information ...
+Module: rv32i_decode
+    Instance u_cpu/decoder
+// Checking constraints with verification information ...
+Module: pe_1898
+    Instance u_fabric/u_accel/u_array/ROW[2].COL[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_1897
+    Instance u_fabric/u_accel/u_array/ROW[2].COL[1].u_pe
+// Resolving Constraints ...
+// Writing hierarchical dofile ...
+# The following Golden modules are not written because of non-matching
+# instance names in Revised:
+# soc_apb_mux_NSLV3 (Instance: u_fabric/u_apb_mux) (G)
+# soc_axil2apb (Instance: u_fabric/u_apb) (G)
+# soc_axil_xbar_NM2_NS3_S_BASEx200000001000000000000000_S_MASKxffff0000ffff0000ffffc000_S_ALLOW15 (Instance: u_fabric/u_xbar) (G)
+# pe_5 (Instance: u_fabric/u_accel/u_array/ROW[3].COL[0].u_pe) (G)
+# pe_4 (Instance: u_fabric/u_accel/u_array/ROW[2].COL[0].u_pe) (G)
+# pe_2 (Instance: u_fabric/u_accel/u_array/ROW[0].COL[3].u_pe) (G)
+# pe_0 (Instance: u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe) (G)
+# soc_axil_regif (Instance: u_fabric/u_accel/u_if) (G)
+# soc_sram_wrap_BANKS4_AW12 (Instance: u_fabric/u_sram) (G)
+# pe_1 (Instance: u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe) (G)
+# pe (Matched in Revised) (Instance: u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe) (G)
+# soc_uart_DEFAULT_DIV434 (Instance: u_fabric/u_uart) (G)
+# soc_axil_sram_AW12 (Instance: u_fabric/u_sram_ctrl) (G)
+# rv32i_regfile (Instance: u_cpu/regfile) (G)
+# accelerator_top (Instance: u_fabric/u_accel/u_array) (G)
+# soc_fifo_W8_AW2 (Instance: u_fabric/u_uart/u_txf) (G)
+# soc_fabric_SRAM_BANKS4_GPIO_W16_UART_DIV434 (Instance: u_fabric) (G)
+# rv32i_alu (Instance: u_cpu/alu) (G)
+# soc_accel (Instance: u_fabric/u_accel) (G)
+# soc_gpio_W16 (Instance: u_fabric/u_gpio) (G)
+# pe_3 (Instance: u_fabric/u_accel/u_array/ROW[1].COL[0].u_pe) (G)
+# soc_timer (Instance: u_fabric/u_timer) (G)
+# soc_core2axil_PROT0 (Instance: u_d2axi) (G)
+# rv32i_fetch_RESET_VECTOR0 (Instance: u_cpu/fetch) (G)
+# rv32i_core_RESET_VECTOR0 (Instance: u_cpu) (G)
+# soc_core2axil_PROT4 (Instance: u_i2axi) (G)
+# The following Revised modules are not written because of non-matching
+# instance names in Golden:
+# addsub_unsigned_416 (Instance: u_cpu_alu_sub_10_35_Y_u_cpu_alu_add_9_35) (R)
+# add_signed_carry (Instance: u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2452 (Instance: u_fabric_u_accel_u_array_ROW[1].COL[1].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2453 (Instance: u_fabric_u_accel_u_array_ROW[1].COL[2].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2454 (Instance: u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2455 (Instance: u_fabric_u_accel_u_array_ROW[2].COL[1].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2456 (Instance: u_fabric_u_accel_u_array_ROW[2].COL[2].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2457 (Instance: u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2458 (Instance: u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2459 (Instance: u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe/ADD_TC_OP_Y_final_adder_add_38_32) (R)
+# add_signed_carry_2460 (Instance: ADD_TC_OP168_Y_final_adder_u_fabric_u_accel_u_array_ROW[3].COL[0].u_pe_add_38_32) (R)
+# add_signed_carry_2461 (Instance: final_adder_u_fabric_u_accel_u_array_ROW[2].COL[0].u_pe_add_38_32_Y_ADD_TC_OP167) (R)
+# add_signed_carry_2462 (Instance: final_adder_u_fabric_u_accel_u_array_ROW[1].COL[0].u_pe_add_38_32_Y_ADD_TC_OP166) (R)
+# add_signed_carry_2463 (Instance: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[3].u_pe_add_38_32_Y_ADD_TC_OP165) (R)
+# add_signed_carry_2464 (Instance: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[2].u_pe_add_38_32_Y_ADD_TC_OP163) (R)
+# add_signed_carry_2465 (Instance: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[1].u_pe_add_38_32_Y_ADD_TC_OP164) (R)
+# add_signed_carry_2466 (Instance: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[0].u_pe_add_38_32_Y_ADD_TC_OP) (R)
+# add_unsigned_105_2 (Instance: u_cpu_add_119_38_Y_u_cpu_add_120_69) (R)
+# add_unsigned_2382 (Instance: u_cpu_add_216_59) (R)
+# add_unsigned_2382_2781 (Instance: u_cpu_fetch_add_48_40) (R)
+# arith_shift_right_vlog_signed (Instance: u_cpu_alu_sra_16_44) (R)
+# geq_unsigned_1781_rtlopto_model_4566 (Instance: u_fabric_u_timer_gte_24_25) (R)
+# gt_leq_signed_573 (Instance: u_cpu_gte_112_51_Y_u_cpu_lt_111_51) (R)
+# gt_leq_unsigned_344_574 (Instance: u_cpu_gte_114_42_Y_u_cpu_lt_113_42) (R)
+# increment_unsigned_4535_4563 (Instance: inc_u_fabric_u_timer_add_44_36) (R)
+# lt_signed_1_rtlopto_model_570 (Instance: u_cpu_alu_lt_12_53) (R)
+# lt_unsigned_1_rtlopto_model_571 (Instance: u_cpu_alu_lt_13_44) (R)
+# shift_left_vlog_unsigned_1 (Instance: u_cpu_alu_sll_11_35) (R)
+# shift_right_vlog_unsigned_1 (Instance: u_cpu_alu_srl_15_35) (R)
+# The following module pairs are not written because of non-balanced instantiations:
+# pe , instances = 2 (G) and pe , instances = 1 (R)
+1 module pairs are not written because of non-balanced instantiations
+// Note: Use 'uniquify -all -nolib' command to allow  writing out modules with incompatible/non-balanced instantiations
+10 module pairs are written for hierarchical comparison
+// Command: report mapped point -summary -method
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2813   4         2870    
+--------------------------------------------------------------------------------
+Revised           19     34     2813   4         2870    
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 5 key point groups
+================================================================================
+Mapping method    PI     PO     DFF    BBOX   Total 
+--------------------------------------------------------------------------------
+Name              19     34     2813   4      2870  
+================================================================================
+CPU time     : 22.10   seconds
+Elapse time  : 42      seconds
+Memory usage : 189.05  M bytes
+// Command: report unmapped point -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       599       599     
+Not-mapped        5         5       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       94        94      
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 3 key point groups
+0
+// Command: run_hier_compare hier_tmp2.lec.do -dynamic_hierarchy
+// Command: vpxmode
+// Command: delete set_seq_merge
+// Command: set_seq_merge /u_fabric_u_accel_u_array_ROW[0].COL[0].u_pe_valid_out_reg  /u_fabric_u_accel_u_array_ROW[1].COL[0].u_pe_valid_out_reg -Golden
+// Command: set_seq_merge /u_fabric_u_accel_u_array_ROW[0].COL[0].u_pe_valid_out_reg  /u_fabric_u_accel_u_array_ROW[2].COL[0].u_pe_valid_out_reg -Golden
+// Command: set_seq_merge /u_fabric_u_accel_u_array_ROW[0].COL[0].u_pe_valid_out_reg  /u_fabric_u_accel_u_array_ROW[3].COL[0].u_pe_valid_out_reg -Golden
+// Command: set_seq_merge /u_fabric_u_xbar_aw_done_reg[0]  /u_fabric_u_xbar_wd_done_reg[0] -Golden
+// Command: set_seq_merge /u_fabric_u_xbar_aw_done_reg[1]  /u_fabric_u_xbar_wd_done_reg[1] -Golden
+// Command: set_seq_merge /u_fabric_u_xbar_aw_done_reg[2]  /u_fabric_u_xbar_wd_done_reg[2] -Golden
+// Command: set_seq_merge /u_fabric_u_xbar_w_busy_reg[2]  /u_fabric_u_accel_u_if_s_axil_bvalid_reg -Golden
+// Command: set_seq_merge /u_fabric_u_sram_ctrl_s_axil_rvalid_reg  /u_fabric_u_xbar_r_busy_reg[0] -Golden
+// Command: set_seq_merge /u_fabric_u_xbar_r_busy_reg[2]  /u_fabric_u_accel_u_if_s_axil_rvalid_reg -Golden
+// Command: set_seq_merge /u_fabric_u_xbar_r_pend_reg[1]  /u_cpu_fetch_pending_reg -Golden
+// Command: tclmode
+// Running Module rv32i_decode and rv32i_decode
+// Command: set_root_module rv32i_decode -Golden
+0
+// Command: set_root_module rv32i_decode -Revised
+0
+// Command: set_module_property -instance /u_cpu/decoder -Golden
+0
+// Command: set_module_property -instance /u_cpu_decoder -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Applying constraints to module boundaries ...
+// 0 Golden and 18 Revised pins constrained to constant value
+// 18 Golden and 18 Revised pins marked as unreachable
+// 18 Golden and 0 Revised pin equivalences applied
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO        Total   
+--------------------------------------------------------------------------------
+Golden            32     49        81      
+--------------------------------------------------------------------------------
+Revised           32     49        81      
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO        Total   
+--------------------------------------------------------------------------------
+Golden            32     49        81      
+--------------------------------------------------------------------------------
+Revised           32     49        81      
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         1               1
+Library-cells         25             125
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               32                   32
+OUTPUT              67                   67
+--------------------------------------------
+AND        *       334                   28
+BUF        *         3                    0
+INV        *        20                   86
+MUX        *         3                    0
+NAND       *         0                   55
+NOR        *        12                   34
+OR         *       183                   54
+WIRE       *        32                    0
+------ word-level --------------------------
+WMUX       *         3                    0
+WSEL       *        22                    0
+--------------------------------------------
+Total              587                  257
+
+// Command: report_unmapped_points -summary
+There is no unmapped point
+// Command: report_unmapped_points -notmapped
+There is no unmapped point
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// Note: No major datapath components in the Golden design. Skip ...
+// Command: analyze_datapath -flowgraph -verbose
+0
+// Command: add_compared_points -all
+// 49 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO        Total   
+--------------------------------------------------------------------------------
+Equivalent           49        49      
+================================================================================
+CPU time     : 24.09   seconds
+Elapse time  : 47      seconds
+Memory usage : 189.81  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box rv32i_decode -module -hier -Golden
+0
+// Command: add_black_box rv32i_decode -module -hier -Revised
+0
+// Command: usage
+CPU time     : 24.10   seconds
+Memory usage : 189.88  M bytes
+0
+Processed 1 out of 10 module pairs	EQ: 1	NEQ: 0	ABORT: 0
+// Running Module pe_1893 and pe_1893
+// Command: set_root_module pe_1893 -Golden
+0
+// Command: set_root_module pe_1893 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[1].COL[1].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[1].COL[1].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 74 out of 75 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 94
+// Revised key points = 95
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             260
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF                 37                   37
+DLAT       *         0                    1
+INV        *        17                  106
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  704
+
+// Command: report_unmapped_points -summary
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1893  (R) pe_1893
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 28.66   seconds
+Elapse time  : 55      seconds
+Memory usage : 206.23  M bytes
+// Command: add_compared_points -all
+// 74 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           37     37        74      
+================================================================================
+CPU time     : 30.18   seconds
+Elapse time  : 60      seconds
+Memory usage : 206.25  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1893 -module -hier -Golden
+0
+// Command: add_black_box pe_1893 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 30.19   seconds
+Memory usage : 206.27  M bytes
+0
+Processed 2 out of 10 module pairs	EQ: 2	NEQ: 0	ABORT: 0
+// Running Module pe_1894 and pe_1894
+// Command: set_root_module pe_1894 -Golden
+0
+// Command: set_root_module pe_1894 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[1].COL[2].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[1].COL[2].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 74 out of 75 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 94
+// Revised key points = 95
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             260
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF                 37                   37
+DLAT       *         0                    1
+INV        *        17                  106
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  704
+
+// Command: report_unmapped_points -summary
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1894  (R) pe_1894
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 34.84   seconds
+Elapse time  : 68      seconds
+Memory usage : 206.27  M bytes
+// Command: add_compared_points -all
+// 74 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           37     37        74      
+================================================================================
+CPU time     : 37.04   seconds
+Elapse time  : 73      seconds
+Memory usage : 206.27  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1894 -module -hier -Golden
+0
+// Command: add_black_box pe_1894 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 37.05   seconds
+Memory usage : 206.27  M bytes
+0
+Processed 3 out of 10 module pairs	EQ: 3	NEQ: 0	ABORT: 0
+// Running Module pe_1895 and pe_1895
+// Command: set_root_module pe_1895 -Golden
+0
+// Command: set_root_module pe_1895 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[1].COL[3].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[1].COL[3].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Applying constraints to module boundaries ...
+// 0 Golden and 9 Revised pins constrained to constant value
+// 9 Golden and 9 Revised pins marked as unreachable
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 56 out of 66 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 85
+// Revised key points = 77
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     28     28        76      
+--------------------------------------------------------------------------------
+Revised           20     28     28        76      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       9         9       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     28     28        76      
+--------------------------------------------------------------------------------
+Revised           20     28     28        76      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       9         9       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             251
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF        *        37                   28
+DLAT       *         0                    1
+INV        *        17                   97
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  686
+
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       9         9       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1895  (R) pe_1895
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 41.44   seconds
+Elapse time  : 80      seconds
+Memory usage : 182.39  M bytes
+// Command: add_compared_points -all
+// 56 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           28     28        56      
+================================================================================
+CPU time     : 42.89   seconds
+Elapse time  : 85      seconds
+Memory usage : 182.39  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1895 -module -hier -Golden
+0
+// Command: add_black_box pe_1895 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 42.90   seconds
+Memory usage : 190.27  M bytes
+0
+Processed 4 out of 10 module pairs	EQ: 4	NEQ: 0	ABORT: 0
+// Running Module pe_1897 and pe_1897
+// Command: set_root_module pe_1897 -Golden
+0
+// Command: set_root_module pe_1897 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[2].COL[1].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[2].COL[1].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 74 out of 75 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 94
+// Revised key points = 95
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             260
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF                 37                   37
+DLAT       *         0                    1
+INV        *        17                  106
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  704
+
+// Command: report_unmapped_points -summary
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1897  (R) pe_1897
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 48.03   seconds
+Elapse time  : 93      seconds
+Memory usage : 182.40  M bytes
+// Command: add_compared_points -all
+// 74 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           37     37        74      
+================================================================================
+CPU time     : 55.75   seconds
+Elapse time  : 103     seconds
+Memory usage : 182.40  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1897 -module -hier -Golden
+0
+// Command: add_black_box pe_1897 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 55.77   seconds
+Memory usage : 190.27  M bytes
+0
+Processed 5 out of 10 module pairs	EQ: 5	NEQ: 0	ABORT: 0
+// Running Module pe_1898 and pe_1898
+// Command: set_root_module pe_1898 -Golden
+0
+// Command: set_root_module pe_1898 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[2].COL[2].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[2].COL[2].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 74 out of 75 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 94
+// Revised key points = 95
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     37     37        94      
+--------------------------------------------------------------------------------
+Revised           20     37     37        94      
+================================================================================
+Unmapped points:
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             260
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF                 37                   37
+DLAT       *         0                    1
+INV        *        17                  106
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  704
+
+// Command: report_unmapped_points -summary
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1898  (R) pe_1898
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 63.30   seconds
+Elapse time  : 113     seconds
+Memory usage : 182.40  M bytes
+// Command: add_compared_points -all
+// 74 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           37     37        74      
+================================================================================
+CPU time     : 65.04   seconds
+Elapse time  : 118     seconds
+Memory usage : 182.40  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1898 -module -hier -Golden
+0
+// Command: add_black_box pe_1898 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 65.05   seconds
+Memory usage : 190.28  M bytes
+0
+Processed 6 out of 10 module pairs	EQ: 6	NEQ: 0	ABORT: 0
+// Running Module pe_1899 and pe_1899
+// Command: set_root_module pe_1899 -Golden
+0
+// Command: set_root_module pe_1899 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[2].COL[3].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[2].COL[3].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Applying constraints to module boundaries ...
+// 0 Golden and 9 Revised pins constrained to constant value
+// 9 Golden and 9 Revised pins marked as unreachable
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 56 out of 66 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 85
+// Revised key points = 77
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     28     28        76      
+--------------------------------------------------------------------------------
+Revised           20     28     28        76      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       9         9       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     28     28        76      
+--------------------------------------------------------------------------------
+Revised           20     28     28        76      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       9         9       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             251
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF        *        37                   28
+DLAT       *         0                    1
+INV        *        17                   97
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  686
+
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       9         9       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1899  (R) pe_1899
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 71.77   seconds
+Elapse time  : 127     seconds
+Memory usage : 182.41  M bytes
+// Command: add_compared_points -all
+// 56 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           28     28        56      
+================================================================================
+CPU time     : 72.97   seconds
+Elapse time  : 132     seconds
+Memory usage : 182.41  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1899 -module -hier -Golden
+0
+// Command: add_black_box pe_1899 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 72.98   seconds
+Memory usage : 190.28  M bytes
+0
+Processed 7 out of 10 module pairs	EQ: 7	NEQ: 0	ABORT: 0
+// Running Module pe_1901 and pe_1901
+// Command: set_root_module pe_1901 -Golden
+0
+// Command: set_root_module pe_1901 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[3].COL[1].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[3].COL[1].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Applying constraints to module boundaries ...
+// 0 Golden and 8 Revised pins constrained to constant value
+// 8 Golden and 8 Revised pins marked as unreachable
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 58 out of 67 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 86
+// Revised key points = 79
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     29     29        78      
+--------------------------------------------------------------------------------
+Revised           20     29     29        78      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       8         8       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     29     29        78      
+--------------------------------------------------------------------------------
+Revised           20     29     29        78      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       8         8       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             252
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF        *        37                   29
+DLAT       *         0                    1
+INV        *        17                   98
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  688
+
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       8         8       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1901  (R) pe_1901
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 76.80   seconds
+Elapse time  : 140     seconds
+Memory usage : 214.25  M bytes
+// Command: add_compared_points -all
+// 58 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           29     29        58      
+================================================================================
+CPU time     : 78.05   seconds
+Elapse time  : 144     seconds
+Memory usage : 214.28  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1901 -module -hier -Golden
+0
+// Command: add_black_box pe_1901 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 78.06   seconds
+Memory usage : 214.28  M bytes
+0
+Processed 8 out of 10 module pairs	EQ: 8	NEQ: 0	ABORT: 0
+// Running Module pe_1902 and pe_1902
+// Command: set_root_module pe_1902 -Golden
+0
+// Command: set_root_module pe_1902 -Revised
+0
+// Command: set_module_property -instance /u_fabric/u_accel/u_array/ROW[3].COL[2].u_pe -Golden
+0
+// Command: set_module_property -instance /u_fabric_u_accel_u_array_ROW[3].COL[2].u_pe -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Applying constraints to module boundaries ...
+// 0 Golden and 8 Revised pins constrained to constant value
+// 8 Golden and 8 Revised pins marked as unreachable
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 58 out of 67 DFF/DLATs
+// (F14) Remodeled 20 gated-clock DFF/DLAT(s)
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 86
+// Revised key points = 79
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     29     29        78      
+--------------------------------------------------------------------------------
+Revised           20     29     29        78      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       8         8       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            20     29     29        78      
+--------------------------------------------------------------------------------
+Revised           20     29     29        78      
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       8         8       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Automatic setup finished.
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         3               3
+Library-cells          3             252
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               20                   20
+OUTPUT              37                   37
+--------------------------------------------
+AND        *       204                  308
+DFF        *        37                   29
+DLAT       *         0                    1
+INV        *        17                   98
+MUX        *        60                    0
+NAND       *         4                   39
+NOR        *        32                   35
+OR         *        47                  106
+XNOR       *        36                    1
+XOR        *       124                   71
+------ word-level --------------------------
+ADD        *         1                    0
+MULT       *         1                    0
+WMUX       *         3                    0
+--------------------------------------------
+Total              561                  688
+
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       8         8       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       1         1       
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 1 datapath module is detected based on verification information.
+// Note: ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe_1902  (R) pe_1902
+    (small size)    mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 83.53   seconds
+Elapse time  : 152     seconds
+Memory usage : 214.25  M bytes
+// Command: add_compared_points -all
+// 58 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           29     29        58      
+================================================================================
+CPU time     : 84.98   seconds
+Elapse time  : 157     seconds
+Memory usage : 214.28  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: add_black_box pe_1902 -module -hier -Golden
+0
+// Command: add_black_box pe_1902 -module -hier -Revised
+0
+// Command: usage
+CPU time     : 85.00   seconds
+Memory usage : 214.28  M bytes
+0
+Processed 9 out of 10 module pairs	EQ: 9	NEQ: 0	ABORT: 0
+// Running Module soc_top and soc_top
+// Command: set_root_module soc_top -Golden
+// Warning: Total black box modules referenced in Golden = 10
+0
+// Command: set_root_module soc_top -Revised
+// Warning: Total black box modules referenced in Revised = 10
+0
+// Command: set_module_property -instance / -Golden
+0
+// Command: set_module_property -instance / -Revised
+0
+// Command: report_black_box -NOHidden
+HIER: (G R) pe_1893
+HIER: (G R) pe_1894
+HIER: (G R) pe_1895
+HIER: (G R) pe_1897
+HIER: (G R) pe_1898
+HIER: (G R) pe_1899
+HIER: (G R) pe_1901
+HIER: (G R) pe_1902
+HIER: (G R) rv32i_decode
+SYSTEM: (G R) sram_2k_macro
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Warning: (F34) Converted 164 X assignment(s) as don't care(s)
+// (F21) Merged 10 DFF/DLAT(s) due to added instance equivalences (flatten)
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 5102 out of 5765 DFF/DLATs
+// Collected 21 sequential constant(s) via setup info for Golden
+// (F18) Converted 99 DFF/DLAT(s) in (G) to ZERO/ONE
+// Converted 11 DFF/DLAT(s) in (G) to ZERO/ONE
+// (F14) Remodeled 2368 gated-clock DFF/DLAT(s)
+CPU time     : 87.19   seconds
+Elapse time  : 159     seconds
+Memory usage : 214.29  M bytes
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 3194
+// Revised key points = 2703
+// Mapping key points ...
+// Warning: Golden has 5 unmapped key points
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2551   13        2617    
+--------------------------------------------------------------------------------
+Revised           19     34     2551   13        2617    
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 5 key point groups
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       565       565     
+Not-mapped        5         5       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       86        86      
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 3 key point groups
+// Warning: Key point mapping is incomplete
+CPU time     : 88.43   seconds
+Elapse time  : 160     seconds
+Memory usage : 214.29  M bytes
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Golden            19     34     2551   13        2617    
+--------------------------------------------------------------------------------
+Revised           19     34     2551   13        2617    
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 5 key point groups
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       565       565     
+Not-mapped        5         5       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       86        86      
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 3 key point groups
+// Automatic setup finished.
+0
+CPU time     : 92.11   seconds
+Elapse time  : 164     seconds
+Memory usage : 214.38  M bytes
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules        71             118
+Library-cells        761           12342
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              34                   34
+--------------------------------------------
+AND        *     11877                 8817
+BUF        *       376                   52
+DFF        *      3128                 2551
+DLAT       *         0                   86
+INV        *      1924                 2938
+MUX        *     10807                    0
+NAND       *        34                 2073
+NOR        *       711                 4836
+OR         *      3199                 2534
+WIRE       *       641                    0
+XNOR       *      1194                  125
+XOR        *      4574                  645
+------ word-level --------------------------
+ADD        *        43                    0
+EQ         *        11                    0
+GE         *        22                    0
+GT         *        32                    0
+LE         *         3                    0
+LT         *        35                    0
+MULT       *        20                    0
+NE         *         3                    0
+SLL        *         5                    0
+SRA        *         1                    0
+SRL        *         2                    0
+SUBTRACT   *        21                    0
+WAND       *        22                    0
+WINV       *         5                    0
+WMUX       *       467                    0
+WOR        *        12                    0
+WSEL       *        83                    0
+WXOR       *         2                    0
+BBOX                13                   13
+------ don't care --------------------------
+X-assignments      164                    0
+--------------------------------------------
+Total            38642                24670
+
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       565       565     
+Not-mapped        5         5       
+================================================================================
+Revised:
+--------------------------------------------------------------------------------
+Unmapped points   DLAT      Total   
+--------------------------------------------------------------------------------
+Unreachable       86        86      
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 3 key point groups
+// Command: report_unmapped_points -notmapped
+Unmapped point (not-mapped):
+  (G)   1963  DFF  /u_fabric/u_xbar/w_rr_reg[2]
+Unmapped point (not-mapped):
+  (G)   1964  DFF  /u_fabric/u_xbar/w_rr_reg[1]
+Unmapped point (not-mapped):
+  (G)   1965  DFF  /u_fabric/u_xbar/w_rr_reg[0]
+Unmapped point (not-mapped):
+  (G)   1984  DFF  /u_fabric/u_xbar/r_rr_reg[2]
+Unmapped point (not-mapped):
+  (G)   1985  DFF  /u_fabric/u_xbar/r_rr_reg[1]
+
+5 unmapped points reported
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Not-mapped        5         5       
+================================================================================
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// 21 datapath modules are detected based on verification information.
+// Note: ADD_TC_OP168_Y_final_adder_u_fabric_u_accel_u_array_ROW[3].COL[0].u_pe_add_38_32 : quality evaluated 100% success 
+// Note: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[0].u_pe_add_38_32_Y_ADD_TC_OP : quality evaluated 100% success 
+// Note: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[1].u_pe_add_38_32_Y_ADD_TC_OP164 : quality evaluated 100% success 
+// Note: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[2].u_pe_add_38_32_Y_ADD_TC_OP163 : quality evaluated 100% success 
+// Note: final_adder_u_fabric_u_accel_u_array_ROW[0].COL[3].u_pe_add_38_32_Y_ADD_TC_OP165 : quality evaluated 100% success 
+// Note: final_adder_u_fabric_u_accel_u_array_ROW[1].COL[0].u_pe_add_38_32_Y_ADD_TC_OP166 : quality evaluated 100% success 
+// Note: final_adder_u_fabric_u_accel_u_array_ROW[2].COL[0].u_pe_add_38_32_Y_ADD_TC_OP167 : quality evaluated 100% success 
+// Note: inc_u_fabric_u_timer_add_44_36 : quality evaluated 100% success 
+// Note: u_cpu_add_119_38_Y_u_cpu_add_120_69 : quality evaluated 100% success 
+// Note: u_cpu_add_216_59 : quality evaluated 100% success 
+// Note: u_cpu_alu_lt_12_53 : quality evaluated 100% success 
+// Note: u_cpu_alu_lt_13_44 : quality evaluated 100% success 
+// Note: u_cpu_alu_sll_11_35 : quality evaluated 100% success 
+// Note: u_cpu_alu_sra_16_44 : quality evaluated 100% success 
+// Note: u_cpu_alu_srl_15_35 : quality evaluated 100% success 
+// Note: u_cpu_alu_sub_10_35_Y_u_cpu_alu_add_9_35 : quality evaluated 91% success 
+// Note: u_cpu_fetch_add_48_40 : quality evaluated 100% success 
+// Note: u_cpu_gte_112_51_Y_u_cpu_lt_111_51 : quality evaluated 100% success 
+// Note: u_cpu_gte_114_42_Y_u_cpu_lt_113_42 : quality evaluated 100% success 
+// Note: u_fabric_u_accel_u_array_ROW[3].COL[3].u_pe/ADD_TC_OP_Y_final_adder_add_38_32 : quality evaluated 100% success 
+// Note: u_fabric_u_timer_gte_24_25 : quality evaluated 100% success 
+// Command: analyze_datapath -flowgraph -verbose
+// Note: Remodeled 64 index-out-of-range logic (Total: 128)
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[3].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[0].COL[3].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[1].COL[0].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[1].COL[0].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[2].COL[0].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[2].COL[0].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[3].COL[0].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[3].COL[0].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: u_fabric/u_accel/u_array/ROW[3].COL[3].u_pe/mul_20_28: quality evaluated 100% success, complexity = 1.02
+// Note: u_fabric/u_accel/u_array/ROW[3].COL[3].u_pe/add_38_32: quality evaluated 98% success, complexity = 1.11
+// Note: Resource sharing is detected for the following operators
+module: (G) pe  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe_0  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe_1  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe_2  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[0].COL[3].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe_3  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[1].COL[0].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe_4  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[2].COL[0].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe_5  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[3].COL[0].u_pe/mul_20_28(*s8,*s8,s16)
+module: (G) pe  (R) <ungrouped>
+    (small size)    u_fabric/u_accel/u_array/ROW[3].COL[3].u_pe/mul_20_28(*s8,*s8,s16)
+0
+CPU time     : 160.99  seconds
+Elapse time  : 257     seconds
+Memory usage : 323.63  M bytes
+// Command: add_compared_points -all
+// Warning: Golden has 5 unmapped key points which will not be compared
+// 2598 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF    BBOX      Total   
+--------------------------------------------------------------------------------
+Equivalent           34     2551   13        2598    
+================================================================================
+Compare results of instance/output/pin equivalences and/or sequential merge      
+================================================================================
+Compared points      DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           10        10      
+================================================================================
+CPU time     : 185.42  seconds
+Elapse time  : 271     seconds
+Memory usage : 323.95  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+CPU time     : 185.71  seconds
+Elapse time  : 271     seconds
+Memory usage : 329.49  M bytes
+// Command: set_system_mode setup
+0
+// Command: usage
+CPU time     : 185.71  seconds
+Memory usage : 329.49  M bytes
+0
+Processed 10 out of 10 module pairs	EQ: 10	NEQ: 0	ABORT: 0
+
+================================================================================
+Module Comparison Results
+--------------------------------------------------------------------------------
+Equivalent                     10
+--------------------------------------------------------------------------------
+Total                          10/10
+--------------------------------------------------------------------------------
+Hierarchical compare : Equivalent 
+================================================================================
+0
+// Command: report_hier_compare_result -dynamicflattened
+0
+// Command: report_verification -hier -verbose
+================================================================================
+                            Verification Report
+--------------------------------------------------------------------------------
+Category                                                                  Count
+--------------------------------------------------------------------------------
+1. Non-standard modeling options used:                                      1
+     Tri-stated output:                                        checked
+     Revised X signals set to E:                               yes
+     Floating signals tied to Z:                               no *
+     Command "add clock" for clock-gating:                     not used
+--------------------------------------------------------------------------------
+2. Incomplete verification:                                                 0
+     All primary outputs are mapped:                           yes
+     Not-mapped DFF/DLAT is detected:                          no
+     All mapped points are added as compare points:            yes
+     All compared points are compared:                         yes
+     User added black box:                                     no
+     Black box mapped with different module name:              no
+     Empty module is not black boxed:                          no
+     Command "add ignore outputs" used:                        no
+     Always false constraints detected:                        no
+     Verified pin-equivalent outputs are unmapped:             no
+--------------------------------------------------------------------------------
+3. User modification to design:                                             0
+     Change gate type:                                         no
+     Change wire:                                              no
+     Primary input added by user:                              no
+--------------------------------------------------------------------------------
+4. Conformal Constraint Designer clock domain crossing checks recommended:  0
+     Multiple clocks in the design:                            no
+--------------------------------------------------------------------------------
+5. Design ambiguity:                                                        0
+     Duplicate module definition:                              no
+     Black box due to undefined cells:                         no
+     Golden design has abnormal ratio of unreachable gates:    no
+     Ratio of golden unreachable gates:                        5%
+     Revised design has abnormal ratio of unreachable gates:   no
+     Ratio of revised unreachable gates:                       0%
+     All primary input bus ordering is consistent:             yes
+     All primary output bus ordering is consistent:            yes
+     DFF/DLAT not compared due to disabled clock port(s):        0
+     Always X compared point is detected:                      not checked
+--------------------------------------------------------------------------------
+6. Compare Results:                                                        PASS
+     Total Equivalent modules  = 10
+================================================================================
+pass
+// Command: write_verification_information
+// Verification information is written to rtl_fv_map_db.
+0
+// Command: report_verification_information
+// Generating reports on verification information at /home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz/rtl_fv_map_db...
+LEC run scores:
+================================================================================
+Step                Score     Range          
+--------------------------------------------------------------------------------
+result_status       10        10             
+runtime             10        10             
+mapping             10        10             
+sequential_constant 10        10             
+sequential_merge    10        10             
+sequential_phase    10        10             
+datapath_analysis   10        10             
+combinational_loop  5         10             
+mismatch_detection  5         10             
+overall             80        90             
+================================================================================
+LEC results versus attributes:
+================================================================================
+Attribute           Total     Inconsistency  Combined Table                
+--------------------------------------------------------------------------------
+sequential_constant 110       0              sequential_constant.json      
+sequential_merge    10        0              sequential_merge.json         
+sequential_phase    2813      0              sequential_phase.json         
+================================================================================
+The tables can be viewed directly using web interface.
+// Done with reporting verification information.
+0
+// Command: set lec_version_required "18.20330"
+18.20330
+// Command: if {$lec_version >= $lec_version_required} {
+//              report_implementation_information
+//          }
+// Command: report_implementation_information
+// Reporting implementation information...
+// Information summary:
+================================================================================
+        Information Category     Total      Used    Unused  Rejected     Abort
+--------------------------------------------------------------------------------
+   Sequential instance phase      2911      2813        98         0         0
+               Phase mapping         0         0         0         0         0
+         Sequential constant        21        21         0         0         0
+            Sequential merge        10        10         0         0         0
+      Sequential unreachable       580       452       128         0         0
+      Sequential duplication         0         0         0         0         0
+       Boundary optimization       122        95        27         0         0
+          Synthesis equation        29        29         0         0         0
+  Combinational loop breaker         0         0         0         0         0
+================================================================================
+0
+// Command: set_system_mode lec
+0
+// Command: puts "No of compare points = [get_compare_points -count]"
+// Command: get_compare_points -count
+No of compare points = 2608
+// Command: puts "No of diff points    = [get_compare_points -NONequivalent -count]"
+// Command: get_compare_points -NONequivalent -count
+No of diff points    = 0
+// Command: puts "No of abort points   = [get_compare_points -abort -count]"
+// Command: get_compare_points -abort -count
+No of abort points   = 0
+// Command: puts "No of unknown points = [get_compare_points -unknown -count]"
+// Command: get_compare_points -unknown -count
+No of unknown points = 0
+// Command: if {[get_compare_points -count] == 0} {
+//              puts "---------------------------------"
+//              puts "ERROR: No compare points detected"
+//              puts "---------------------------------"
+//          }
+// Command: get_compare_points -count
+// Command: if {[get_compare_points -NONequivalent -count] > 0} {
+//              puts "------------------------------------"
+//              puts "ERROR: Different Key Points detected"
+//              puts "------------------------------------"
+//          }
+// Command: get_compare_points -NONequivalent -count
+// Command: if {[get_compare_points -abort -count] > 0} {
+//              puts "-----------------------------"
+//              puts "ERROR: Abort Points detected "
+//              puts "-----------------------------"
+//          }
+// Command: get_compare_points -abort -count
+// Command: if {[get_compare_points -unknown -count] > 0} {
+//              puts "----------------------------------"
+//              puts "ERROR: Unknown Key Points detected"
+//              puts "----------------------------------"
+//          }
+// Command: get_compare_points -unknown -count
+// Command: set lec_version_required "19.10100"
+19.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//          analyze_results -logfiles /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/conformal_clock_gating.log
+//          }
+// Command: analyze_results -logfiles /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/conformal_clock_gating.log
+// Analyzing logfile '/home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_clock_gating_1794803320_73811/conformal_clock_gating.log'
+// Warning: Analyze results collects information from the log file but does not
+//          qualify the execution or completeness of the run.
+// Logfile Results
+================================================================================
+|                  Conformal Version |24.10-s300 
+|                        Root Module |soc_top 
+|                           CPU Time |185 sec
+|                       Elapsed Time |269 sec
+|                             Memory |329.49 MB
+|              Power Grid Comparison |N/A 
+|               Power Intent Compare |N/A 
+|           Supply Power Consistency |N/A 
+|        Retention Power Consistency |N/A 
+|             Compare Power Crossing |N/A 
+|                     LEC Comparison |PASS 
+|                 Flatten Comparison |PASS 
+|            Hierarchical Comparison |PASS 
+|                      Logfile Lines |2719 
+|                       Logfile Name |conformal_clock_gating.log 
+|              Logfile Modified Time |Mon Nov 16 14:54:51 2026 
+|         Implementation Information |fv/soc_top, fv/soc_top 
+|       Set Verification Information |/home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz/fv_map_soc_top_100mhz_clock_gatingv_db, /home/s23521798/soc_project/soc_backend/work_syn_clock_gating_100mhz/rtl_fv_map_db 
+|      Read Verification Information |N/A 
+|                   Analysis Elapsed |0.2 sec
+|                    Runtime / #Gate |0.0 sec
+|                Maximum Use Threads |4 
+|Matched back-to-back isolation cell |N/A 
+|            Time-consuming commands | 1. analyze datapath: 159s(59.11%) (execute 20 time(s))
+|                                    | 2. compare: 72s(26.77%) (execute 11 time(s))
+|                                    | 3. set system mode: 15s(5.58%) (execute 22 time(s))
+================================================================================
+           
+// Usage Breakdown Summary
+================================================================================
+|Command                   |  Total Elapse Time|  Total CPU Time|    Peak Memory
+--------------------------------------------------------------------------------
+|read library              |                2 s|             1 s|      134.24 MB
+|read design -golden       |                1 s|             1 s|       96.59 MB
+|read design -revised      |                1 s|             0 s|      172.05 MB
+|write hier_compare dofile |                8 s|             4 s|      183.01 MB
+|run hier_compare          |              224 s|           161 s|      329.49 MB
+================================================================================
+           
+// Critical Warnings
+================================================================================
+|Occurrence|Warning
+--------------------------------------------------------------------------------
+|40        |(RTL7.3) Array index in RHS might be out of range
+|13        |(RTL7.4) Array index in LHS might be out of range
+|11        |(RTL7.10a) Comparison with different data sizes
+|7         |(RTL5.3) Case expressions/items are resized
+================================================================================
+           
+           
+// Flatten Comparison Summary:
+--------------------------------------------------------------------------------
+// Flatten Compare #1
+               
+// Compare result: Equivalent
+// Compare commands:
+  1. compare (line: 281)
+--------------------------------------------------------------------------------
+               
+           
+// Hierarchical Comparison Information
+--------------------------------------------------------------------------------
+// Hierarchical Run #1
+             
+// Write Dofile Command          : write_hier_compare_dofile hier_tmp2.lec.do -verbose -noexact_pin_match -constraint -usage -replace -balanced_extraction -input_output_pin_equivalence -prepend_string "report_design_data; report_unmapped_points -summary; report_unmapped_points -notmapped; analyze_datapath -module -verbose; eval analyze_datapath $DATAPATH_SOLVER_OPTION -verbose" (line: 713)
+  # module pair(s) are written for hierarchical comparison: 10
+  # module pair(s) non-balanced instantiations: 1
+// Run Hier_compare Command      : run_hier_compare hier_tmp2.lec.do -dynamic_hierarchy (line: 938)
+// Hierarchical Compare Result   : Equivalent
+// Smart instance selection      : Disable
+           
+// Hierarchical Comparison Statistics
+================================================================================
+|     Modules|       Total|         Max|         Min|         Avg
+--------------------------------------------------------------------------------
+|          10|         229|         114|           5|          23
+================================================================================
+  Modules: Total number of modules.
+  Total: Sum of all module runtimes(sec).
+  Max: Runtime of module with longest runtime.
+  Min: Runtime of module with shortest runtime.
+  Avg: Average runtime of all modules.
+           
+// Bottleneck Modules: 
+// Note: Report skipped due to brief overall runtime
+ 
+// Smart LEC Parallel Hierarchical Comparison Analysis
+// Note: Analysis is skipped due to brief overall runtime
+// Datapath Result Report
+  9 Resource sharing is detected
+--------------------------------------------------------------------------------
+               
+// Resource usages of analysis: Cpu=0.31s Mem=303MB
+0
+// Command: vpxmode
+// Command: exit -f
