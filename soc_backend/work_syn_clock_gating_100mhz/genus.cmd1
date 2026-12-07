@@ -1,0 +1,53 @@
+# Cadence Genus(TM) Synthesis Solution, Version 21.10-p002_1, built Aug 20 2021 10:13:13
+
+# Date: Mon Nov 16 14:12:26 2026
+# Host: asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*35physical cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+# OS:   CentOS Linux release 7.9.2009 (Core)
+
+set_db max_cpus_per_server 1
+read_db ../outputs/checkpoints/soc_top_100mhz_clock_gating_1794803320_73811/post_opt.db
+help *operand*
+info commands *operand*
+help lp_insert_operand_isolation
+get_db lp_insert_operand_isolation
+set_db lp_insert_operand_isolation true
+get_db lp_insert_operand_isolation
+set_db lp_insert_operand_isolation true
+get_db lp_insert_operand_isolation
+grep -nEi 'threshold_voltage_group|default_threshold_voltage_group|HVT|LVT|SVT' \
+/home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib \
+/home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib
+help lp_leakage_optimization_weight
+help max_leakage_power
+help leakage_power_effort
+syn_opt -help
+set_db leakage_power_effort high
+get_db leakage_power_effort
+set_db design:soc_top .max_leakage_power 0.0
+syn_opt -incremental
+report_qor
+report_timing
+set leak_tag "[clock seconds]_[pid]"
+set leak_rpt /home/s23521798/soc_project/soc_backend/reports/leakage_recovery_$leak_tag
+file mkdir $leak_rpt
+report_qor > [file join $leak_rpt qor.rpt]
+report_area > [file join $leak_rpt area.rpt]
+report_gates > [file join $leak_rpt gates.rpt]
+report_power > [file join $leak_rpt power_estimate.rpt]
+report_clocks > [file join $leak_rpt clocks.rpt]
+report_clock_gating > [file join $leak_rpt clock_gating.rpt]
+report_timing -cost_group clk -max_paths 20 > [file join $leak_rpt timing_setup.rpt]
+report_timing -cost_group cg_enable_group_clk -max_paths 5 > [file join $leak_rpt timing_gating_enable.rpt]
+report_design_rules > [file join $leak_rpt design_rules.rpt]
+check_design -all > [file join $leak_rpt design_check.rpt]
+check_timing_intent -verbose > [file join $leak_rpt timing_intent.rpt]
+write_sdc > [file join $leak_rpt constraints_export.sdc]
+set leak_fd [open [file join $leak_rpt experiment_notes.txt] w]
+puts $leak_fd "Experiment: leakage recovery after clock gating."
+puts $leak_fd "leakage_power_effort: [get_db leakage_power_effort]"
+puts $leak_fd "max_leakage_power: [get_db design:soc_top .max_leakage_power]"
+puts $leak_fd "HVT/LVT usage has NOT been confirmed."
+puts $leak_fd "Decision: keep the pre-leakage clock-gating candidate for PD validation."
+close $leak_fd
+puts "Reports saved in: $leak_rpt"
+exit

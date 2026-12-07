@@ -1,0 +1,18 @@
+create_rc_corner -name rc_slow -T 125 -cap_table /home/s23521798/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl
+create_rc_corner -name rc_fast -T 0 -cap_table /home/s23521798/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl
+
+create_library_set -name lib_slow -timing {/home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib}
+create_library_set -name lib_fast -timing {/home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib}
+
+create_delay_corner -name corner_slow -library_set lib_slow -rc_corner rc_slow
+create_delay_corner -name corner_fast -library_set lib_fast -rc_corner rc_fast
+
+create_constraint_mode -name func_mode -sdc_files {/home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_100mhz_cg_keep_blocks_1795365219_5732/soc_top_100mhz_cg_keep_blocks.sdc}
+
+create_analysis_view -name view_setup -constraint_mode func_mode -delay_corner corner_slow
+create_analysis_view -name view_hold -constraint_mode func_mode -delay_corner corner_fast
+
+set_analysis_view -setup {view_setup} -hold {view_hold}
+globalNetConnect VDD -type pgpin -pin VDD -inst * 
+globalNetConnect VSS -type pgpin -pin VSS -inst *
+setTieHiLoMode -cell {TIEHI TIELO}

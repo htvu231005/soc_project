@@ -1,0 +1,11 @@
+Begin: Design checking
+        Messages issued during checks:
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| ID                | Severity  | Count       | Description                                                                                                                 |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| IMPPP-4422        | error     | 20          | Followpin wire is missing at row {%f %f}. This may cause PG connectivity issues for cells that are placed at this location. |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+		(Real time: 0:00:01.0, Memory: 2590.4M)
+
+**INFO: Identified 20 error(s) and 0 warning(s) during 'check_design -type {place}'.
+End: Design checking

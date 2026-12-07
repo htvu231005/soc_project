@@ -1,0 +1,54 @@
+# Cadence Genus(TM) Synthesis Solution, Version 21.10-p002_1, built Aug 20 2021 10:13:13
+
+# Date: Sat Nov 21 16:19:35 2026
+# Host: asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*35physical cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+# OS:   CentOS Linux release 7.9.2009 (Core)
+
+set_db max_cpus_per_server 1
+read_db /home/s23521798/soc_project/soc_backend/outputs/checkpoints/cpu_internal_ungroup_1795167726_117269
+read_db /home/s23521798/soc_project/soc_backend/outputs/checkpoints/cpu_internal_ungroup_1795167726_117269/before_ungroup.db
+set_db auto_ungroup none
+set selected_hinsts {}
+foreach h [get_db hinsts] {
+    if {
+        [regexp {^hinst:soc_top/u_cpu/(alu|decoder|fetch|regfile)$} $h] ||
+        [regexp {^hinst:soc_top/u_fabric/u_uart/(u_rxf|u_txf)$} $h] ||
+        [regexp {^hinst:soc_top/u_fabric/u_accel/(u_if|u_array)$} $h] ||
+        [regexp {^hinst:soc_top/u_fabric/u_accel/u_array/ROW\[[0-3]\]\.COL\[[0-3]\]\.u_pe$} $h]
+    } {
+        lappend selected_hinsts $h
+    }
+}
+foreach h $selected_hinsts {
+    puts $h
+}
+llength $selected_hinsts
+if {[llength $selected_hinsts] != 24} {
+    error "Expected 24 instances; inspect the selection before ungroup"
+}
+foreach h [lsort -decreasing $selected_hinsts] {
+    puts "Ungrouping: $h"
+    ungroup $h
+}
+syn_opt -incremental
+set rt_sync_regs {}
+foreach {pattern expected} {
+    *u_rst*sync_reg*       2
+    *u_uart*rx_meta_reg*   1
+    *u_uart*rx_sync_reg*   1
+    *u_gpio*din_meta_reg* 16
+    *u_gpio*din_sync_reg* 16
+} {
+    set regs [get_db insts $pattern]
+
+    if {[llength $regs] != $expected} {
+        error "Unexpected synchronizer count for $pattern"
+    }
+
+    set rt_sync_regs [concat $rt_sync_regs $regs]
+}
+set_db $rt_sync_regs .dont_retime true
+retime -min_delay -effort high design:soc_top
+report_qor
+report_timing -max_paths 10
+exit

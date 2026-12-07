@@ -1,0 +1,27 @@
+# Cadence Genus(TM) Synthesis Solution, Version 21.10-p002_1, built Aug 20 2021 10:13:13
+
+# Date: Mon Nov 23 00:08:48 2026
+# Host: asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*35physical cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+# OS:   CentOS Linux release 7.9.2009 (Core)
+
+set_db max_cpus_per_server 1
+read_db /home/s23521798/soc_project/soc_backend/outputs/checkpoints
+read_db /home/s23521798/soc_project/soc_backend/outputs/checkpoints/soc_top_100mhz_cg_keep_blocks_post_opt_1795366627_5732.db
+set rt_sync_regs {}
+foreach {pattern expected} {
+    *u_rst*sync_reg*       2
+    *u_uart*rx_meta_reg*   1
+    *u_uart*rx_sync_reg*   1
+    *u_gpio*din_meta_reg* 16
+    *u_gpio*din_sync_reg* 16
+} {
+    set regs [get_db insts $pattern]
+
+    if {[llength $regs] != $expected} {
+        error "Unexpected synchronizer count for $pattern"
+    }
+
+    set rt_sync_regs [concat $rt_sync_regs $regs]
+}
+report_qor
+exit

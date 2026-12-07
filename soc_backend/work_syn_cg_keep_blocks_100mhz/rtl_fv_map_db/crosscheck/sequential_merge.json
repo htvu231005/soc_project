@@ -1,0 +1,121 @@
+{
+ "filetype": "conformal-table",
+ "data": [
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[1].COL[0].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[0].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[2].COL[0].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[0].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[3].COL[0].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[0].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[0].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[1].COL[1].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[1].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[2].COL[1].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[1].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[3].COL[1].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[1].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[1].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[1].COL[2].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[2].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[2].COL[2].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[2].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  },
+  {
+   "Object": "/u_fabric/u_accel/u_array/ROW[3].COL[2].u_pe/valid_out_reg",
+   "Type": "DFF",
+   "Design": "G",
+   "User Setup representative": "/u_fabric/u_accel/u_array_ROW[0].COL[2].u_pe_valid_out_reg",
+   "LEC representative": "/u_fabric/u_accel/u_array/ROW[0].COL[2].u_pe/valid_out_reg",
+   "User Setup phase": "+",
+   "LEC phase": "+",
+   "highlite": 0
+  }
+ ],
+ "cols": [
+  {
+   "key": "Object"
+  },
+  {
+   "key": "Type"
+  },
+  {
+   "key": "Design"
+  },
+  {
+   "key": "User Setup representative"
+  },
+  {
+   "key": "LEC representative"
+  },
+  {
+   "key": "User Setup phase"
+  },
+  {
+   "key": "LEC phase"
+  }
+ ],
+ "sort": [
+  "-highlite"
+ ]
+}
