@@ -1,0 +1,10 @@
+Design: soc_top; Target 125 MHz (period 8.0 ns); Keep 14 blocks + Clock Gating.
+Efforts: high/high/high + syn_opt -incremental; dp_analytical_opt extreme; dp_area_mode false; dp_sharing advanced.
+Over-constraint during synthesis: setup uncertainty 1.20 ns -> restored to 0.20 ns before final reports & write_sdc.
+Clock gating: enabled before elaborate; lp_clock_gating_min_flops 4; 36 sync FFs excluded.
+Hierarchy: auto_ungroup none; manual ungroup of 24 selected children before syn_generic.
+RTL source: /home/s23521798/soc_project/soc_backend/rtl
+SDC source: /home/s23521798/soc_project/soc_backend/sdc/sdc_top_125mhz.sdc
+Working directory for LEC (preserve fv/): /home/s23521798/soc_project/soc_backend/work_syn_cg_keep_blocks_125mhz
+Libraries: /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
+Note: UART_DIV RTL default remains 434 (program DIV=1085 in software for 125 MHz @ 115200 baud).

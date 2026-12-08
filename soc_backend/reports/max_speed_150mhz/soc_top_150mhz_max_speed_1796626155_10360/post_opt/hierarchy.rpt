@@ -1,0 +1,10 @@
+hinst:soc_top/u_cpu
+hinst:soc_top/u_fabric
+hinst:soc_top/u_fabric/u_accel
+hinst:soc_top/u_fabric/u_apb
+hinst:soc_top/u_fabric/u_apb_mux
+hinst:soc_top/u_fabric/u_gpio
+hinst:soc_top/u_fabric/u_rst
+hinst:soc_top/u_fabric/u_sram
+hinst:soc_top/u_fabric/u_timer
+hinst:soc_top/u_fabric/u_uart

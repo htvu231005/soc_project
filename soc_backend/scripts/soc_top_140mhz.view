@@ -1,0 +1,51 @@
+# MMMC configuration for soc_top @ 140 MHz (Innovus 21.19 Legacy UI).
+# Auto-detects the latest 140 MHz synthesis output directory if syn_dir is not preset.
+
+set pdk  /home/s23521798/PDK_GPDK45
+set root /home/s23521798/soc_project/soc_backend
+
+if {![info exists syn_dir] || ![file isdirectory $syn_dir]} {
+    set _dirs [lsort -dictionary [glob -nocomplain -directory [file join $root outputs synthesis] -type d soc_top_140mhz_cg_keep_blocks_*]]
+    if {[llength $_dirs] == 0} {
+        error "No soc_top_140mhz_cg_keep_blocks_* directory found under [file join $root outputs synthesis]"
+    }
+    set syn_dir [lindex $_dirs end]
+}
+
+set sdc_140 [file join $syn_dir soc_top_140mhz_cg_keep_blocks.sdc]
+if {![file isfile $sdc_140]} {
+    error "Missing 140 MHz SDC file: $sdc_140"
+}
+
+# Prefer extended CapTbl on server; fall back to basic CapTbl if unavailable.
+set cap_ext   /home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl
+set cap_basic /home/s23521798/gpdk045_v_6_0/soce/gpdk045.basic.CapTbl
+if {[file isfile $cap_ext]} {
+    set cap $cap_ext
+} else {
+    set cap $cap_basic
+}
+puts "MMMC 140 MHz -> SDC: $sdc_140"
+puts "MMMC 140 MHz -> CapTbl: $cap"
+
+create_rc_corner -name rc_slow -T 125 -cap_table $cap
+create_rc_corner -name rc_fast -T 0   -cap_table $cap
+
+create_library_set -name lib_slow -timing [list \
+    [file join $pdk lib slow_vdd1v0_basiccells.lib] \
+    [file join $pdk lib sram_2k_macro.lib]]
+
+create_library_set -name lib_fast -timing [list \
+    [file join $pdk lib fast_vdd1v0_basicCells.lib] \
+    [file join $pdk lib sram_2k_macro.lib]]
+
+create_delay_corner -name corner_slow -library_set lib_slow -rc_corner rc_slow
+create_delay_corner -name corner_fast -library_set lib_fast -rc_corner rc_fast
+
+create_constraint_mode -name func_mode -sdc_files [list $sdc_140]
+
+create_analysis_view -name view_setup -constraint_mode func_mode -delay_corner corner_slow
+create_analysis_view -name view_hold  -constraint_mode func_mode -delay_corner corner_fast
+
+set_analysis_view -setup {view_setup} -hold {view_hold}
+

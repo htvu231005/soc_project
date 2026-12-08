@@ -1,0 +1,14 @@
+PRESENT hinst:soc_top/u_cpu
+PRESENT hinst:soc_top/u_i2axi
+PRESENT hinst:soc_top/u_d2axi
+PRESENT hinst:soc_top/u_fabric
+PRESENT hinst:soc_top/u_fabric/u_accel
+PRESENT hinst:soc_top/u_fabric/u_xbar
+PRESENT hinst:soc_top/u_fabric/u_apb
+PRESENT hinst:soc_top/u_fabric/u_apb_mux
+PRESENT hinst:soc_top/u_fabric/u_gpio
+PRESENT hinst:soc_top/u_fabric/u_uart
+PRESENT hinst:soc_top/u_fabric/u_timer
+PRESENT hinst:soc_top/u_fabric/u_rst
+PRESENT hinst:soc_top/u_fabric/u_sram
+PRESENT hinst:soc_top/u_fabric/u_sram_ctrl

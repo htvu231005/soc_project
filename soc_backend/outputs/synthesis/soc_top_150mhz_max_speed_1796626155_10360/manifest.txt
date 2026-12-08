@@ -1,0 +1,9 @@
+Design: soc_top; Target 150 MHz (period 6.667 ns); Tier B (Max-Speed, No Clock Gating).
+Efforts: high/high/high + syn_opt -incremental; dp_analytical_opt extreme; dp_area_mode false; dp_sharing advanced.
+Over-constraint during syn_generic/map/opt: setup uncertainty 0.85 ns -> restored to 0.20 ns before final reports & write_sdc.
+Clock gating: DISABLED (lp_insert_clock_gating false) to maximize setup slack.
+Hierarchy: auto_ungroup none; manual ungroup of 28 modules (24 children + u_i2axi/u_d2axi/u_xbar/u_sram_ctrl); 10 major blocks preserved.
+RTL source: /home/s23521798/soc_project/soc_backend/rtl
+SDC source: /home/s23521798/soc_project/soc_backend/sdc/sdc_top_150mhz.sdc
+Working directory for LEC (preserve fv/): /home/s23521798/soc_project/soc_backend/work_syn_max_speed_150mhz
+Libraries: /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib
