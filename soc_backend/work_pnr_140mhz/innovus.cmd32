@@ -1,0 +1,236 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Dec 14 04:38:52 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+setMultiCpuUsage -localCpu 1
+restoreDesign ../outputs/pnr_140mhz/checkpoints/03c_core_clean_0106.enc.dat/ soc_top
+setEcoMode -batchMode true -refinePlace true
+ecoChangeCell -inst FE_PHC661_gpio_oe_1 -cell BUFX8
+ecoAddRepeater -term FE_PHC661_gpio_oe_1/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC661_gpio_oe_1/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC661_gpio_oe_1/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC653_gpio_oe_0 -cell BUFX8
+ecoAddRepeater -term FE_PHC653_gpio_oe_0/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC653_gpio_oe_0/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC653_gpio_oe_0/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC663_gpio_oe_4 -cell BUFX8
+ecoAddRepeater -term FE_PHC663_gpio_oe_4/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC663_gpio_oe_4/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC663_gpio_oe_4/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC657_gpio_oe_3 -cell BUFX8
+ecoAddRepeater -term FE_PHC657_gpio_oe_3/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC657_gpio_oe_3/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC657_gpio_oe_3/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC635_gpio_oe_5 -cell BUFX8
+ecoAddRepeater -term FE_PHC635_gpio_oe_5/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC635_gpio_oe_5/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC635_gpio_oe_5/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC637_gpio_oe_12 -cell BUFX8
+ecoAddRepeater -term FE_PHC637_gpio_oe_12/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC637_gpio_oe_12/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC637_gpio_oe_12/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC647_gpio_oe_11 -cell BUFX8
+ecoAddRepeater -term FE_PHC647_gpio_oe_11/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC647_gpio_oe_11/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC647_gpio_oe_11/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC641_gpio_oe_9 -cell BUFX8
+ecoAddRepeater -term FE_PHC641_gpio_oe_9/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC641_gpio_oe_9/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC641_gpio_oe_9/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC627_gpio_oe_13 -cell BUFX8
+ecoAddRepeater -term FE_PHC627_gpio_oe_13/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC627_gpio_oe_13/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC627_gpio_oe_13/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC667_gpio_oe_10 -cell BUFX8
+ecoAddRepeater -term FE_PHC667_gpio_oe_10/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC667_gpio_oe_10/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC667_gpio_oe_10/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC659_gpio_oe_8 -cell BUFX8
+ecoAddRepeater -term FE_PHC659_gpio_oe_8/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC659_gpio_oe_8/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC659_gpio_oe_8/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC625_gpio_oe_14 -cell BUFX8
+ecoAddRepeater -term FE_PHC625_gpio_oe_14/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC625_gpio_oe_14/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC625_gpio_oe_14/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC665_gpio_out_7 -cell BUFX8
+ecoAddRepeater -term FE_PHC665_gpio_out_7/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC665_gpio_out_7/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC665_gpio_out_7/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC643_gpio_out_8 -cell BUFX8
+ecoAddRepeater -term FE_PHC643_gpio_out_8/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC643_gpio_out_8/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC643_gpio_out_8/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC655_gpio_oe_6 -cell BUFX8
+ecoAddRepeater -term FE_PHC655_gpio_oe_6/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC655_gpio_oe_6/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC655_gpio_oe_6/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC649_gpio_out_3 -cell BUFX8
+ecoAddRepeater -term FE_PHC649_gpio_out_3/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC649_gpio_out_3/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC649_gpio_out_3/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC639_gpio_out_12 -cell BUFX8
+ecoAddRepeater -term FE_PHC639_gpio_out_12/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC639_gpio_out_12/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC639_gpio_out_12/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC645_gpio_out_1 -cell BUFX8
+ecoAddRepeater -term FE_PHC645_gpio_out_1/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC645_gpio_out_1/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC645_gpio_out_1/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC629_gpio_out_15 -cell BUFX8
+ecoAddRepeater -term FE_PHC629_gpio_out_15/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC629_gpio_out_15/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC629_gpio_out_15/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC631_gpio_out_13 -cell BUFX8
+ecoAddRepeater -term FE_PHC631_gpio_out_13/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC631_gpio_out_13/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC631_gpio_out_13/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC633_gpio_out_14 -cell BUFX8
+ecoAddRepeater -term FE_PHC633_gpio_out_14/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC633_gpio_out_14/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC633_gpio_out_14/A -cell DLY2X1
+ecoAddRepeater -term FE_PHC363_gpio_out_2/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC363_gpio_out_2/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC363_gpio_out_2/A -cell DLY2X1
+ecoAddRepeater -term FE_PHC355_gpio_out_10/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC355_gpio_out_10/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC355_gpio_out_10/A -cell DLY2X1
+ecoAddRepeater -term FE_PHC365_gpio_out_11/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC365_gpio_out_11/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC365_gpio_out_11/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC619_gpio_out_9 -cell BUFX8
+ecoAddRepeater -term FE_PHC619_gpio_out_9/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC619_gpio_out_9/A -cell DLY4X1
+ecoChangeCell -inst FE_PHC651_gpio_oe_2 -cell BUFX8
+ecoAddRepeater -term FE_PHC651_gpio_oe_2/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC651_gpio_oe_2/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC623_gpio_oe_15 -cell BUFX8
+ecoAddRepeater -term FE_PHC623_gpio_oe_15/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC623_gpio_oe_15/A -cell DLY2X1
+ecoChangeCell -inst FE_PHC621_gpio_out_0 -cell BUFX8
+ecoAddRepeater -term FE_PHC621_gpio_out_0/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC621_gpio_out_0/A -cell DLY2X1
+ecoAddRepeater -term FE_PHC351_gpio_out_5/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC351_gpio_out_5/A -cell DLY2X1
+ecoAddRepeater -term FE_PHC361_gpio_out_6/A -cell DLY4X1
+ecoAddRepeater -term FE_PHC361_gpio_out_6/A -cell DLY2X1
+ecoAddRepeater -term FE_PHC353_gpio_out_4/A -cell DLY2X1
+setEcoMode -batchMode false
+checkPlace
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold
+report_timing -early -from [all_registers] -to [all_registers] -max_paths 3
+report_timing -early -to {gpio_oe[7]} -max_paths 1
+setEcoMode -reset
+setEcoMode -batchMode true -refinePlace true
+ecoAddRepeater -term FE_PHC341_gpio_oe_7/A -cell DLY2X1
+ecoAddRepeater -term {u_fabric/u_gpio/dir_reg[8]/D} -cell BUFX3
+ecoAddRepeater -term {u_fabric/u_gpio/dir_reg[0]/D} -cell BUFX3
+ecoAddRepeater -term {u_fabric/u_gpio/dir_reg[3]/D} -cell BUFX3
+setEcoMode -batchMode false
+timeDesign -postCTS -hold
+timeDesign -postCTS -drvReports
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc
+setEcoMode -reset
+setEcoMode -batchMode true -refinePlace true
+ecoChangeCell -inst FE_ECOC2242_FE_PHN644_gpio_out_1 -cell DLY4X4
+ecoAddRepeater -term FE_ECOC2242_FE_PHN644_gpio_out_1/A -cell DLY1X4
+ecoChangeCell -inst FE_ECOC2252_FE_PHN632_gpio_out_14 -cell DLY4X4
+ecoAddRepeater -term FE_ECOC2252_FE_PHN632_gpio_out_14/A -cell DLY1X4
+ecoChangeCell -inst FE_ECOC2237_FE_PHN648_gpio_out_3 -cell DLY4X4
+ecoChangeCell -inst FE_ECOC2236_FE_PHN648_gpio_out_3 -cell DLY4X4
+ecoAddRepeater -term FE_ECOC2236_FE_PHN648_gpio_out_3/A -cell DLY1X4
+ecoChangeCell -inst u_fabric/u_sram/FE_PHC534_sram_wdata_31 -cell DLY3X4
+ecoChangeCell -inst u_fabric/u_sram/FE_PHC532_sram_wdata_20 -cell DLY3X4
+ecoChangeCell -inst u_fabric/u_sram/FE_PHC533_sram_wdata_22 -cell DLY3X4
+ecoChangeCell -inst {u_fabric/u_sram_ctrl/rmw_addr_reg[2]} -cell DFFQX1
+ecoChangeCell -inst {u_fabric/u_sram_ctrl/rmw_addr_reg[1]} -cell DFFQX1
+ecoChangeCell -inst {u_fabric/u_sram_ctrl/rmw_strb_reg[2]} -cell DFFQX1
+ecoChangeCell -inst {u_fabric/u_uart/u_txf_mem_reg[3][4]} -cell DFFQX1
+ecoChangeCell -inst {u_fabric/u_uart/u_txf_mem_reg[3][5]} -cell DFFQX1
+ecoChangeCell -inst {u_fabric/u_uart/u_txf_mem_reg[2][0]} -cell DFFQX1
+ecoChangeCell -inst u_fabric/u_timer/g12423 -cell NAND2X1
+ecoChangeCell -inst u_fabric/u_timer/g12458 -cell NAND2X1
+ecoChangeCell -inst u_fabric/u_timer/g12433 -cell NAND2X1
+ecoChangeCell -inst u_fabric/u_timer/g12428 -cell NAND2X1
+ecoChangeCell -inst u_fabric/u_timer/g12431 -cell NAND2X1
+ecoChangeCell -inst u_fabric/u_timer/g11579 -cell NAND2X2
+ecoChangeCell -inst u_fabric/u_gpio/g2820 -cell AOI22X1
+ecoChangeCell -inst u_cpu/g64034 -cell AOI22X2
+ecoChangeCell -inst u_cpu/g64042 -cell AOI22X2
+ecoChangeCell -inst u_cpu/g64033 -cell AOI22X2
+ecoChangeCell -inst u_cpu/g64036 -cell AOI22X2
+ecoChangeCell -inst u_cpu/g64030 -cell AOI22X2
+ecoChangeCell -inst u_fabric/u_gpio/g3200 -cell AOI22X2
+ecoChangeCell -inst u_fabric/u_gpio/g3199 -cell AOI22X2
+ecoChangeCell -inst u_fabric/u_sram_ctrl/g3614 -cell AO21X2
+ecoChangeCell -inst u_fabric/u_sram_ctrl/g3607 -cell AO21X2
+ecoChangeCell -inst u_fabric/u_sram_ctrl/g3602 -cell AO21X2
+ecoChangeCell -inst u_fabric/u_sram_ctrl/g3605 -cell AO21X2
+ecoChangeCell -inst u_fabric/u_sram_ctrl/g3627 -cell AO21X2
+ecoChangeCell -inst u_fabric/u_sram_ctrl/g3609 -cell AO21X2
+ecoChangeCell -inst {u_fabric/u_sram/rbank_reg[0]} -cell SDFFQX2
+ecoChangeCell -inst {u_fabric/u_xbar/r_own_reg[3]} -cell DFFHQX2
+ecoChangeCell -inst {u_cpu/fetch_instr_reg[29]} -cell DFFHQX2
+ecoChangeCell -inst u_fabric/u_gpio/g3207 -cell INVX6
+ecoChangeCell -inst u_fabric/u_timer/g11613 -cell AOI222X2
+ecoChangeCell -inst u_fabric/u_gpio/g3122 -cell OAI21X1
+ecoChangeCell -inst u_fabric/u_timer/g12018 -cell XNOR2X2
+setEcoMode -batchMode false
+checkPlace
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold
+setEcoMode -reset
+setEcoMode -batchMode true -refinePlace true
+ecoChangeCell -inst u_fabric/u_gpio/g2839 -cell NOR2X4
+ecoChangeCell -inst {u_fabric/u_uart/u_txf_mem_reg[3][3]} -cell DFFQX1
+setEcoMode -batchMode false
+checkPlace
+reportCongestion -overflow
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -holdtimeDesign -postCTS -hold
+timeDesign -postCTS -holdtimeDesign -postCTS -hold
+timeDesign -postCTS -hold
+timeDesign -postCTS -hold
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold
+setEcoMode -reset
+setEcoMode -batchMode true -refinePlace true
+ecoChangeCell -inst u_fabric/u_gpio/g2860 -cell NAND2BX2
+setEcoMode -batchMode false
+checkPlace
+reportCongestion -overflow
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold
+globalNetConnect VDD -type pgpin -pin VDD -inst *
+globalNetConnect VSS -type pgpin -pin VSS -inst *
+verifyConnectivity -type special -net {VDD VSS}
+setOptMode -reset
+setEcoMode -reset
+report_ccopt_skew_groups -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_skew_groups.rpt
+report_ccopt_clock_trees -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_clock_trees.rpt
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/check_place_postcts.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/congestion_postcts.rpt
+report_power > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/power_postcts.rpt
+timeDesign -postCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_setup
+timeDesign -postCTS -hold -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_hold
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03_cts_140mhz.enc
+report_timing -late -max_paths 3
+report_timing -early -from [all_registers] -to [all_registers] -max_paths 3
+verifyConnectivity -type special -net {VDD VSS}

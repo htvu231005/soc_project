@@ -1,0 +1,12 @@
+=== CELL STATS: 06_final_03_cts_140mhz ===
+Total insts : 17290
+CLKBUF/INV  : 156
+DLY* cells  : 316
+DLY4X1      : 67
+DLY4X4      : 4
+DLY3X4      : 3
+DLY2X1      : 58
+DLY1X4      : 142
+BUFX3       : 366
+BUFX8       : 58
+CLKBUFX20   : 1

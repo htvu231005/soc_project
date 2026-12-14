@@ -1,11 +1,11 @@
 # ==============================================================================
 # Innovus 21.19 Legacy UI — Bước 1: Import + Floorplan + Powerplan (140 MHz)
-# - Mật độ khởi tạo Floorplan: 0.67 (tương đương ~75% Core Utilization sau khi trừ Halo 8 um), bật 4 CPU (-localCpu 4).
+# - Mật độ khởi tạo Floorplan: 0.77 (77%), bật 4 CPU (-localCpu 4).
 # - Giữ nguyên kiến trúc 4 SRAM macro ở 4 góc + 53 chân IO + lưới nguồn M7/M8.
 # - Tự động xuất báo cáo kiểm tra và lưu checkpoint sang thư mục 140 MHz.
 # Cách chạy trong <soc_backend>/work_pnr_140mhz:
 #   innovus
-#   source ../scripts/pnr_01_floorplan_powerplan_140mhz.tcl
+#   source ../scripts/01_floorplan_powerplan_140mhz.tcl
 # ==============================================================================
 
 set root /home/s23521798/soc_project/soc_backend
@@ -48,8 +48,8 @@ init_design
 setDesignMode -process 45
 setMultiCpuUsage -localCpu 4
 
-# 3. Khởi tạo Floorplan với tỷ lệ vuông 1.0, mật độ 67% (0.67), lề Die-to-Core 15 um mỗi cạnh
-floorPlan -site CoreSite -coreMarginsBy die -r 1.0 0.67 15 15 15 15
+# 3. Khởi tạo Floorplan với tỷ lệ vuông 1.0, mật độ 77% (0.77), lề Die-to-Core 15 um mỗi cạnh
+floorPlan -site CoreSite -coreMarginsBy die -r 1.0 0.77 15 15 15 15
 
 # Lấy tọa độ khung Die và khung Core để tính vị trí đặt macro, chân IO và lưới nguồn
 lassign [lindex [dbGet top.fPlan.box] 0]     dx0 dy0 dx1 dy1
@@ -172,7 +172,7 @@ sroute -connect {blockPin} -nets {VDD VSS} \
 
 # 7. Kiểm tra chất lượng Floorplan & Powerplan, xuất báo cáo và lưu checkpoint
 puts "=================================================================="
-puts "STEP 1 DONE: FLOORPLAN (0.67) + POWERPLAN 140 MHz VERIFICATION"
+puts "STEP 1 DONE: FLOORPLAN (0.77) + POWERPLAN 140 MHz VERIFICATION"
 puts "=================================================================="
 checkFPlan -reportUtil -outFile [file join $rpt_dir check_fplan.rpt]
 checkPinAssignment -outFile [file join $rpt_dir check_pin_assignment.rpt]
@@ -184,4 +184,4 @@ saveDesign [file join $ckpt_dir 01_floorplan_powerplan_140mhz.enc]
 puts "Saved reports to: $rpt_dir"
 puts "Saved checkpoint to: [file join $ckpt_dir 01_floorplan_powerplan_140mhz.enc]"
 puts "If DRC=0 and Connectivity=0, proceed in the SAME Innovus session with:"
-puts "  source ../scripts/pnr_02_place_cts_route_140mhz.tcl"
+puts "  source ../scripts/placement_140mhz.tcl"

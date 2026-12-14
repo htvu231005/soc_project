@@ -1,0 +1,65 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Sun Dec 13 03:19:57 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+setMultiCpuUsage -localCpu 1
+restoreDesign ../outputs/pnr_140mhz/checkpoints/02_placement_140mhz.enc.dat/ soc_top
+timeDesign -preCTS -drvReports
+setDesignMode -process 45
+setMultiCpuUsage -localCpu 4
+set_ccopt_property buffer_cells {CLKBUFX3 CLKBUFX4 CLKBUFX8 CLKBUFX12 CLKBUFX16}
+set_ccopt_property inverter_cells {CLKINVX3 CLKINVX4 CLKINVX8 CLKINVX12 CLKINVX16}
+set_ccopt_property target_skew 0.060
+set_ccopt_property target_max_trans 0.150
+setAnalysisMode -analysisType onChipVariation -cppr both
+add_ndr -name CLK_2W2S -width_multiplier {Metal3 2 Metal4 2 Metal5 2 Metal6 2} -spacing_multiplier {Metal3 2 Metal4 2 Metal5 2 Metal6 2}
+create_route_type -name clk_trunk_rule -non_default_rule CLK_2W2S -top_preferred_layer Metal6 -bottom_preferred_layer Metal3
+set_ccopt_property route_type clk_trunk_rule -net_type trunk
+create_ccopt_clock_tree_spec -file /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_140mhz.spec
+get_ccopt_clock_trees
+ccopt_check_and_flatten_ilms_no_restore
+set_ccopt_property cts_is_sdc_clock_root -pin clk true
+create_ccopt_clock_tree -name clk -source clk -no_skew_group
+set_ccopt_property target_max_trans_sdc -delay_corner corner_slow -early -clock_tree clk 0.100
+set_ccopt_property target_max_trans_sdc -delay_corner corner_slow -late -clock_tree clk 0.100
+set_ccopt_property clock_period -pin clk 7.143
+set_ccopt_property timing_connectivity_info {}
+create_ccopt_skew_group -name clk/func_mode -sources clk -auto_sinks
+set_ccopt_property include_source_latency -skew_group clk/func_mode true
+set_ccopt_property extracted_from_clock_name -skew_group clk/func_mode clk
+set_ccopt_property extracted_from_constraint_mode_name -skew_group clk/func_mode func_mode
+set_ccopt_property extracted_from_delay_corners -skew_group clk/func_mode {corner_slow corner_fast}
+check_ccopt_clock_tree_convergence
+get_ccopt_property auto_design_state_for_ilms
+ccopt_design
+report_ccopt_skew_groups -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_skew_groups.rpt
+report_ccopt_clock_trees -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_clock_trees.rpt
+setOptMode -maxDensity 0.99 -setupTargetSlack 0.150 -holdTargetSlack 0.020
+optDesign -postCTS -drv
+optDesign -postCTS -hold
+optDesign -postCTS -hold -incr
+optDesign -postCTS -incr
+setOptMode -setupTargetSlack 0.000 -holdTargetSlack 0.000
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/check_place_postcts.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/congestion_postcts.rpt
+timeDesign -postCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_setup
+timeDesign -postCTS -hold -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_hold
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03_cts_140mhz.enc
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold

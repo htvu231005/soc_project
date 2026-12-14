@@ -1,0 +1,961 @@
+[12/14 12:11:52      0s] 
+[12/14 12:11:52      0s] Cadence Innovus(TM) Implementation System.
+[12/14 12:11:52      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/14 12:11:52      0s] 
+[12/14 12:11:52      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/14 12:11:52      0s] Options:	-no_gui -log /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/innovus.log -files /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/_dump_one.tcl 
+[12/14 12:11:52      0s] Date:		Mon Dec 14 12:11:52 2026
+[12/14 12:11:52      0s] Host:		asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+[12/14 12:11:52      0s] OS:		CentOS Linux 7 (Core)
+[12/14 12:11:52      0s] 
+[12/14 12:11:52      0s] License:
+[12/14 12:11:52      0s] 		[12:11:52.445793] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+[12/14 12:11:53      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/14 12:11:53      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[12/14 12:12:07     15s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+[12/14 12:12:10     17s] @(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+[12/14 12:12:10     17s] @(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/14 12:12:10     17s] @(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+[12/14 12:12:10     17s] @(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+[12/14 12:12:10     17s] @(#)CDS: CPE v21.19-s026
+[12/14 12:12:10     17s] @(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[12/14 12:12:10     17s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[12/14 12:12:10     17s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/14 12:12:10     17s] @(#)CDS: RCDB 11.15.0
+[12/14 12:12:10     17s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[12/14 12:12:10     17s] @(#)CDS: SystemPlanner-21.18-10439 (21.18) (2023-03-01 15:40:03+0800)
+[12/14 12:12:10     17s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_27855_asiclab_s23521798_gmVko4.
+
+[12/14 12:12:10     17s] Change the soft stacksize limit to 0.2%RAM (322 mbytes). Set global soft_stack_size_limit to change the value.
+[12/14 12:12:12     19s] 
+[12/14 12:12:12     19s] **INFO:  MMMC transition support version v31-84 
+[12/14 12:12:12     19s] 
+[12/14 12:12:12     19s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[12/14 12:12:12     19s] <CMD> suppressMessage ENCEXT-2799
+[12/14 12:12:12     19s] <CMD> getVersion
+[12/14 12:12:12     19s] <CMD> getVersion
+[12/14 12:12:12     19s] <CMD> getVersion
+[12/14 12:12:13     19s] [INFO] Loading PVS 23.11 fill procedures
+[12/14 12:12:13     19s] **WARN: Tk package not loaded. The PVS fill DRC monitor is disabled.
+[12/14 12:12:13     19s] Sourcing file "/home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/_dump_one.tcl" ...
+[12/14 12:12:13     19s] <CMD> is_common_ui_mode
+[12/14 12:12:13     19s] <CMD> restoreDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat soc_top
+[12/14 12:12:13     19s] #% Begin load design ... (date=12/14 12:12:13, mem=680.6M)
+[12/14 12:12:14     20s] Loading design 'soc_top' saved by 'Innovus' '21.19-s058_1' on 'Mon Dec 14 04:43:49 2026'.
+[12/14 12:12:14     20s] % Begin Load MMMC data ... (date=12/14 12:12:14, mem=681.5M)
+[12/14 12:12:14     20s] % End Load MMMC data ... (date=12/14 12:12:14, total cpu=0:00:00.0, real=0:00:00.0, peak res=682.6M, current mem=682.6M)
+[12/14 12:12:14     20s] 
+[12/14 12:12:14     20s] Loading LEF file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/lef/gsclib045_tech.lef ...
+[12/14 12:12:14     20s] 
+[12/14 12:12:14     20s] Loading LEF file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/lef/gsclib045_macro_local.lef ...
+[12/14 12:12:14     20s] Set DBUPerIGU to M2 pitch 400.
+[12/14 12:12:14     21s] 
+[12/14 12:12:14     21s] Loading LEF file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/lef/sram_2k_macro.lef ...
+[12/14 12:12:14     21s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/14 12:12:14     21s] Type 'man IMPLF-200' for more detail.
+[12/14 12:12:14     21s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[12/14 12:12:14     21s] Loading view definition file from /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/viewDefinition.tcl
+[12/14 12:12:14     21s] Reading lib_slow timing library '/home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib' ...
+[12/14 12:12:14     21s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib)
+[12/14 12:12:15     21s] Read 480 cells in library 'slow_vdd1v0' 
+[12/14 12:12:15     21s] Reading lib_slow timing library '/home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib' ...
+[12/14 12:12:15     21s] **WARN: (TECHLIB-302):	No function defined for cell 'sram_2k_macro'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib)
+[12/14 12:12:15     21s] Read 1 cells in library 'sram_2k_macro_lib' 
+[12/14 12:12:15     21s] Reading lib_fast timing library '/home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib' ...
+[12/14 12:12:15     22s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib)
+[12/14 12:12:15     22s] Read 480 cells in library 'fast_vdd1v0' 
+[12/14 12:12:15     22s] Ending "PreSetAnalysisView" (total cpu=0:00:01.2, real=0:00:01.0, peak res=755.8M, current mem=702.2M)
+[12/14 12:12:15     22s] *** End library_loading (cpu=0.02min, real=0.02min, mem=23.9M, fe_cpu=0.37min, fe_real=0.38min, fe_mem=976.3M) ***
+[12/14 12:12:15     22s] % Begin Load netlist data ... (date=12/14 12:12:15, mem=702.3M)
+[12/14 12:12:15     22s] *** Begin netlist parsing (mem=976.3M) ***
+[12/14 12:12:15     22s] Created 481 new cells from 3 timing libraries.
+[12/14 12:12:15     22s] Reading netlist ...
+[12/14 12:12:15     22s] Backslashed names will retain backslash and a trailing blank character.
+[12/14 12:12:15     22s] Reading verilogBinary netlist '/home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.v.bin'
+[12/14 12:12:15     22s] 
+[12/14 12:12:15     22s] *** Memory Usage v#1 (Current mem = 985.270M, initial mem = 486.113M) ***
+[12/14 12:12:15     22s] *** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=985.3M) ***
+[12/14 12:12:15     22s] % End Load netlist data ... (date=12/14 12:12:15, total cpu=0:00:00.1, real=0:00:00.0, peak res=716.7M, current mem=716.7M)
+[12/14 12:12:15     22s] Set top cell to soc_top.
+[12/14 12:12:15     22s] Hooked 961 DB cells to tlib cells.
+[12/14 12:12:15     22s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=730.0M, current mem=730.0M)
+[12/14 12:12:15     22s] Starting recursive module instantiation check.
+[12/14 12:12:15     22s] No recursion found.
+[12/14 12:12:15     22s] Building hierarchical netlist for Cell soc_top ...
+[12/14 12:12:15     22s] *** Netlist is unique.
+[12/14 12:12:15     22s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[12/14 12:12:15     22s] ** info: there are 1154 modules.
+[12/14 12:12:15     22s] ** info: there are 17283 stdCell insts.
+[12/14 12:12:15     22s] ** info: there are 4 macros.
+[12/14 12:12:15     22s] 
+[12/14 12:12:15     22s] *** Memory Usage v#1 (Current mem = 1046.695M, initial mem = 486.113M) ***
+[12/14 12:12:15     22s] *info: set bottom ioPad orient R0
+[12/14 12:12:15     22s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/14 12:12:15     22s] Type 'man IMPFP-3961' for more detail.
+[12/14 12:12:15     22s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/14 12:12:15     22s] Type 'man IMPFP-3961' for more detail.
+[12/14 12:12:15     22s] Start create_tracks
+[12/14 12:12:16     22s] Loading preference file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/gui.pref.tcl ...
+[12/14 12:12:16     22s] ##  Process: 45            (User Set)               
+[12/14 12:12:16     22s] ##     Node: (not set)                           
+[12/14 12:12:16     22s] 
+##  Check design process and node:  
+##  Design tech node is not set.
+
+[12/14 12:12:16     22s] Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+[12/14 12:12:16     22s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/14 12:12:16     22s] 	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+[12/14 12:12:16     22s] 	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+[12/14 12:12:16     22s] 	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+[12/14 12:12:16     22s] **INFO: Hold fixing will be done using "DLY4X1 DLY3X1 DLY2X1 DLY1X4 DLY2X4 BUFX3 BUFX4 BUFX6 BUFX8" only.
+[12/14 12:12:16     22s] **WARN: (IMPOPT-3602):	The specified path group name reg2cgate is not defined.
+[12/14 12:12:16     22s] Type 'man IMPOPT-3602' for more detail.
+[12/14 12:12:16     22s] Effort level <high> specified for reg2cgate path_group
+[12/14 12:12:16     22s] Slack adjustment of -0 applied on reg2cgate path_group
+[12/14 12:12:16     22s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[12/14 12:12:16     22s] Type 'man IMPOPT-3602' for more detail.
+[12/14 12:12:16     22s] Effort level <high> specified for reg2reg path_group
+[12/14 12:12:16     22s] Slack adjustment of -0 applied on reg2reg path_group
+[12/14 12:12:16     22s] Slack adjustment of -0 applied on <default> path group
+[12/14 12:12:16     22s] **WARN: (IMPOPT-3602):	The specified path group name tdgp_reg2reg_default is not defined.
+[12/14 12:12:16     22s] Type 'man IMPOPT-3602' for more detail.
+[12/14 12:12:16     22s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[12/14 12:12:16     22s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[12/14 12:12:16     22s] Change floorplan default-technical-site to 'CoreSite'.
+[12/14 12:12:16     22s] Extraction setup Delayed 
+[12/14 12:12:16     22s] *Info: initialize multi-corner CTS.
+[12/14 12:12:16     22s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1020.4M, current mem=764.5M)
+[12/14 12:12:16     23s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/14 12:12:16     23s] Summary for sequential cells identification: 
+[12/14 12:12:16     23s]   Identified SBFF number: 104
+[12/14 12:12:16     23s]   Identified MBFF number: 0
+[12/14 12:12:16     23s]   Identified SB Latch number: 0
+[12/14 12:12:16     23s]   Identified MB Latch number: 0
+[12/14 12:12:16     23s]   Not identified SBFF number: 16
+[12/14 12:12:16     23s]   Not identified MBFF number: 0
+[12/14 12:12:16     23s]   Not identified SB Latch number: 0
+[12/14 12:12:16     23s]   Not identified MB Latch number: 0
+[12/14 12:12:16     23s]   Number of sequential cells which are not FFs: 32
+[12/14 12:12:16     23s] Total number of combinational cells: 318
+[12/14 12:12:16     23s] Total number of sequential cells: 152
+[12/14 12:12:16     23s] Total number of tristate cells: 10
+[12/14 12:12:16     23s] Total number of level shifter cells: 0
+[12/14 12:12:16     23s] Total number of power gating cells: 0
+[12/14 12:12:16     23s] Total number of isolation cells: 0
+[12/14 12:12:16     23s] Total number of power switch cells: 0
+[12/14 12:12:16     23s] Total number of pulse generator cells: 0
+[12/14 12:12:16     23s] Total number of always on buffers: 0
+[12/14 12:12:16     23s] Total number of retention cells: 0
+[12/14 12:12:16     23s] Total number of physical cells: 0
+[12/14 12:12:16     23s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/14 12:12:16     23s] Total number of usable buffers: 16
+[12/14 12:12:16     23s] List of unusable buffers:
+[12/14 12:12:16     23s] Total number of unusable buffers: 0
+[12/14 12:12:16     23s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/14 12:12:16     23s] Total number of usable inverters: 19
+[12/14 12:12:16     23s] List of unusable inverters:
+[12/14 12:12:16     23s] Total number of unusable inverters: 0
+[12/14 12:12:16     23s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/14 12:12:16     23s] Total number of identified usable delay cells: 8
+[12/14 12:12:16     23s] List of identified unusable delay cells:
+[12/14 12:12:16     23s] Total number of identified unusable delay cells: 0
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Deleting Cell Server Begin ...
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Deleting Cell Server End ...
+[12/14 12:12:16     23s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1027.1M, current mem=1027.1M)
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/14 12:12:16     23s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/14 12:12:16     23s] Summary for sequential cells identification: 
+[12/14 12:12:16     23s]   Identified SBFF number: 104
+[12/14 12:12:16     23s]   Identified MBFF number: 0
+[12/14 12:12:16     23s]   Identified SB Latch number: 0
+[12/14 12:12:16     23s]   Identified MB Latch number: 0
+[12/14 12:12:16     23s]   Not identified SBFF number: 16
+[12/14 12:12:16     23s]   Not identified MBFF number: 0
+[12/14 12:12:16     23s]   Not identified SB Latch number: 0
+[12/14 12:12:16     23s]   Not identified MB Latch number: 0
+[12/14 12:12:16     23s]   Number of sequential cells which are not FFs: 32
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] Trim Metal Layers:
+[12/14 12:12:16     23s]  Visiting view : view_setup
+[12/14 12:12:16     23s]    : PowerDomain = none : Weighted F : unweighted  = 37.90 (1.000) with rcCorner = 0
+[12/14 12:12:16     23s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/14 12:12:16     23s]  Visiting view : view_hold
+[12/14 12:12:16     23s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 1
+[12/14 12:12:16     23s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Deleting Cell Server Begin ...
+[12/14 12:12:16     23s] 
+[12/14 12:12:16     23s] TimeStamp Deleting Cell Server End ...
+[12/14 12:12:16     23s] Reading floorplan file - /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.fp.gz (mem = 1307.9M).
+[12/14 12:12:16     23s] % Begin Load floorplan data ... (date=12/14 12:12:16, mem=1026.8M)
+[12/14 12:12:16     23s] *info: reset 20121 existing net BottomPreferredLayer and AvoidDetour
+[12/14 12:12:16     23s] Deleting old partition specification.
+[12/14 12:12:17     23s] Set FPlanBox to (0 0 674000 668800)
+[12/14 12:12:17     23s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/14 12:12:17     23s] Type 'man IMPFP-3961' for more detail.
+[12/14 12:12:17     23s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/14 12:12:17     23s] Type 'man IMPFP-3961' for more detail.
+[12/14 12:12:17     23s] Start create_tracks
+[12/14 12:12:17     23s]  ... processed partition successfully.
+[12/14 12:12:17     23s] Reading binary special route file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.fp.spr.gz (Created by Innovus v21.19-s058_1 on Mon Dec 14 04:43:48 2026, version: 1)
+[12/14 12:12:17     23s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1027.5M, current mem=1027.5M)
+[12/14 12:12:17     23s] There are 94 nets with weight being set
+[12/14 12:12:17     23s] There are 94 nets with bottomPreferredRoutingLayer being set
+[12/14 12:12:17     23s] There are 94 nets with avoidDetour being set
+[12/14 12:12:17     23s] Extracting standard cell pins and blockage ...... 
+[12/14 12:12:17     23s] Pin and blockage extraction finished
+[12/14 12:12:17     23s] % End Load floorplan data ... (date=12/14 12:12:17, total cpu=0:00:00.1, real=0:00:01.0, peak res=1028.2M, current mem=1028.2M)
+[12/14 12:12:17     23s] Reading congestion map file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.route.congmap.gz ...
+[12/14 12:12:17     23s] % Begin Load SymbolTable ... (date=12/14 12:12:17, mem=1028.4M)
+[12/14 12:12:17     23s] Suppress "**WARN ..." messages.
+[12/14 12:12:17     23s] routingBox: (0 0) (674000 668800)
+[12/14 12:12:17     23s] coreBox:    (30000 30020) (644000 638780)
+[12/14 12:12:17     23s] Un-suppress "**WARN ..." messages.
+[12/14 12:12:17     23s] % End Load SymbolTable ... (date=12/14 12:12:17, total cpu=0:00:00.1, real=0:00:00.0, peak res=1032.5M, current mem=1032.5M)
+[12/14 12:12:17     23s] Loading place ...
+[12/14 12:12:17     23s] % Begin Load placement data ... (date=12/14 12:12:17, mem=1032.5M)
+[12/14 12:12:17     23s] Reading placement file - /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.place.gz.
+[12/14 12:12:17     23s] ** Reading stdCellPlacement_binary (Created by Innovus v21.19-s058_1 on Mon Dec 14 04:43:48 2026, version# 2) ...
+[12/14 12:12:17     23s] Read Views for adaptive view pruning ...
+[12/14 12:12:17     23s] Read 0 views from Binary DB for adaptive view pruning
+[12/14 12:12:17     23s] *** Completed restorePlace (cpu=0:00:00.1 real=0:00:00.0 mem=1314.9M) ***
+[12/14 12:12:17     23s] Total net length = 3.484e+05 (1.602e+05 1.881e+05) (ext = 6.227e+03)
+[12/14 12:12:17     23s] % End Load placement data ... (date=12/14 12:12:17, total cpu=0:00:00.1, real=0:00:00.0, peak res=1036.9M, current mem=1036.1M)
+[12/14 12:12:17     23s] Reading PG file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on       Mon Dec 14 04:43:48 2026)
+[12/14 12:12:17     23s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1311.9M) ***
+[12/14 12:12:17     23s] % Begin Load routing data ... (date=12/14 12:12:17, mem=1036.6M)
+[12/14 12:12:17     23s] Reading routing file - /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.route.gz.
+[12/14 12:12:18     23s] Reading Innovus routing data (Created by Innovus v21.19-s058_1 on Mon Dec 14 04:43:48 2026 Format: 20.1) ...
+[12/14 12:12:18     23s] *** Total 18420 nets are successfully restored.
+[12/14 12:12:18     23s] *** Completed restoreRoute (cpu=0:00:00.2 real=0:00:01.0 mem=1333.9M) ***
+[12/14 12:12:18     23s] % End Load routing data ... (date=12/14 12:12:18, total cpu=0:00:00.3, real=0:00:01.0, peak res=1059.8M, current mem=1058.9M)
+[12/14 12:12:18     23s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[12/14 12:12:18     23s] Reading property file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.prop
+[12/14 12:12:18     23s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1337.9M) ***
+[12/14 12:12:18     23s] Reading dirtyarea snapshot file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/soc_top.db.da.gz (Create by Innovus v21.19-s058_1 on Mon Dec 14 04:43:48 2026, version: 6).
+[12/14 12:12:19     24s] eee: readRCCornerMetaData, file read unsuccessful: /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/extraction/extractionMetaData.gz
+[12/14 12:12:19     24s] Extraction setup Started 
+[12/14 12:12:19     24s] 
+[12/14 12:12:19     24s] Trim Metal Layers:
+[12/14 12:12:19     24s] Initializing multi-corner RC extraction with 2 active RC Corners ...
+[12/14 12:12:19     24s] Reading Capacitance Table File /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/mmmc/gpdk045.extended.CapTbl ...
+[12/14 12:12:19     24s] Cap table was created using Encounter 09.11-s082_1.
+[12/14 12:12:19     24s] Process name: gpdk045.
+[12/14 12:12:19     24s] Reading Capacitance Table File /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/mmmc/gpdk045.extended.CapTbl ...
+[12/14 12:12:19     24s] Cap table was created using Encounter 09.11-s082_1.
+[12/14 12:12:19     24s] Process name: gpdk045.
+[12/14 12:12:19     24s] Importing multi-corner RC tables ... 
+[12/14 12:12:19     24s] Summary of Active RC-Corners : 
+[12/14 12:12:19     24s]  
+[12/14 12:12:19     24s]  Analysis View: view_setup
+[12/14 12:12:19     24s]     RC-Corner Name        : rc_slow
+[12/14 12:12:19     24s]     RC-Corner Index       : 0
+[12/14 12:12:19     24s]     RC-Corner Temperature : 125 Celsius
+[12/14 12:12:19     24s]     RC-Corner Cap Table   : '/home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/mmmc/gpdk045.extended.CapTbl'
+[12/14 12:12:19     24s]     RC-Corner PreRoute Res Factor         : 1
+[12/14 12:12:19     24s]     RC-Corner PreRoute Cap Factor         : 1
+[12/14 12:12:19     24s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/14 12:12:19     24s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/14 12:12:19     24s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/14 12:12:19     24s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/14 12:12:19     24s]  
+[12/14 12:12:19     24s]  Analysis View: view_hold
+[12/14 12:12:19     24s]     RC-Corner Name        : rc_fast
+[12/14 12:12:19     24s]     RC-Corner Index       : 1
+[12/14 12:12:19     24s]     RC-Corner Temperature : 0 Celsius
+[12/14 12:12:19     24s]     RC-Corner Cap Table   : '/home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03d_all_timing_0_viol.enc.dat/libs/mmmc/gpdk045.extended.CapTbl'
+[12/14 12:12:19     24s]     RC-Corner PreRoute Res Factor         : 1
+[12/14 12:12:19     24s]     RC-Corner PreRoute Cap Factor         : 1
+[12/14 12:12:19     24s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/14 12:12:19     24s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/14 12:12:19     24s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/14 12:12:19     24s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/14 12:12:19     24s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/14 12:12:19     24s] 
+[12/14 12:12:19     24s] Trim Metal Layers:
+[12/14 12:12:19     24s] LayerId::1 widthSet size::4
+[12/14 12:12:19     24s] LayerId::2 widthSet size::4
+[12/14 12:12:19     24s] LayerId::3 widthSet size::5
+[12/14 12:12:19     24s] LayerId::4 widthSet size::5
+[12/14 12:12:19     24s] LayerId::5 widthSet size::5
+[12/14 12:12:19     24s] LayerId::6 widthSet size::5
+[12/14 12:12:19     24s] LayerId::7 widthSet size::4
+[12/14 12:12:19     24s] LayerId::8 widthSet size::4
+[12/14 12:12:19     24s] LayerId::9 widthSet size::4
+[12/14 12:12:19     24s] LayerId::10 widthSet size::4
+[12/14 12:12:19     24s] LayerId::11 widthSet size::3
+[12/14 12:12:19     24s] Updating RC grid for preRoute extraction ...
+[12/14 12:12:19     24s] eee: pegSigSF::1.070000
+[12/14 12:12:19     24s] Initializing multi-corner capacitance tables ... 
+[12/14 12:12:20     25s] Initializing multi-corner resistance tables ...
+[12/14 12:12:20     25s] eee: l::1 avDens::0.096887 usedTrk::1840.377926 availTrk::18995.137278 sigTrk::1840.377926
+[12/14 12:12:20     25s] eee: l::2 avDens::0.234806 usedTrk::4052.778077 availTrk::17260.078167 sigTrk::4052.778077
+[12/14 12:12:20     25s] eee: l::3 avDens::0.255368 usedTrk::4952.739197 availTrk::19394.550446 sigTrk::4952.739197
+[12/14 12:12:20     25s] eee: l::4 avDens::0.195398 usedTrk::4293.572305 availTrk::21973.500000 sigTrk::4293.572305
+[12/14 12:12:20     25s] eee: l::5 avDens::0.167824 usedTrk::4365.109076 availTrk::26010.000000 sigTrk::4365.109076
+[12/14 12:12:20     25s] eee: l::6 avDens::0.072378 usedTrk::1349.052340 availTrk::18639.000000 sigTrk::1349.052340
+[12/14 12:12:20     25s] eee: l::7 avDens::0.036782 usedTrk::1115.592631 availTrk::30330.000000 sigTrk::1115.592631
+[12/14 12:12:20     25s] eee: l::8 avDens::0.022962 usedTrk::691.054533 availTrk::30096.000000 sigTrk::691.054533
+[12/14 12:12:20     25s] eee: l::9 avDens::0.047415 usedTrk::388.330412 availTrk::8190.000000 sigTrk::388.330412
+[12/14 12:12:20     25s] eee: l::10 avDens::0.031367 usedTrk::59.002047 availTrk::1881.000000 sigTrk::59.002047
+[12/14 12:12:20     25s] eee: l::11 avDens::0.046891 usedTrk::89.467836 availTrk::1908.000000 sigTrk::89.467836
+[12/14 12:12:20     25s] {RT rc_slow 0 11 11 {8 0} {10 0} 2}
+[12/14 12:12:20     25s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.329547 uaWl=1.000000 uaWlH=0.557933 aWlH=0.000000 lMod=0 pMax=0.886700 pMod=79 wcR=0.772700 newSi=0.001600 wHLS=1.931750 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[12/14 12:12:20     25s] Start generating vias ..
+[12/14 12:12:20     25s] #create default rule from bind_ndr_rule rule=0x7f5c9bf1df50 0x7f5c777a4568
+[12/14 12:12:20     25s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 via=610195162 routing_via=1
+[12/14 12:12:20     25s] #Skip building auto via since it is not turned on.
+[12/14 12:12:20     25s] Extracting standard cell pins and blockage ...... 
+[12/14 12:12:20     25s] Pin and blockage extraction finished
+[12/14 12:12:20     25s] Via generation completed.
+[12/14 12:12:20     25s] % Begin Load power constraints ... (date=12/14 12:12:20, mem=1148.9M)
+[12/14 12:12:20     25s] % End Load power constraints ... (date=12/14 12:12:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1155.4M, current mem=1155.4M)
+[12/14 12:12:20     25s] % Begin load AAE data ... (date=12/14 12:12:20, mem=1200.3M)
+[12/14 12:12:21     26s] AAE DB initialization (MEM=1520.84 CPU=0:00:00.1 REAL=0:00:00.0) 
+[12/14 12:12:21     26s] % End load AAE data ... (date=12/14 12:12:21, total cpu=0:00:00.7, real=0:00:01.0, peak res=1209.8M, current mem=1209.8M)
+[12/14 12:12:21     26s] Restoring CCOpt config...
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/14 12:12:21     26s] Summary for sequential cells identification: 
+[12/14 12:12:21     26s]   Identified SBFF number: 104
+[12/14 12:12:21     26s]   Identified MBFF number: 0
+[12/14 12:12:21     26s]   Identified SB Latch number: 0
+[12/14 12:12:21     26s]   Identified MB Latch number: 0
+[12/14 12:12:21     26s]   Not identified SBFF number: 16
+[12/14 12:12:21     26s]   Not identified MBFF number: 0
+[12/14 12:12:21     26s]   Not identified SB Latch number: 0
+[12/14 12:12:21     26s]   Not identified MB Latch number: 0
+[12/14 12:12:21     26s]   Number of sequential cells which are not FFs: 32
+[12/14 12:12:21     26s]  Visiting view : view_setup
+[12/14 12:12:21     26s]    : PowerDomain = none : Weighted F : unweighted  = 37.80 (1.000) with rcCorner = 0
+[12/14 12:12:21     26s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/14 12:12:21     26s]  Visiting view : view_hold
+[12/14 12:12:21     26s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 1
+[12/14 12:12:21     26s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/14 12:12:21     26s]   Extracting original clock gating for clk...
+[12/14 12:12:21     26s]     clock_tree clk contains 2816 sinks and 84 clock gates.
+[12/14 12:12:21     26s]   Extracting original clock gating for clk done.
+[12/14 12:12:21     26s]   The skew group clk/func_mode was created. It contains 2816 sinks and 1 sources.
+[12/14 12:12:21     26s]   The skew group clk/func_mode was created. It contains 2816 sinks and 1 sources.
+[12/14 12:12:21     26s] **WARN: (IMPCCOPT-2332):	The property locked_originally is deprecated. It still works, but it may be removed in a future release.
+[12/14 12:12:21     26s] **WARN: (IMPCCOPT-2332):	The property locked_originally is deprecated. It still works, but it may be removed in a future release.
+[12/14 12:12:21     26s] **WARN: (IMPCCOPT-2332):	The property locked_originally is deprecated. It still works, but it may be removed in a future release.
+[12/14 12:12:21     26s] **WARN: (IMPCCOPT-2332):	The property locked_originally is deprecated. It still works, but it may be removed in a future release.
+[12/14 12:12:21     26s] Restoring CCOpt config done.
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Deleting Cell Server Begin ...
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Deleting Cell Server End ...
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/14 12:12:21     26s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/14 12:12:21     26s] Summary for sequential cells identification: 
+[12/14 12:12:21     26s]   Identified SBFF number: 104
+[12/14 12:12:21     26s]   Identified MBFF number: 0
+[12/14 12:12:21     26s]   Identified SB Latch number: 0
+[12/14 12:12:21     26s]   Identified MB Latch number: 0
+[12/14 12:12:21     26s]   Not identified SBFF number: 16
+[12/14 12:12:21     26s]   Not identified MBFF number: 0
+[12/14 12:12:21     26s]   Not identified SB Latch number: 0
+[12/14 12:12:21     26s]   Not identified MB Latch number: 0
+[12/14 12:12:21     26s]   Number of sequential cells which are not FFs: 32
+[12/14 12:12:21     26s] Total number of combinational cells: 318
+[12/14 12:12:21     26s] Total number of sequential cells: 152
+[12/14 12:12:21     26s] Total number of tristate cells: 10
+[12/14 12:12:21     26s] Total number of level shifter cells: 0
+[12/14 12:12:21     26s] Total number of power gating cells: 0
+[12/14 12:12:21     26s] Total number of isolation cells: 0
+[12/14 12:12:21     26s] Total number of power switch cells: 0
+[12/14 12:12:21     26s] Total number of pulse generator cells: 0
+[12/14 12:12:21     26s] Total number of always on buffers: 0
+[12/14 12:12:21     26s] Total number of retention cells: 0
+[12/14 12:12:21     26s] Total number of physical cells: 0
+[12/14 12:12:21     26s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/14 12:12:21     26s] Total number of usable buffers: 15
+[12/14 12:12:21     26s] List of unusable buffers: CLKBUFX2
+[12/14 12:12:21     26s] Total number of unusable buffers: 1
+[12/14 12:12:21     26s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/14 12:12:21     26s] Total number of usable inverters: 19
+[12/14 12:12:21     26s] List of unusable inverters:
+[12/14 12:12:21     26s] Total number of unusable inverters: 0
+[12/14 12:12:21     26s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/14 12:12:21     26s] Total number of identified usable delay cells: 8
+[12/14 12:12:21     26s] List of identified unusable delay cells:
+[12/14 12:12:21     26s] Total number of identified unusable delay cells: 0
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Deleting Cell Server Begin ...
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] TimeStamp Deleting Cell Server End ...
+[12/14 12:12:21     26s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[12/14 12:12:21     26s] timing_enable_separate_device_slew_effect_sensitivities
+[12/14 12:12:21     26s] #% End load design ... (date=12/14 12:12:21, total cpu=0:00:06.9, real=0:00:08.0, peak res=1231.3M, current mem=1218.7M)
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] *** Summary of all messages that are not suppressed in this session:
+[12/14 12:12:21     26s] Severity  ID               Count  Summary                                  
+[12/14 12:12:21     26s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/14 12:12:21     26s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[12/14 12:12:21     26s] WARNING   IMPOPT-3602          3  The specified path group name %s is not ...
+[12/14 12:12:21     26s] WARNING   IMPCCOPT-2332        4  The property %s is deprecated. It still ...
+[12/14 12:12:21     26s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/14 12:12:21     26s] WARNING   TECHLIB-302          3  No function defined for cell '%s'. The c...
+[12/14 12:12:21     26s] *** Message Summary: 16 warning(s), 0 error(s)
+[12/14 12:12:21     26s] 
+[12/14 12:12:21     26s] <CMD> timeDesign -postCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/setup_drv -prefix 05_03d_all_timing_0_viol
+[12/14 12:12:21     26s] *** timeDesign #1 [begin] : totSession cpu/real = 0:00:26.9/0:00:28.5 (0.9), mem = 1525.8M
+[12/14 12:12:22     26s] OPERPROF: Starting spDPlaceCleanup(full) at level 1, MEM:1525.8M, EPOCH TIME: 1797225142.014694
+[12/14 12:12:22     26s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:22     26s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:22     26s] All LLGs are deleted
+[12/14 12:12:22     26s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:22     26s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:22     26s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1525.8M, EPOCH TIME: 1797225142.014962
+[12/14 12:12:22     26s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1525.8M, EPOCH TIME: 1797225142.015049
+[12/14 12:12:22     26s] OPERPROF: Finished spDPlaceCleanup(full) at level 1, CPU:0.000, REAL:0.000, MEM:1525.8M, EPOCH TIME: 1797225142.015158
+[12/14 12:12:22     26s] Start to check current routing status for nets...
+[12/14 12:12:22     27s] All nets are already routed correctly.
+[12/14 12:12:22     27s] End to check current routing status for nets (mem=1525.8M)
+[12/14 12:12:22     27s] Extraction called for design 'soc_top' of instances=17287 and nets=20121 using extraction engine 'preRoute' .
+[12/14 12:12:22     27s] PreRoute RC Extraction called for design soc_top.
+[12/14 12:12:22     27s] RC Extraction called in multi-corner(2) mode.
+[12/14 12:12:22     27s] RCMode: PreRoute
+[12/14 12:12:22     27s]       RC Corner Indexes            0       1   
+[12/14 12:12:22     27s] Capacitance Scaling Factor   : 1.00000 1.00000 
+[12/14 12:12:22     27s] Resistance Scaling Factor    : 1.00000 1.00000 
+[12/14 12:12:22     27s] Clock Cap. Scaling Factor    : 1.00000 1.00000 
+[12/14 12:12:22     27s] Clock Res. Scaling Factor    : 1.00000 1.00000 
+[12/14 12:12:22     27s] Shrink Factor                : 1.00000
+[12/14 12:12:22     27s] PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+[12/14 12:12:22     27s] Using capacitance table file ...
+[12/14 12:12:22     27s] 
+[12/14 12:12:22     27s] Trim Metal Layers:
+[12/14 12:12:22     27s] LayerId::1 widthSet size::4
+[12/14 12:12:22     27s] LayerId::2 widthSet size::4
+[12/14 12:12:22     27s] LayerId::3 widthSet size::5
+[12/14 12:12:22     27s] LayerId::4 widthSet size::5
+[12/14 12:12:22     27s] LayerId::5 widthSet size::5
+[12/14 12:12:22     27s] LayerId::6 widthSet size::5
+[12/14 12:12:22     27s] LayerId::7 widthSet size::4
+[12/14 12:12:22     27s] LayerId::8 widthSet size::4
+[12/14 12:12:22     27s] LayerId::9 widthSet size::4
+[12/14 12:12:22     27s] LayerId::10 widthSet size::4
+[12/14 12:12:22     27s] LayerId::11 widthSet size::3
+[12/14 12:12:22     27s] Updating RC grid for preRoute extraction ...
+[12/14 12:12:22     27s] eee: pegSigSF::1.070000
+[12/14 12:12:22     27s] Initializing multi-corner capacitance tables ... 
+[12/14 12:12:23     28s] Initializing multi-corner resistance tables ...
+[12/14 12:12:23     28s] eee: l::1 avDens::0.096887 usedTrk::1840.377926 availTrk::18995.137278 sigTrk::1840.377926
+[12/14 12:12:23     28s] eee: l::2 avDens::0.234806 usedTrk::4052.778077 availTrk::17260.078167 sigTrk::4052.778077
+[12/14 12:12:23     28s] eee: l::3 avDens::0.255368 usedTrk::4952.739197 availTrk::19394.550446 sigTrk::4952.739197
+[12/14 12:12:23     28s] eee: l::4 avDens::0.195398 usedTrk::4293.572305 availTrk::21973.500000 sigTrk::4293.572305
+[12/14 12:12:23     28s] eee: l::5 avDens::0.167824 usedTrk::4365.109076 availTrk::26010.000000 sigTrk::4365.109076
+[12/14 12:12:23     28s] eee: l::6 avDens::0.072378 usedTrk::1349.052340 availTrk::18639.000000 sigTrk::1349.052340
+[12/14 12:12:23     28s] eee: l::7 avDens::0.036782 usedTrk::1115.592631 availTrk::30330.000000 sigTrk::1115.592631
+[12/14 12:12:23     28s] eee: l::8 avDens::0.022962 usedTrk::691.054533 availTrk::30096.000000 sigTrk::691.054533
+[12/14 12:12:23     28s] eee: l::9 avDens::0.047415 usedTrk::388.330412 availTrk::8190.000000 sigTrk::388.330412
+[12/14 12:12:23     28s] eee: l::10 avDens::0.031367 usedTrk::59.002047 availTrk::1881.000000 sigTrk::59.002047
+[12/14 12:12:23     28s] eee: l::11 avDens::0.046891 usedTrk::89.467836 availTrk::1908.000000 sigTrk::89.467836
+[12/14 12:12:23     28s] {RT rc_slow 0 11 11 {8 0} {10 0} 2}
+[12/14 12:12:23     28s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.329547 uaWl=1.000000 uaWlH=0.557933 aWlH=0.000000 lMod=0 pMax=0.886700 pMod=79 wcR=0.772700 newSi=0.001600 wHLS=1.931750 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[12/14 12:12:23     28s] PreRoute RC Extraction DONE (CPU Time: 0:00:01.3  Real Time: 0:00:01.0  MEM: 1524.469M)
+[12/14 12:12:23     28s] Effort level <high> specified for reg2reg path_group
+[12/14 12:12:23     28s] Effort level <high> specified for reg2cgate path_group
+[12/14 12:12:24     29s] All LLGs are deleted
+[12/14 12:12:24     29s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:24     29s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:24     29s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1549.8M, EPOCH TIME: 1797225144.093855
+[12/14 12:12:24     29s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1549.8M, EPOCH TIME: 1797225144.094151
+[12/14 12:12:24     29s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1549.8M, EPOCH TIME: 1797225144.098677
+[12/14 12:12:24     29s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:24     29s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:24     29s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1549.8M, EPOCH TIME: 1797225144.100148
+[12/14 12:12:24     29s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:24     29s] Core basic site is CoreSite
+[12/14 12:12:24     29s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1549.8M, EPOCH TIME: 1797225144.125671
+[12/14 12:12:24     29s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x3dfc5bc0): Create thread pool 0x7f5c793e6118.
+[12/14 12:12:24     29s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x3dfc5bc0): 0 out of 1 thread pools are available.
+[12/14 12:12:24     29s] After signature check, allow fast init is false, keep pre-filter is false.
+[12/14 12:12:24     29s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[12/14 12:12:24     29s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.006, MEM:1677.9M, EPOCH TIME: 1797225144.131534
+[12/14 12:12:24     29s] Use non-trimmed site array because memory saving is not enough.
+[12/14 12:12:24     29s] SiteArray: non-trimmed site array dimensions = 178 x 1535
+[12/14 12:12:24     29s] SiteArray: use 1,368,064 bytes
+[12/14 12:12:24     29s] SiteArray: current memory after site array memory allocation 1679.2M
+[12/14 12:12:24     29s] SiteArray: FP blocked sites are writable
+[12/14 12:12:24     29s] OPERPROF:     Starting RoutingBlockageFromWireViaStBox at level 3, MEM:1679.2M, EPOCH TIME: 1797225144.137636
+[12/14 12:12:24     29s] OPERPROF:     Finished RoutingBlockageFromWireViaStBox at level 3, CPU:0.010, REAL:0.015, MEM:1679.2M, EPOCH TIME: 1797225144.152142
+[12/14 12:12:24     29s] SiteArray: number of non floorplan blocked sites for llg default is 273230
+[12/14 12:12:24     29s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:24     29s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.060, REAL:0.057, MEM:1679.2M, EPOCH TIME: 1797225144.156919
+[12/14 12:12:24     29s] 
+[12/14 12:12:24     29s] Scanning PG Shapes for Pre-Colorizing...Done.
+[12/14 12:12:24     29s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:24     29s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:24     29s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.070, REAL:0.067, MEM:1679.2M, EPOCH TIME: 1797225144.166108
+[12/14 12:12:24     29s] All LLGs are deleted
+[12/14 12:12:24     29s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/14 12:12:24     29s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:24     29s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1679.2M, EPOCH TIME: 1797225144.179499
+[12/14 12:12:24     29s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1679.2M, EPOCH TIME: 1797225144.179810
+[12/14 12:12:24     29s] Starting delay calculation for Setup views
+[12/14 12:12:24     29s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[12/14 12:12:24     29s] #################################################################################
+[12/14 12:12:24     29s] # Design Stage: PreRoute
+[12/14 12:12:24     29s] # Design Name: soc_top
+[12/14 12:12:24     29s] # Design Mode: 45nm
+[12/14 12:12:24     29s] # Analysis Mode: MMMC OCV 
+[12/14 12:12:24     29s] # Parasitics Mode: No SPEF/RCDB 
+[12/14 12:12:24     29s] # Signoff Settings: SI Off 
+[12/14 12:12:24     29s] #################################################################################
+[12/14 12:12:24     29s] Calculate early delays in OCV mode...
+[12/14 12:12:24     29s] Calculate late delays in OCV mode...
+[12/14 12:12:24     29s] Topological Sorting (REAL = 0:00:00.0, MEM = 1762.9M, InitMEM = 1761.9M)
+[12/14 12:12:24     29s] Start delay calculation (fullDC) (1 T). (MEM=1762.92)
+[12/14 12:12:24     29s] Start AAE Lib Loading. (MEM=1762.92)
+[12/14 12:12:24     29s] End AAE Lib Loading. (MEM=1801.07 CPU=0:00:00.0 Real=0:00:00.0)
+[12/14 12:12:24     29s] End AAE Lib Interpolated Model. (MEM=1801.07 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/14 12:12:27     32s] Total number of fetched objects 18502
+[12/14 12:12:27     32s] End Timing Check Calculation. (CPU Time=0:00:00.1, Real Time=0:00:00.0)
+[12/14 12:12:27     32s] End delay calculation. (MEM=1904.54 CPU=0:00:02.6 REAL=0:00:02.0)
+[12/14 12:12:27     32s] End delay calculation (fullDC). (MEM=1867.92 CPU=0:00:03.3 REAL=0:00:03.0)
+[12/14 12:12:27     32s] *** CDM Built up (cpu=0:00:03.7  real=0:00:03.0  mem= 1867.9M) ***
+[12/14 12:12:28     33s] *** Done Building Timing Graph (cpu=0:00:04.5 real=0:00:04.0 totSessionCpu=0:00:33.6 mem=1875.9M)
+[12/14 12:12:30     34s] 
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ view_setup 
+
++--------------------+---------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg |reg2cgate| default |
++--------------------+---------+---------+---------+---------+
+|           WNS (ns):|  0.042  |  0.042  |  0.708  |  0.979  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |    0    |
+|          All Paths:|  3660   |  3542   |   84    |   34    |
++--------------------+---------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |     40 (114)     |   -0.539   |     40 (114)     |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Tech dependent Parameter, Build TLibAnalyzer for: HybridTechSiteEnabled
+[12/14 12:12:30     34s] All LLGs are deleted
+[12/14 12:12:30     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1863.0M, EPOCH TIME: 1797225150.867145
+[12/14 12:12:30     34s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1863.0M, EPOCH TIME: 1797225150.867396
+[12/14 12:12:30     34s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1864.0M, EPOCH TIME: 1797225150.872130
+[12/14 12:12:30     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1864.0M, EPOCH TIME: 1797225150.873551
+[12/14 12:12:30     34s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:30     34s] Core basic site is CoreSite
+[12/14 12:12:30     34s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1864.0M, EPOCH TIME: 1797225150.898631
+[12/14 12:12:30     34s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:30     34s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:30     34s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.010, REAL:0.003, MEM:1864.0M, EPOCH TIME: 1797225150.901823
+[12/14 12:12:30     34s] Fast DP-INIT is on for default
+[12/14 12:12:30     34s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:30     34s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.030, REAL:0.034, MEM:1864.0M, EPOCH TIME: 1797225150.907542
+[12/14 12:12:30     34s] 
+[12/14 12:12:30     34s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:30     34s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:30     34s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.040, REAL:0.041, MEM:1864.0M, EPOCH TIME: 1797225150.912867
+[12/14 12:12:30     34s] All LLGs are deleted
+[12/14 12:12:30     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/14 12:12:30     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1864.0M, EPOCH TIME: 1797225150.921319
+[12/14 12:12:30     34s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1864.0M, EPOCH TIME: 1797225150.921525
+[12/14 12:12:30     34s] Density: 94.518%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+
+[12/14 12:12:30     34s] All LLGs are deleted
+[12/14 12:12:30     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1864.0M, EPOCH TIME: 1797225150.931762
+[12/14 12:12:30     34s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1864.0M, EPOCH TIME: 1797225150.931943
+[12/14 12:12:30     34s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1864.0M, EPOCH TIME: 1797225150.936295
+[12/14 12:12:30     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1864.0M, EPOCH TIME: 1797225150.937611
+[12/14 12:12:30     34s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:30     34s] Core basic site is CoreSite
+[12/14 12:12:30     34s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1864.0M, EPOCH TIME: 1797225150.962284
+[12/14 12:12:30     34s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:30     34s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:30     34s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.003, MEM:1864.0M, EPOCH TIME: 1797225150.965508
+[12/14 12:12:30     34s] Fast DP-INIT is on for default
+[12/14 12:12:30     34s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:30     34s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.040, REAL:0.034, MEM:1864.0M, EPOCH TIME: 1797225150.971292
+[12/14 12:12:30     34s] 
+[12/14 12:12:30     34s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:30     34s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:30     34s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.040, REAL:0.040, MEM:1864.0M, EPOCH TIME: 1797225150.976482
+[12/14 12:12:30     34s] All LLGs are deleted
+[12/14 12:12:30     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/14 12:12:30     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:30     34s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1864.0M, EPOCH TIME: 1797225150.987023
+[12/14 12:12:30     34s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1864.0M, EPOCH TIME: 1797225150.987280
+[12/14 12:12:31     34s] Reported timing to dir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/setup_drv
+[12/14 12:12:31     34s] Total CPU time: 7.75 sec
+[12/14 12:12:31     34s] Total Real time: 10.0 sec
+[12/14 12:12:31     34s] Total Memory Usage: 1856.0 Mbytes
+[12/14 12:12:31     34s] Info: pop threads available for lower-level modules during optimization.
+[12/14 12:12:31     34s] *** timeDesign #1 [finish] : cpu/real = 0:00:07.7/0:00:09.1 (0.9), totSession cpu/real = 0:00:34.6/0:00:37.6 (0.9), mem = 1856.0M
+[12/14 12:12:31     34s] 
+[12/14 12:12:31     34s] =============================================================================================
+[12/14 12:12:31     34s]  Final TAT Report : timeDesign #1                                               21.19-s058_1
+[12/14 12:12:31     34s] =============================================================================================
+[12/14 12:12:31     34s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[12/14 12:12:31     34s] ---------------------------------------------------------------------------------------------
+[12/14 12:12:31     34s] [ ViewPruning            ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[12/14 12:12:31     34s] [ OptSummaryReport       ]      1   0:00:00.4  (   3.9 % )     0:00:07.0 /  0:00:05.6    0.8
+[12/14 12:12:31     34s] [ DrvReport              ]      1   0:00:02.0  (  22.3 % )     0:00:02.0 /  0:00:00.6    0.3
+[12/14 12:12:31     34s] [ ExtractRC              ]      1   0:00:01.2  (  13.5 % )     0:00:01.2 /  0:00:01.3    1.0
+[12/14 12:12:31     34s] [ TimingUpdate           ]      1   0:00:00.8  (   8.4 % )     0:00:04.5 /  0:00:04.5    1.0
+[12/14 12:12:31     34s] [ FullDelayCalc          ]      1   0:00:03.7  (  41.1 % )     0:00:03.7 /  0:00:03.7    1.0
+[12/14 12:12:31     34s] [ TimingReport           ]      1   0:00:00.1  (   1.6 % )     0:00:00.1 /  0:00:00.1    1.0
+[12/14 12:12:31     34s] [ GenerateReports        ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[12/14 12:12:31     34s] [ MISC                   ]          0:00:00.8  (   9.2 % )     0:00:00.8 /  0:00:00.8    1.0
+[12/14 12:12:31     34s] ---------------------------------------------------------------------------------------------
+[12/14 12:12:31     34s]  timeDesign #1 TOTAL                0:00:09.1  ( 100.0 % )     0:00:09.1 /  0:00:07.7    0.9
+[12/14 12:12:31     34s] ---------------------------------------------------------------------------------------------
+[12/14 12:12:31     34s] 
+[12/14 12:12:31     34s] <CMD> timeDesign -postCTS -hold -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/hold -prefix 05_03d_all_timing_0_viol
+[12/14 12:12:31     34s] *** timeDesign #2 [begin] : totSession cpu/real = 0:00:34.6/0:00:37.6 (0.9), mem = 1856.0M
+[12/14 12:12:31     34s] OPERPROF: Starting spDPlaceCleanup(full) at level 1, MEM:1817.3M, EPOCH TIME: 1797225151.228395
+[12/14 12:12:31     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     34s] All LLGs are deleted
+[12/14 12:12:31     34s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     34s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     34s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1817.3M, EPOCH TIME: 1797225151.228534
+[12/14 12:12:31     34s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1817.3M, EPOCH TIME: 1797225151.228589
+[12/14 12:12:31     34s] OPERPROF: Finished spDPlaceCleanup(full) at level 1, CPU:0.000, REAL:0.000, MEM:1817.3M, EPOCH TIME: 1797225151.228707
+[12/14 12:12:31     34s] Start to check current routing status for nets...
+[12/14 12:12:31     34s] All nets are already routed correctly.
+[12/14 12:12:31     34s] End to check current routing status for nets (mem=1817.3M)
+[12/14 12:12:31     34s] Effort level <high> specified for reg2reg path_group
+[12/14 12:12:31     35s] Effort level <high> specified for reg2cgate path_group
+[12/14 12:12:31     35s] All LLGs are deleted
+[12/14 12:12:31     35s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     35s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     35s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1833.4M, EPOCH TIME: 1797225151.932436
+[12/14 12:12:31     35s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1833.4M, EPOCH TIME: 1797225151.932683
+[12/14 12:12:31     35s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1833.4M, EPOCH TIME: 1797225151.937303
+[12/14 12:12:31     35s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     35s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     35s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1833.4M, EPOCH TIME: 1797225151.938716
+[12/14 12:12:31     35s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:31     35s] Core basic site is CoreSite
+[12/14 12:12:31     35s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1833.4M, EPOCH TIME: 1797225151.963609
+[12/14 12:12:31     35s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:31     35s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:31     35s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.003, MEM:1833.4M, EPOCH TIME: 1797225151.967046
+[12/14 12:12:31     35s] Fast DP-INIT is on for default
+[12/14 12:12:31     35s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:31     35s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.040, REAL:0.034, MEM:1833.4M, EPOCH TIME: 1797225151.972986
+[12/14 12:12:31     35s] 
+[12/14 12:12:31     35s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:31     35s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:31     35s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.040, REAL:0.041, MEM:1833.4M, EPOCH TIME: 1797225151.978586
+[12/14 12:12:31     35s] All LLGs are deleted
+[12/14 12:12:31     35s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/14 12:12:31     35s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:31     35s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1833.4M, EPOCH TIME: 1797225151.987153
+[12/14 12:12:31     35s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1833.4M, EPOCH TIME: 1797225151.987367
+[12/14 12:12:31     35s] OPTC: user 20.0
+[12/14 12:12:31     35s] Starting delay calculation for Hold views
+[12/14 12:12:32     35s] AAE_INFO: opIsDesignInPostRouteState() is 0
+[12/14 12:12:32     35s] #################################################################################
+[12/14 12:12:32     35s] # Design Stage: PreRoute
+[12/14 12:12:32     35s] # Design Name: soc_top
+[12/14 12:12:32     35s] # Design Mode: 45nm
+[12/14 12:12:32     35s] # Analysis Mode: MMMC OCV 
+[12/14 12:12:32     35s] # Parasitics Mode: No SPEF/RCDB 
+[12/14 12:12:32     35s] # Signoff Settings: SI Off 
+[12/14 12:12:32     35s] #################################################################################
+[12/14 12:12:32     35s] Calculate late delays in OCV mode...
+[12/14 12:12:32     35s] Calculate early delays in OCV mode...
+[12/14 12:12:32     35s] Topological Sorting (REAL = 0:00:00.0, MEM = 1842.9M, InitMEM = 1842.9M)
+[12/14 12:12:32     35s] Start delay calculation (fullDC) (1 T). (MEM=1842.87)
+[12/14 12:12:32     35s] *** Calculating scaling factor for lib_fast libraries using the default operating condition of each library.
+[12/14 12:12:32     36s] End AAE Lib Interpolated Model. (MEM=1851.08 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[12/14 12:12:35     39s] Total number of fetched objects 18502
+[12/14 12:12:36     39s] End Timing Check Calculation. (CPU Time=0:00:00.1, Real Time=0:00:01.0)
+[12/14 12:12:36     39s] End delay calculation. (MEM=1887.3 CPU=0:00:03.0 REAL=0:00:03.0)
+[12/14 12:12:36     39s] End delay calculation (fullDC). (MEM=1887.3 CPU=0:00:03.6 REAL=0:00:04.0)
+[12/14 12:12:36     39s] *** CDM Built up (cpu=0:00:03.9  real=0:00:04.0  mem= 1887.3M) ***
+[12/14 12:12:36     40s] *** Done Building Timing Graph (cpu=0:00:04.7 real=0:00:05.0 totSessionCpu=0:00:40.3 mem=1895.3M)
+[12/14 12:12:36     40s] 
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ view_hold 
+
++--------------------+---------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg |reg2cgate| default |
++--------------------+---------+---------+---------+---------+
+|           WNS (ns):|  0.000  |  0.001  |  0.043  |  0.000  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |    0    |
+|          All Paths:|  3660   |  3542   |   84    |   34    |
++--------------------+---------+---------+---------+---------+
+
+Tech dependent Parameter, Build TLibAnalyzer for: HybridTechSiteEnabled
+[12/14 12:12:36     40s] All LLGs are deleted
+[12/14 12:12:36     40s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:36     40s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:36     40s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1857.3M, EPOCH TIME: 1797225156.976840
+[12/14 12:12:36     40s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1857.3M, EPOCH TIME: 1797225156.977130
+[12/14 12:12:36     40s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1857.3M, EPOCH TIME: 1797225156.981885
+[12/14 12:12:36     40s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:36     40s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:36     40s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1857.3M, EPOCH TIME: 1797225156.983342
+[12/14 12:12:36     40s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:36     40s] Core basic site is CoreSite
+[12/14 12:12:37     40s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1857.3M, EPOCH TIME: 1797225157.008805
+[12/14 12:12:37     40s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:37     40s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:37     40s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.010, REAL:0.004, MEM:1857.3M, EPOCH TIME: 1797225157.012372
+[12/14 12:12:37     40s] Fast DP-INIT is on for default
+[12/14 12:12:37     40s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:37     40s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.030, REAL:0.035, MEM:1857.3M, EPOCH TIME: 1797225157.018493
+[12/14 12:12:37     40s] 
+[12/14 12:12:37     40s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:37     40s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:37     40s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.040, REAL:0.042, MEM:1857.3M, EPOCH TIME: 1797225157.024307
+[12/14 12:12:37     40s] All LLGs are deleted
+[12/14 12:12:37     40s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/14 12:12:37     40s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:37     40s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1857.3M, EPOCH TIME: 1797225157.033164
+[12/14 12:12:37     40s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1857.3M, EPOCH TIME: 1797225157.033424
+[12/14 12:12:37     40s] Density: 94.518%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+
+[12/14 12:12:37     40s] All LLGs are deleted
+[12/14 12:12:37     40s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:37     40s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:37     40s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1857.3M, EPOCH TIME: 1797225157.044370
+[12/14 12:12:37     40s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1857.3M, EPOCH TIME: 1797225157.044646
+[12/14 12:12:37     40s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1857.3M, EPOCH TIME: 1797225157.049183
+[12/14 12:12:37     40s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:37     40s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:37     40s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1857.3M, EPOCH TIME: 1797225157.050572
+[12/14 12:12:37     40s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:37     40s] Core basic site is CoreSite
+[12/14 12:12:37     40s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1857.3M, EPOCH TIME: 1797225157.075981
+[12/14 12:12:37     40s] After signature check, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:37     40s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[12/14 12:12:37     40s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.003, MEM:1857.3M, EPOCH TIME: 1797225157.079424
+[12/14 12:12:37     40s] Fast DP-INIT is on for default
+[12/14 12:12:37     40s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:37     40s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.040, REAL:0.035, MEM:1857.3M, EPOCH TIME: 1797225157.085414
+[12/14 12:12:37     40s] 
+[12/14 12:12:37     40s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:37     40s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:37     40s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.040, REAL:0.042, MEM:1857.3M, EPOCH TIME: 1797225157.090965
+[12/14 12:12:37     40s] All LLGs are deleted
+[12/14 12:12:37     40s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/14 12:12:37     40s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:37     40s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1857.3M, EPOCH TIME: 1797225157.099698
+[12/14 12:12:37     40s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1857.3M, EPOCH TIME: 1797225157.099946
+[12/14 12:12:37     40s] Reported timing to dir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/hold
+[12/14 12:12:37     40s] Total CPU time: 6.22 sec
+[12/14 12:12:37     40s] Total Real time: 6.0 sec
+[12/14 12:12:37     40s] Total Memory Usage: 1810.566406 Mbytes
+[12/14 12:12:37     40s] *** timeDesign #2 [finish] : cpu/real = 0:00:06.2/0:00:06.2 (1.0), totSession cpu/real = 0:00:40.9/0:00:43.8 (0.9), mem = 1810.6M
+[12/14 12:12:37     40s] 
+[12/14 12:12:37     40s] =============================================================================================
+[12/14 12:12:37     40s]  Final TAT Report : timeDesign #2                                               21.19-s058_1
+[12/14 12:12:37     40s] =============================================================================================
+[12/14 12:12:37     40s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[12/14 12:12:37     40s] ---------------------------------------------------------------------------------------------
+[12/14 12:12:37     40s] [ ViewPruning            ]      2   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[12/14 12:12:37     40s] [ OptSummaryReport       ]      1   0:00:00.2  (   3.3 % )     0:00:05.2 /  0:00:05.2    1.0
+[12/14 12:12:37     40s] [ TimingUpdate           ]      1   0:00:00.8  (  12.3 % )     0:00:04.7 /  0:00:04.7    1.0
+[12/14 12:12:37     40s] [ FullDelayCalc          ]      1   0:00:03.9  (  63.3 % )     0:00:03.9 /  0:00:03.9    1.0
+[12/14 12:12:37     40s] [ TimingReport           ]      1   0:00:00.1  (   1.9 % )     0:00:00.1 /  0:00:00.1    1.0
+[12/14 12:12:37     40s] [ GenerateReports        ]      1   0:00:00.2  (   2.9 % )     0:00:00.2 /  0:00:00.2    1.0
+[12/14 12:12:37     40s] [ MISC                   ]          0:00:01.0  (  16.4 % )     0:00:01.0 /  0:00:01.0    1.0
+[12/14 12:12:37     40s] ---------------------------------------------------------------------------------------------
+[12/14 12:12:37     40s]  timeDesign #2 TOTAL                0:00:06.2  ( 100.0 % )     0:00:06.2 /  0:00:06.2    1.0
+[12/14 12:12:37     40s] ---------------------------------------------------------------------------------------------
+[12/14 12:12:37     40s] 
+[12/14 12:12:37     40s] <CMD> redirect /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/top_setup_paths.rpt { report_timing -late  -max_paths 3 }
+[12/14 12:12:41     45s] <CMD> redirect /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/top_hold_reg2reg.rpt { report_timing -early -path_group reg2reg -max_paths 5 }
+[12/14 12:12:46     50s] <CMD> redirect /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/top_hold_default.rpt { report_timing -early -path_group default -max_paths 5 }
+[12/14 12:12:46     50s] <CMD> checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts_evidence/05_03d_all_timing_0_viol/check_place.rpt
+[12/14 12:12:46     50s] OPERPROF: Starting checkPlace at level 1, MEM:1909.1M, EPOCH TIME: 1797225166.546208
+[12/14 12:12:46     50s] Processing tracks to init pin-track alignment.
+[12/14 12:12:46     50s] z: 2, totalTracks: 1
+[12/14 12:12:46     50s] z: 4, totalTracks: 1
+[12/14 12:12:46     50s] z: 6, totalTracks: 1
+[12/14 12:12:46     50s] z: 8, totalTracks: 1
+[12/14 12:12:46     50s] #spOpts: N=45 hrOri=1 hrSnap=1 rpCkHalo=4 
+[12/14 12:12:46     50s] All LLGs are deleted
+[12/14 12:12:46     50s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:46     50s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:46     50s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1909.1M, EPOCH TIME: 1797225166.556393
+[12/14 12:12:46     50s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1909.1M, EPOCH TIME: 1797225166.556693
+[12/14 12:12:46     50s] OPERPROF:   Starting spInitSiteArr at level 2, MEM:1909.1M, EPOCH TIME: 1797225166.557285
+[12/14 12:12:46     50s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:46     50s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:46     50s] OPERPROF:     Starting spiInitFpSiteArr at level 3, MEM:1909.1M, EPOCH TIME: 1797225166.559132
+[12/14 12:12:46     50s] Max number of tech site patterns supported in site array is 256.
+[12/14 12:12:46     50s] Core basic site is CoreSite
+[12/14 12:12:46     50s] OPERPROF:       Starting spiCheckSiteIfFastDPInitAvailable at level 4, MEM:1909.1M, EPOCH TIME: 1797225166.584550
+[12/14 12:12:46     50s] After signature check, allow fast init is false, keep pre-filter is true.
+[12/14 12:12:46     50s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[12/14 12:12:46     50s] OPERPROF:       Finished spiCheckSiteIfFastDPInitAvailable at level 4, CPU:0.000, REAL:0.003, MEM:1909.1M, EPOCH TIME: 1797225166.587871
+[12/14 12:12:46     50s] SiteArray: non-trimmed site array dimensions = 178 x 1535
+[12/14 12:12:46     50s] SiteArray: use 1,368,064 bytes
+[12/14 12:12:46     50s] SiteArray: current memory after site array memory allocation 1909.1M
+[12/14 12:12:46     50s] SiteArray: FP blocked sites are writable
+[12/14 12:12:46     50s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[12/14 12:12:46     50s] OPERPROF:       Starting RoutingBlockageFromWireViaStBox at level 4, MEM:1909.1M, EPOCH TIME: 1797225166.593798
+[12/14 12:12:46     50s] OPERPROF:       Finished RoutingBlockageFromWireViaStBox at level 4, CPU:0.010, REAL:0.015, MEM:1909.1M, EPOCH TIME: 1797225166.608429
+[12/14 12:12:46     50s] SiteArray: number of non floorplan blocked sites for llg default is 273230
+[12/14 12:12:46     50s] Atter site array init, number of instance map data is 0.
+[12/14 12:12:46     50s] OPERPROF:     Finished spiInitFpSiteArr at level 3, CPU:0.060, REAL:0.053, MEM:1909.1M, EPOCH TIME: 1797225166.611802
+[12/14 12:12:46     50s] 
+[12/14 12:12:46     50s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/14 12:12:46     50s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/14 12:12:46     50s] OPERPROF:   Finished spInitSiteArr at level 2, CPU:0.060, REAL:0.056, MEM:1909.1M, EPOCH TIME: 1797225166.613587
+[12/14 12:12:46     50s] Begin checking placement ... (start mem=1909.1M, init mem=1909.1M)
+[12/14 12:12:46     50s] Begin checking exclusive groups violation ...
+[12/14 12:12:46     50s] There are 0 groups to check, max #box is 0, total #box is 0
+[12/14 12:12:46     50s] Finished checking exclusive groups violations. Found 0 Vio.
+[12/14 12:12:46     50s] 
+[12/14 12:12:46     50s] Running CheckPlace using 1 thread in normal mode...
+[12/14 12:12:47     50s] 
+[12/14 12:12:47     50s] ...checkPlace normal is done!
+[12/14 12:12:47     50s] OPERPROF:   Starting checkPlace/Vio-Check at level 2, MEM:1909.1M, EPOCH TIME: 1797225167.023040
+[12/14 12:12:47     50s] OPERPROF:   Finished checkPlace/Vio-Check at level 2, CPU:0.010, REAL:0.012, MEM:1909.1M, EPOCH TIME: 1797225167.034940
+[12/14 12:12:47     50s] *info: Placed = 17287          (Fixed = 4)
+[12/14 12:12:47     50s] *info: Unplaced = 0           
+[12/14 12:12:47     50s] Placement Density:94.52%(45498/48136)
+[12/14 12:12:47     50s] Placement Density (including fixed std cells):94.52%(45498/48136)
+[12/14 12:12:47     50s] All LLGs are deleted
+[12/14 12:12:47     50s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:17519).
+[12/14 12:12:47     50s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:47     50s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1909.1M, EPOCH TIME: 1797225167.044795
+[12/14 12:12:47     50s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1909.1M, EPOCH TIME: 1797225167.045109
+[12/14 12:12:47     50s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:47     50s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/14 12:12:47     50s] Finished checkPlace (total: cpu=0:00:00.5, real=0:00:01.0; vio checks: cpu=0:00:00.4, real=0:00:01.0; mem=1909.1M)
+[12/14 12:12:47     50s] OPERPROF: Finished checkPlace at level 1, CPU:0.500, REAL:0.500, MEM:1909.1M, EPOCH TIME: 1797225167.046457
+[12/14 12:12:47     50s] 
+[12/14 12:12:47     50s] *** Memory Usage v#1 (Current mem = 1867.121M, initial mem = 486.113M) ***
+[12/14 12:12:47     50s] 
+[12/14 12:12:47     50s] *** Summary of all messages that are not suppressed in this session:
+[12/14 12:12:47     50s] Severity  ID               Count  Summary                                  
+[12/14 12:12:47     50s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/14 12:12:47     50s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[12/14 12:12:47     50s] WARNING   IMPOPT-3602          3  The specified path group name %s is not ...
+[12/14 12:12:47     50s] WARNING   IMPCCOPT-2332        4  The property %s is deprecated. It still ...
+[12/14 12:12:47     50s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/14 12:12:47     50s] WARNING   TA-201               1  The software could not find a defined pa...
+[12/14 12:12:47     50s] WARNING   TECHLIB-302          3  No function defined for cell '%s'. The c...
+[12/14 12:12:47     50s] *** Message Summary: 17 warning(s), 0 error(s)
+[12/14 12:12:47     50s] 
+[12/14 12:12:47     50s] --- Ending "Innovus" (totcpu=0:00:50.7, real=0:00:55.0, mem=1867.1M) ---

@@ -1,0 +1,738 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+Options:	-execute setMultiCpuUsage -localCpu 1 
+Date:		Tue Dec  8 13:18:01 2026
+Host:		asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[13:18:01.445809] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (322 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getVersion
+<CMD> getVersion
+<CMD> getVersion
+[INFO] Loading PVS 23.11 fill procedures
+Executing cmd 'setMultiCpuUsage -localCpu 1' ...
+<CMD> setMultiCpuUsage -localCpu 1
+<CMD> set init_top_cell soc_top
+<CMD> set init_verilog /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v
+<CMD> set init_lef_file {/home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef}
+<CMD> set init_mmmc_file /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+<CMD> set init_pwr_net VDD
+<CMD> set init_gnd_net VSS
+<CMD> init_design
+#% Begin Load MMMC data ... (date=12/08 13:31:46, mem=739.4M)
+#% End Load MMMC data ... (date=12/08 13:31:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=740.0M, current mem=740.0M)
+rc_fast rc_slow
+
+Loading LEF file /home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef ...
+
+Loading LEF file /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef ...
+Set DBUPerIGU to M2 pitch 400.
+
+Loading LEF file /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef ...
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+Reading lib_slow timing library '/home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib)
+Read 480 cells in library 'slow_vdd1v0' 
+Reading lib_slow timing library '/home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'sram_2k_macro'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib)
+Read 1 cells in library 'sram_2k_macro_lib' 
+Reading lib_fast timing library '/home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib' ...
+**WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib)
+Read 480 cells in library 'fast_vdd1v0' 
+*** End library_loading (cpu=0.02min, real=0.02min, mem=23.9M, fe_cpu=1.27min, fe_real=13.77min, fe_mem=1146.4M) ***
+#% Begin Load netlist data ... (date=12/08 13:31:47, mem=761.3M)
+*** Begin netlist parsing (mem=1146.4M) ***
+Created 481 new cells from 3 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '/home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v'
+
+*** Memory Usage v#1 (Current mem = 1151.367M, initial mem = 478.109M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1151.4M) ***
+#% End Load netlist data ... (date=12/08 13:31:47, total cpu=0:00:00.2, real=0:00:00.0, peak res=777.8M, current mem=777.8M)
+Set top cell to soc_top.
+Hooked 961 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell soc_top ...
+*** Netlist is unique.
+** info: there are 1154 modules.
+** info: there are 15147 stdCell insts.
+** info: there are 4 macros.
+
+*** Memory Usage v#1 (Current mem = 1216.293M, initial mem = 478.109M) ***
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Extraction setup Started 
+Initializing multi-corner RC extraction with 2 active RC Corners ...
+Reading Capacitance Table File /home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl ...
+Cap table was created using Encounter 09.11-s082_1.
+Process name: gpdk045.
+Reading Capacitance Table File /home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl ...
+Cap table was created using Encounter 09.11-s082_1.
+Process name: gpdk045.
+Importing multi-corner RC tables ... 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_setup
+    RC-Corner Name        : rc_slow
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : '/home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+ 
+ Analysis View: view_hold
+    RC-Corner Name        : rc_fast
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : '/home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '/home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc' ...
+Current (total cpu=0:01:17, real=0:13:47, peak res=1092.3M, current mem=1092.3M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc, Line 9).
+
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc, Line 10).
+
+soc_top
+INFO (CTE): Reading of timing constraints file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc completed, with 2 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.2, real=0:00:01.0, peak res=1220.2M, current mem=1220.2M)
+Current (total cpu=0:01:17, real=0:13:48, peak res=1220.2M, current mem=1220.2M)
+**WARN: (TA-976):	Path groups asserted by the group_path constraint are considered by the software to be global in nature - they cannot be restricted to specific constraint modes. Due to this restriction, the group_path constraint is not supported directly in the constraint files which are configured in mode-specific commands such as create_constraint_mode. The current group_path entry will be ignored. You can enter the group_path constraint interactively or as part of a general command script -  where it will be interpreted as global and will be in effect for all modes.
+Total number of combinational cells: 318
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+#% Begin Load MMMC data post ... (date=12/08 13:31:49, mem=1222.7M)
+#% End Load MMMC data post ... (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1222.7M, current mem=1222.7M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+WARNING   TA-976               1  Path groups asserted by the group_path c...
+WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+WARNING   TECHLIB-302          3  No function defined for cell '%s'. The c...
+*** Message Summary: 9 warning(s), 0 error(s)
+
+<CMD> setDesignMode -process 45
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+<CMD> setMultiCpuUsage -localCpu 4
+<CMD> floorPlan -site CoreSite -coreMarginsBy die -r 1.0 0.72 15 15 15 15
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+<CMD> placeInstance {u_fabric/u_sram/g_bank[0].u_macro} 23.0 23.56 MY
+<CMD> placeInstance {u_fabric/u_sram/g_bank[1].u_macro} 23.0 221.1 R180
+<CMD> placeInstance {u_fabric/u_sram/g_bank[2].u_macro} 244.6 23.56 R0
+<CMD> placeInstance {u_fabric/u_sram/g_bank[3].u_macro} 244.6 221.1 MX
+<CMD> setInstancePlacementStatus -allHardMacros -status fixed
+<CMD> addHaloToBlock 8 8 8 8 -snapToSite -allMacro
+<CMD> setPinAssignMode -pinEditInBatch true
+<CMD> editPin -pin clk -side LEFT -layer Metal3 -assign {0.0 167.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.1 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin rst_n -side LEFT -layer Metal3 -assign {0.0 187.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[0]} -side BOTTOM -layer Metal2 -assign {126.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[1]} -side BOTTOM -layer Metal2 -assign {128.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[2]} -side BOTTOM -layer Metal2 -assign {130.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[3]} -side BOTTOM -layer Metal2 -assign {132.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[4]} -side BOTTOM -layer Metal2 -assign {134.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[5]} -side BOTTOM -layer Metal2 -assign {136.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[6]} -side BOTTOM -layer Metal2 -assign {138.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[7]} -side BOTTOM -layer Metal2 -assign {140.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[8]} -side BOTTOM -layer Metal2 -assign {142.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[9]} -side BOTTOM -layer Metal2 -assign {144.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[10]} -side BOTTOM -layer Metal2 -assign {146.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[11]} -side BOTTOM -layer Metal2 -assign {148.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[12]} -side BOTTOM -layer Metal2 -assign {150.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[13]} -side BOTTOM -layer Metal2 -assign {152.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[14]} -side BOTTOM -layer Metal2 -assign {154.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_in[15]} -side BOTTOM -layer Metal2 -assign {156.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[0]} -side BOTTOM -layer Metal2 -assign {158.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[1]} -side BOTTOM -layer Metal2 -assign {160.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[2]} -side BOTTOM -layer Metal2 -assign {162.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[3]} -side BOTTOM -layer Metal2 -assign {164.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[4]} -side BOTTOM -layer Metal2 -assign {166.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[5]} -side BOTTOM -layer Metal2 -assign {168.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[6]} -side BOTTOM -layer Metal2 -assign {170.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[7]} -side BOTTOM -layer Metal2 -assign {172.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[8]} -side BOTTOM -layer Metal2 -assign {174.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[9]} -side BOTTOM -layer Metal2 -assign {176.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[10]} -side BOTTOM -layer Metal2 -assign {178.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[11]} -side BOTTOM -layer Metal2 -assign {180.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[12]} -side BOTTOM -layer Metal2 -assign {182.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[13]} -side BOTTOM -layer Metal2 -assign {184.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[14]} -side BOTTOM -layer Metal2 -assign {186.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_out[15]} -side BOTTOM -layer Metal2 -assign {188.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[0]} -side BOTTOM -layer Metal2 -assign {190.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[1]} -side BOTTOM -layer Metal2 -assign {192.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[2]} -side BOTTOM -layer Metal2 -assign {194.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[3]} -side BOTTOM -layer Metal2 -assign {196.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[4]} -side BOTTOM -layer Metal2 -assign {198.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[5]} -side BOTTOM -layer Metal2 -assign {200.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[6]} -side BOTTOM -layer Metal2 -assign {202.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[7]} -side BOTTOM -layer Metal2 -assign {204.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[8]} -side BOTTOM -layer Metal2 -assign {206.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[9]} -side BOTTOM -layer Metal2 -assign {208.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[10]} -side BOTTOM -layer Metal2 -assign {210.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[11]} -side BOTTOM -layer Metal2 -assign {212.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[12]} -side BOTTOM -layer Metal2 -assign {214.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[13]} -side BOTTOM -layer Metal2 -assign {216.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[14]} -side BOTTOM -layer Metal2 -assign {218.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin {gpio_oe[15]} -side BOTTOM -layer Metal2 -assign {220.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin uart_rx -side RIGHT -layer Metal3 -assign {347.6 162.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin uart_tx -side RIGHT -layer Metal3 -assign {347.6 177.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> editPin -pin cpu_halt -side TOP -layer Metal2 -assign {173.8 344.66} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+<CMD> setPinAssignMode -pinEditInBatch false
+<CMD> clearGlobalNets
+<CMD> globalNetConnect VDD -type pgpin -pin VDD -inst *
+<CMD> globalNetConnect VSS -type pgpin -pin VSS -inst *
+<CMD> globalNetConnect VDD -type tiehi -inst *
+<CMD> globalNetConnect VSS -type tielo -inst *
+<CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal7 bottom Metal7 left Metal8 right Metal8} -width 2.0 -spacing 1.0 -offset 1.5 -center 0
+#% Begin addRing (date=12/08 13:31:49, mem=1238.1M)
+
+
+viaInitial starts at Tue Dec  8 13:31:49 2026
+viaInitial ends at Tue Dec  8 13:31:49 2026
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Ring generation is complete.
+vias are now being generated.
+addRing created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal7 |        4       |       NA       |
+|  Via7  |        8       |        0       |
+| Metal8 |        4       |       NA       |
++--------+----------------+----------------+
+#% End addRing (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1240.6M, current mem=1240.6M)
+<CMD> setAddStripeMode -stacked_via_bottom_layer Metal7 -stacked_via_top_layer Metal8
+<CMD> addStripe -nets {VDD VSS} -layer Metal8 -direction vertical -width 1.5 -spacing 1.0 -set_to_set_distance 30.0 -start_from left -start_offset 21.8 -stop_offset 10.0 -snap_wire_center_to_grid Grid
+#% Begin addStripe (date=12/08 13:31:49, mem=1240.6M)
+
+Initialize fgc environment(mem: 1671.5M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+**WARN: (IMPPP-149):	Half grid on layer Metal11 is not on manufacturing grid, so generated wires on layer Metal11 will be snapped to full grid.
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 20 wires.
+ViaGen created 40 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|  Via7  |       40       |        0       |
+| Metal8 |       20       |       NA       |
++--------+----------------+----------------+
+#% End addStripe (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1241.8M, current mem=1241.8M)
+<CMD> addStripe -nets {VDD VSS} -layer Metal7 -direction horizontal -width 1.5 -spacing 1.0 -set_to_set_distance 30.0 -start_from bottom -start_offset 20.32 -stop_offset 10.0 -snap_wire_center_to_grid Grid
+#% Begin addStripe (date=12/08 13:31:49, mem=1241.8M)
+
+Initialize fgc environment(mem: 1671.5M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+**WARN: (IMPPP-149):	Half grid on layer Metal11 is not on manufacturing grid, so generated wires on layer Metal11 will be snapped to full grid.
+Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Starting stripe generation ...
+Non-Default Mode Option Settings :
+  NONE
+Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+Stripe generation is complete.
+vias are now being generated.
+addStripe created 20 wires.
+ViaGen created 240 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal7 |       20       |       NA       |
+|  Via7  |       240      |        0       |
++--------+----------------+----------------+
+#% End addStripe (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1241.9M, current mem=1241.9M)
+<CMD> sroute -connect corePin -nets {VDD VSS} -corePinTarget firstAfterRowEnd -layerChangeRange {Metal1 Metal8} -crossoverViaLayerRange {Metal1 Metal8} -targetViaLayerRange {Metal1 Metal8} -allowLayerChange 1
+#% Begin sroute (date=12/08 13:31:49, mem=1241.9M)
+*** Begin SPECIAL ROUTE on Tue Dec  8 13:31:49 2026 ***
+SPECIAL ROUTE ran on directory: /home/s23521798/soc_project/soc_backend/work_pnr_140mhz
+SPECIAL ROUTE ran on machine: asiclab (Linux 3.10.0-1160.119.1.el7.x86_64 Xeon 2.40Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBottomLayerLimit set to 1
+srouteBottomTargetLayerLimit set to 1
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCrossoverViaBottomLayer set to 1
+srouteCrossoverViaTopLayer set to 8
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteJogControl set to "preferWithChanges differentLayer"
+sroutePadPinAllPorts set to true
+sroutePreserveExistingRoutes set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteTopLayerLimit set to 8
+srouteTopTargetLayerLimit set to 8
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 3129.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+Read in 24 layers, 11 routing layers, 1 overlap layer
+Read in 2 nondefault rules, 0 used
+Read in 575 macros, 105 used
+Read in 108 components
+  104 core components: 104 unplaced, 0 placed, 0 fixed
+  4 block/ring components: 0 unplaced, 0 placed, 4 fixed
+Read in 53 physical pins
+  53 physical pins: 0 unplaced, 0 placed, 53 fixed
+Read in 5 blockages
+Read in 53 nets
+Read in 2 special nets, 2 routed
+Read in 269 terminals
+2 nets selected.
+
+Begin power routing ...
+CPU time for VDD FollowPin 0 seconds
+CPU time for VSS FollowPin 0 seconds
+  Number of Core ports routed: 370
+  Number of Followpin connections: 185
+End power routing: cpu: 0:00:01, real: 0:00:00, peak: 3137.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 53 io pins ...
+ Updating DB with 21 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+
+sroute post-processing starts at Tue Dec  8 13:31:50 2026
+The viaGen is rebuilding shadow vias for net VSS.
+sroute post-processing ends at Tue Dec  8 13:31:50 2026
+
+sroute post-processing starts at Tue Dec  8 13:31:50 2026
+The viaGen is rebuilding shadow vias for net VDD.
+sroute post-processing ends at Tue Dec  8 13:31:50 2026
+sroute created 845 wires.
+ViaGen created 9152 vias, deleted 16 vias to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal1 |       579      |       NA       |
+|  Via1  |      1316      |        0       |
+| Metal2 |       13       |       NA       |
+|  Via2  |      1316      |        0       |
+|  Via3  |      1316      |        0       |
+| Metal4 |       14       |       NA       |
+|  Via4  |      1316      |        0       |
+| Metal5 |       236      |       NA       |
+|  Via5  |      1316      |        0       |
+|  Via6  |      1316      |        0       |
+|  Via7  |      1256      |       16       |
+| Metal8 |        3       |       NA       |
++--------+----------------+----------------+
+#% End sroute (date=12/08 13:31:50, total cpu=0:00:01.3, real=0:00:02.0, peak res=1273.1M, current mem=1251.6M)
+<CMD> sroute -connect blockPin -nets {VDD VSS} -blockPin useLef -blockPinTarget nearestTarget -layerChangeRange {Metal4 Metal8} -crossoverViaLayerRange {Metal4 Metal8} -targetViaLayerRange {Metal4 Metal8} -allowLayerChange 1 -allowJogging 1
+#% Begin sroute (date=12/08 13:31:51, mem=1251.6M)
+*** Begin SPECIAL ROUTE on Tue Dec  8 13:31:51 2026 ***
+SPECIAL ROUTE ran on directory: /home/s23521798/soc_project/soc_backend/work_pnr_140mhz
+SPECIAL ROUTE ran on machine: asiclab (Linux 3.10.0-1160.119.1.el7.x86_64 Xeon 2.40Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBlockPin set to "useLef"
+srouteBottomLayerLimit set to 4
+srouteBottomTargetLayerLimit set to 4
+srouteConnectConverterPin set to false
+srouteConnectCorePin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCrossoverViaBottomLayer set to 4
+srouteCrossoverViaTopLayer set to 8
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteJogControl set to "preferWithChanges differentLayer"
+sroutePadPinAllPorts set to true
+sroutePreserveExistingRoutes set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+srouteTopLayerLimit set to 8
+srouteTopTargetLayerLimit set to 8
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 3137.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+Read in 24 layers, 11 routing layers, 1 overlap layer
+Read in 2 nondefault rules, 0 used
+Read in 105 macros, 105 used
+Read in 108 components
+  104 core components: 104 unplaced, 0 placed, 0 fixed
+  4 block/ring components: 0 unplaced, 0 placed, 4 fixed
+Read in 53 physical pins
+  53 physical pins: 0 unplaced, 0 placed, 53 fixed
+Read in 5 blockages
+Read in 53 nets
+Read in 2 special nets, 2 routed
+Read in 269 terminals
+2 nets selected.
+
+Begin power routing ...
+  Number of Block ports routed: 8
+  Number of Power Bump ports routed: 0
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 3137.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 53 io pins ...
+ Updating DB with 0 via definition ...
+sroute created 8 wires.
+ViaGen created 180 vias, deleted 33 vias to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|  Via4  |       45       |        0       |
+| Metal5 |        4       |       NA       |
+|  Via5  |       45       |        9       |
+|  Via6  |       45       |        9       |
+| Metal7 |        4       |       NA       |
+|  Via7  |       45       |       15       |
++--------+----------------+----------------+
+#% End sroute (date=12/08 13:31:51, total cpu=0:00:00.2, real=0:00:00.0, peak res=1253.9M, current mem=1253.9M)
+<CMD> checkFPlan -reportUtil -outFile /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/check_fplan.rpt
+Checking routing tracks.....
+Checking other grids.....
+Checking FINFET Grid is on Manufacture Grid.....
+Checking core/die box is on Grid.....
+Checking snap rule ......
+Checking Row is on grid......
+Checking AreaIO row.....
+Checking row out of die ...
+Checking routing blockage.....
+Checking components.....
+**WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[0].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+**WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[1].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+**WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[2].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+**WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[3].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+Checking IO Pads out of die...
+Checking constraints (guide/region/fence).....
+
+Checking Preroutes.....
+No. of regular pre-routes not on tracks : 0 
+
+Reporting Utilizations.....
+
+Core utilization  = 85.031418
+Effective Utilizations
+Multithreaded Timing Analysis is initialized with 4 threads
+
+Estimated cell power/ground rail width = 0.160 um
+Average module density = 0.726.
+Density for the design = 0.726.
+       = stdcell_area 115975 sites (39663 um^2) / alloc_area 159712 sites (54622 um^2).
+Pin Density = 0.1949.
+            = total # of pins 56948 / total area 292192.
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPFP-10013          4  Halo should be created around block %s a...
+*** Message Summary: 4 warning(s), 0 error(s)
+
+<CMD> checkPinAssignment -outFile /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/check_pin_assignment.rpt
+#% Begin checkPinAssignment (date=12/08 13:31:51, mem=1274.1M)
+Checking pins of top cell soc_top ... completed
+
+===========================================================================================================================
+                                                checkPinAssignment Summary
+===========================================================================================================================
+Partition   | pads  | pins   | legal  | illegal | internal | internal illegal | FT     | FT illegal | constant | unplaced |
+===========================================================================================================================
+soc_top     |     0 |     53 |     53 |       0 |        0 |                0 |      0 |          0 |        0 |        0 |
+===========================================================================================================================
+TOTAL       |     0 |     53 |     53 |       0 |        0 |                0 |      0 |          0 |        0 |        0 |
+===========================================================================================================================
+#% End checkPinAssignment (date=12/08 13:31:51, total cpu=0:00:00.1, real=0:00:00.0, peak res=1275.8M, current mem=1275.8M)
+<CMD> verify_drc -check_only special -report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_drc_special.rpt
+#-check_only special                     # enums={all regular special selected_net selected cell default}, default=regular+special, user setting
+#-check_same_via_cell true               # bool, default=false, user setting
+#-report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_drc_special.rpt # string, default="", user setting
+ *** Starting Verify DRC (MEM: 1889.8) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+ VERIFY DRC ...... Thread : 0 finished.
+ VERIFY DRC ...... Thread : 1 finished.
+ VERIFY DRC ...... Thread : 2 finished.
+ VERIFY DRC ...... Thread : 3 finished.
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU: 0:00:01.1  ELAPSED TIME: 0.00  MEM: 279.1M) ***
+
+<CMD> verifyConnectivity -type special -net {VDD VSS} -report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_connectivity_special.rpt
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Tue Dec  8 13:31:51 2026
+
+Design Name: soc_top
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (347.6000, 344.6600)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+Use 4 pthreads
+**WARN: (IMPVFC-96):	Instance pin D of net VDD has not been placed. Please make sure instance u_fabric/u_rst/sync_reg[0] is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST83/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST82/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST81/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST80/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST79/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST78/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST77/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST76/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST75/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST74/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST73/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST72/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST71/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST70/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST69/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST68/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST67/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_timer/RC_CG_HIER_INST66/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_timer/RC_CG_HIER_INST65/RC_CGIC_INST is placed and rerun verifyConnectivity.
+**WARN: (EMS-27):	Message (IMPVFC-96) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Tue Dec  8 13:31:51 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+
+<CMD> saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc
+#% Begin save design ... (date=12/08 13:31:51, mem=1284.6M)
+% Begin Save ccopt configuration ... (date=12/08 13:31:51, mem=1284.6M)
+% End Save ccopt configuration ... (date=12/08 13:31:51, total cpu=0:00:00.0, real=0:00:01.0, peak res=1285.7M, current mem=1285.7M)
+% Begin Save netlist data ... (date=12/08 13:31:52, mem=1285.7M)
+Writing Binary DB to /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/vbin/soc_top.v.bin in multi-threaded mode...
+% End Save netlist data ... (date=12/08 13:31:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=1286.3M, current mem=1286.3M)
+Saving symbol-table file in separate thread ...
+Saving congestion map file in separate thread ...
+Saving congestion map file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/soc_top.route.congmap.gz ...
+% Begin Save AAE data ... (date=12/08 13:31:52, mem=1287.2M)
+Saving AAE Data ...
+% End Save AAE data ... (date=12/08 13:31:52, total cpu=0:00:00.0, real=0:00:00.0, peak res=1287.2M, current mem=1287.2M)
+Saving preference file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save routing data ... (date=12/08 13:31:52, mem=1291.2M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1896.4M) ***
+% End Save routing data ... (date=12/08 13:31:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=1291.3M, current mem=1291.3M)
+Saving special route data file in separate thread ...
+Saving PG file in separate thread ...
+Saving placement file in separate thread ...
+Saving PG file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/soc_top.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on Tue Dec  8 13:31:52 2026)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+TAT_INFO: ::saveSpecialRoute REAL = 0 : CPU = 0 : MEM = 0.
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=1935.5M) ***
+TAT_INFO: ::savePGFile REAL = 1 : CPU = 0 : MEM = 0.
+TAT_INFO: ::savePlace REAL = 0 : CPU = 0 : MEM = 0.
+Saving property file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/soc_top.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1919.5M) ***
+TAT_INFO: ::db::saveSymbolTable REAL = 0 : CPU = 0 : MEM = 0.
+TAT_INFO: ::saveCongMap REAL = 0 : CPU = 0 : MEM = 0.
+% Begin Save power constraints data ... (date=12/08 13:31:53, mem=1293.1M)
+% End Save power constraints data ... (date=12/08 13:31:53, total cpu=0:00:00.0, real=0:00:00.0, peak res=1293.2M, current mem=1293.2M)
+rc_fast rc_slow
+Generated self-contained design 01_floorplan_powerplan_140mhz.enc.dat
+#% End save design ... (date=12/08 13:31:53, total cpu=0:00:00.7, real=0:00:02.0, peak res=1321.9M, current mem=1294.3M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> win
+<CMD> zoomBox -17.55350 -14.82750 698.25100 359.02500
+<CMD> set init_top_cell soc_top
+<CMD> set init_verilog /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v
+<CMD> set init_lef_file {/home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef}
+<CMD> set init_mmmc_file /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+<CMD> set init_pwr_net VDD
+<CMD> set init_gnd_net VSS
+<CMD> init_design
+**ERROR: (IMPSYT-7329):	Cannot load design with init_design, after design is already in memory.  This command is skipped.
+
+
+*** Memory Usage v#1 (Current mem = 2782.965M, initial mem = 478.109M) ***
+*** Message Summary: 103 warning(s), 1 error(s)
+
+--- Ending "Innovus" (totcpu=0:02:44, real=0:34:28, mem=2783.0M) ---

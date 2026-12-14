@@ -1,0 +1,942 @@
+[12/08 13:18:01      0s] 
+[12/08 13:18:01      0s] Cadence Innovus(TM) Implementation System.
+[12/08 13:18:01      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/08 13:18:01      0s] 
+[12/08 13:18:01      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/08 13:18:01      0s] Options:	-execute setMultiCpuUsage -localCpu 1 
+[12/08 13:18:01      0s] Date:		Tue Dec  8 13:18:01 2026
+[12/08 13:18:01      0s] Host:		asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+[12/08 13:18:01      0s] OS:		CentOS Linux 7 (Core)
+[12/08 13:18:01      0s] 
+[12/08 13:18:01      0s] License:
+[12/08 13:18:01      0s] 		[13:18:01.445809] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+[12/08 13:18:02      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/08 13:18:02      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[12/08 13:18:19     15s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+[12/08 13:18:23     17s] @(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+[12/08 13:18:23     17s] @(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/08 13:18:23     17s] @(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+[12/08 13:18:23     17s] @(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+[12/08 13:18:23     17s] @(#)CDS: CPE v21.19-s026
+[12/08 13:18:23     17s] @(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[12/08 13:18:23     17s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[12/08 13:18:23     17s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/08 13:18:23     17s] @(#)CDS: RCDB 11.15.0
+[12/08 13:18:23     17s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[12/08 13:18:23     17s] @(#)CDS: SystemPlanner-21.18-10439 (21.18) (2023-03-01 15:40:03+0800)
+[12/08 13:18:23     17s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_72070_asiclab_s23521798_MKDkZg.
+
+[12/08 13:18:23     17s] Change the soft stacksize limit to 0.2%RAM (322 mbytes). Set global soft_stack_size_limit to change the value.
+[12/08 13:18:28     20s] 
+[12/08 13:18:28     20s] **INFO:  MMMC transition support version v31-84 
+[12/08 13:18:28     20s] 
+[12/08 13:18:28     20s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[12/08 13:18:28     20s] <CMD> suppressMessage ENCEXT-2799
+[12/08 13:18:28     20s] <CMD> getVersion
+[12/08 13:18:28     20s] <CMD> getVersion
+[12/08 13:18:28     20s] <CMD> getVersion
+[12/08 13:18:29     20s] [INFO] Loading PVS 23.11 fill procedures
+[12/08 13:18:29     20s] Executing cmd 'setMultiCpuUsage -localCpu 1' ...
+[12/08 13:18:29     20s] <CMD> setMultiCpuUsage -localCpu 1
+[12/08 13:31:46     74s] <CMD> set init_top_cell soc_top
+[12/08 13:31:46     74s] <CMD> set init_verilog /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v
+[12/08 13:31:46     74s] <CMD> set init_lef_file {/home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef}
+[12/08 13:31:46     74s] <CMD> set init_mmmc_file /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+[12/08 13:31:46     74s] <CMD> set init_pwr_net VDD
+[12/08 13:31:46     74s] <CMD> set init_gnd_net VSS
+[12/08 13:31:46     74s] <CMD> init_design
+[12/08 13:31:46     74s] #% Begin Load MMMC data ... (date=12/08 13:31:46, mem=739.4M)
+[12/08 13:31:46     74s] #% End Load MMMC data ... (date=12/08 13:31:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=740.0M, current mem=740.0M)
+[12/08 13:31:46     74s] 
+[12/08 13:31:46     74s] Loading LEF file /home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef ...
+[12/08 13:31:46     74s] 
+[12/08 13:31:46     74s] Loading LEF file /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef ...
+[12/08 13:31:46     74s] Set DBUPerIGU to M2 pitch 400.
+[12/08 13:31:46     74s] 
+[12/08 13:31:46     74s] Loading LEF file /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef ...
+[12/08 13:31:46     74s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/08 13:31:46     74s] Type 'man IMPLF-200' for more detail.
+[12/08 13:31:46     74s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[12/08 13:31:46     74s] Loading view definition file from /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+[12/08 13:31:46     74s] Reading lib_slow timing library '/home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib' ...
+[12/08 13:31:46     75s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/slow_vdd1v0_basiccells.lib)
+[12/08 13:31:46     75s] Read 480 cells in library 'slow_vdd1v0' 
+[12/08 13:31:46     75s] Reading lib_slow timing library '/home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib' ...
+[12/08 13:31:47     75s] **WARN: (TECHLIB-302):	No function defined for cell 'sram_2k_macro'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/sram_2k_macro.lib)
+[12/08 13:31:47     75s] Read 1 cells in library 'sram_2k_macro_lib' 
+[12/08 13:31:47     75s] Reading lib_fast timing library '/home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib' ...
+[12/08 13:31:47     75s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNA'. The cell will only be used for analysis. (File /home/s23521798/PDK_GPDK45/lib/fast_vdd1v0_basicCells.lib)
+[12/08 13:31:47     76s] Read 480 cells in library 'fast_vdd1v0' 
+[12/08 13:31:47     76s] Ending "PreSetAnalysisView" (total cpu=0:00:01.1, real=0:00:01.0, peak res=814.7M, current mem=761.3M)
+[12/08 13:31:47     76s] *** End library_loading (cpu=0.02min, real=0.02min, mem=23.9M, fe_cpu=1.27min, fe_real=13.77min, fe_mem=1146.4M) ***
+[12/08 13:31:47     76s] #% Begin Load netlist data ... (date=12/08 13:31:47, mem=761.3M)
+[12/08 13:31:47     76s] *** Begin netlist parsing (mem=1146.4M) ***
+[12/08 13:31:47     76s] Created 481 new cells from 3 timing libraries.
+[12/08 13:31:47     76s] Reading netlist ...
+[12/08 13:31:47     76s] Backslashed names will retain backslash and a trailing blank character.
+[12/08 13:31:47     76s] Reading verilog netlist '/home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v'
+[12/08 13:31:47     76s] 
+[12/08 13:31:47     76s] *** Memory Usage v#1 (Current mem = 1151.367M, initial mem = 478.109M) ***
+[12/08 13:31:47     76s] *** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1151.4M) ***
+[12/08 13:31:47     76s] #% End Load netlist data ... (date=12/08 13:31:47, total cpu=0:00:00.2, real=0:00:00.0, peak res=777.8M, current mem=777.8M)
+[12/08 13:31:47     76s] Set top cell to soc_top.
+[12/08 13:31:48     76s] Hooked 961 DB cells to tlib cells.
+[12/08 13:31:48     76s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:01.0, peak res=789.7M, current mem=789.7M)
+[12/08 13:31:48     76s] Starting recursive module instantiation check.
+[12/08 13:31:48     76s] No recursion found.
+[12/08 13:31:48     76s] Building hierarchical netlist for Cell soc_top ...
+[12/08 13:31:48     76s] *** Netlist is unique.
+[12/08 13:31:48     76s] Setting Std. cell height to 3420 DBU (smallest netlist inst).
+[12/08 13:31:48     76s] ** info: there are 1154 modules.
+[12/08 13:31:48     76s] ** info: there are 15147 stdCell insts.
+[12/08 13:31:48     76s] ** info: there are 4 macros.
+[12/08 13:31:48     76s] 
+[12/08 13:31:48     76s] *** Memory Usage v#1 (Current mem = 1216.293M, initial mem = 478.109M) ***
+[12/08 13:31:48     76s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/08 13:31:48     76s] Type 'man IMPFP-3961' for more detail.
+[12/08 13:31:48     76s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/08 13:31:48     76s] Type 'man IMPFP-3961' for more detail.
+[12/08 13:31:48     76s] Start create_tracks
+[12/08 13:31:48     76s] Extraction setup Started 
+[12/08 13:31:48     76s] 
+[12/08 13:31:48     76s] Trim Metal Layers:
+[12/08 13:31:48     76s] Initializing multi-corner RC extraction with 2 active RC Corners ...
+[12/08 13:31:48     76s] Reading Capacitance Table File /home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl ...
+[12/08 13:31:48     76s] Cap table was created using Encounter 09.11-s082_1.
+[12/08 13:31:48     76s] Process name: gpdk045.
+[12/08 13:31:48     76s] Reading Capacitance Table File /home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl ...
+[12/08 13:31:48     76s] Cap table was created using Encounter 09.11-s082_1.
+[12/08 13:31:48     76s] Process name: gpdk045.
+[12/08 13:31:48     76s] Importing multi-corner RC tables ... 
+[12/08 13:31:48     76s] Summary of Active RC-Corners : 
+[12/08 13:31:48     76s]  
+[12/08 13:31:48     76s]  Analysis View: view_setup
+[12/08 13:31:48     76s]     RC-Corner Name        : rc_slow
+[12/08 13:31:48     76s]     RC-Corner Index       : 0
+[12/08 13:31:48     76s]     RC-Corner Temperature : 125 Celsius
+[12/08 13:31:48     76s]     RC-Corner Cap Table   : '/home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl'
+[12/08 13:31:48     76s]     RC-Corner PreRoute Res Factor         : 1
+[12/08 13:31:48     76s]     RC-Corner PreRoute Cap Factor         : 1
+[12/08 13:31:48     76s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/08 13:31:48     76s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/08 13:31:48     76s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/08 13:31:48     76s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/08 13:31:48     76s]  
+[12/08 13:31:48     76s]  Analysis View: view_hold
+[12/08 13:31:48     76s]     RC-Corner Name        : rc_fast
+[12/08 13:31:48     76s]     RC-Corner Index       : 1
+[12/08 13:31:48     76s]     RC-Corner Temperature : 0 Celsius
+[12/08 13:31:48     76s]     RC-Corner Cap Table   : '/home/s23521798/gpdk045_v_6_0/soce/gpdk045.extended.CapTbl'
+[12/08 13:31:48     76s]     RC-Corner PreRoute Res Factor         : 1
+[12/08 13:31:48     76s]     RC-Corner PreRoute Cap Factor         : 1
+[12/08 13:31:48     76s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/08 13:31:48     76s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/08 13:31:48     76s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/08 13:31:48     76s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/08 13:31:48     76s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/08 13:31:48     76s] 
+[12/08 13:31:48     76s] Trim Metal Layers:
+[12/08 13:31:48     76s] LayerId::1 widthSet size::4
+[12/08 13:31:48     76s] LayerId::2 widthSet size::4
+[12/08 13:31:48     76s] LayerId::3 widthSet size::4
+[12/08 13:31:48     76s] LayerId::4 widthSet size::4
+[12/08 13:31:48     76s] LayerId::5 widthSet size::4
+[12/08 13:31:48     76s] LayerId::6 widthSet size::4
+[12/08 13:31:48     76s] LayerId::7 widthSet size::4
+[12/08 13:31:48     76s] LayerId::8 widthSet size::4
+[12/08 13:31:48     76s] LayerId::9 widthSet size::4
+[12/08 13:31:48     76s] LayerId::10 widthSet size::4
+[12/08 13:31:48     76s] LayerId::11 widthSet size::3
+[12/08 13:31:48     76s] Updating RC grid for preRoute extraction ...
+[12/08 13:31:48     76s] eee: pegSigSF::1.070000
+[12/08 13:31:48     76s] Initializing multi-corner capacitance tables ... 
+[12/08 13:31:48     76s] Initializing multi-corner resistance tables ...
+[12/08 13:31:48     76s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::9 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::10 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] eee: l::11 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/08 13:31:48     76s] {RT rc_slow 0 11 11 {8 0} {10 0} 2}
+[12/08 13:31:48     76s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.772700 newSi=0.000000 wHLS=1.931750 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[12/08 13:31:48     76s] *Info: initialize multi-corner CTS.
+[12/08 13:31:48     76s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1072.8M, current mem=823.3M)
+[12/08 13:31:48     77s] Reading timing constraints file '/home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc' ...
+[12/08 13:31:48     77s] Current (total cpu=0:01:17, real=0:13:47, peak res=1092.3M, current mem=1092.3M)
+[12/08 13:31:48     77s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc, Line 9).
+[12/08 13:31:48     77s] 
+[12/08 13:31:48     77s] **WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc, Line 10).
+[12/08 13:31:48     77s] 
+[12/08 13:31:49     77s] INFO (CTE): Reading of timing constraints file /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.sdc completed, with 2 WARNING
+[12/08 13:31:49     77s] Ending "Constraint file reading stats" (total cpu=0:00:00.2, real=0:00:01.0, peak res=1220.2M, current mem=1220.2M)
+[12/08 13:31:49     77s] Current (total cpu=0:01:17, real=0:13:48, peak res=1220.2M, current mem=1220.2M)
+[12/08 13:31:49     77s] **WARN: (TA-976):	Path groups asserted by the group_path constraint are considered by the software to be global in nature - they cannot be restricted to specific constraint modes. Due to this restriction, the group_path constraint is not supported directly in the constraint files which are configured in mode-specific commands such as create_constraint_mode. The current group_path entry will be ignored. You can enter the group_path constraint interactively or as part of a general command script -  where it will be interpreted as global and will be in effect for all modes.
+[12/08 13:31:49     77s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/08 13:31:49     77s] Summary for sequential cells identification: 
+[12/08 13:31:49     77s]   Identified SBFF number: 104
+[12/08 13:31:49     77s]   Identified MBFF number: 0
+[12/08 13:31:49     77s]   Identified SB Latch number: 0
+[12/08 13:31:49     77s]   Identified MB Latch number: 0
+[12/08 13:31:49     77s]   Not identified SBFF number: 16
+[12/08 13:31:49     77s]   Not identified MBFF number: 0
+[12/08 13:31:49     77s]   Not identified SB Latch number: 0
+[12/08 13:31:49     77s]   Not identified MB Latch number: 0
+[12/08 13:31:49     77s]   Number of sequential cells which are not FFs: 32
+[12/08 13:31:49     77s] Total number of combinational cells: 318
+[12/08 13:31:49     77s] Total number of sequential cells: 152
+[12/08 13:31:49     77s] Total number of tristate cells: 10
+[12/08 13:31:49     77s] Total number of level shifter cells: 0
+[12/08 13:31:49     77s] Total number of power gating cells: 0
+[12/08 13:31:49     77s] Total number of isolation cells: 0
+[12/08 13:31:49     77s] Total number of power switch cells: 0
+[12/08 13:31:49     77s] Total number of pulse generator cells: 0
+[12/08 13:31:49     77s] Total number of always on buffers: 0
+[12/08 13:31:49     77s] Total number of retention cells: 0
+[12/08 13:31:49     77s] Total number of physical cells: 0
+[12/08 13:31:49     77s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[12/08 13:31:49     77s] Total number of usable buffers: 16
+[12/08 13:31:49     77s] List of unusable buffers:
+[12/08 13:31:49     77s] Total number of unusable buffers: 0
+[12/08 13:31:49     77s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX4 CLKINVX3 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[12/08 13:31:49     77s] Total number of usable inverters: 19
+[12/08 13:31:49     77s] List of unusable inverters:
+[12/08 13:31:49     77s] Total number of unusable inverters: 0
+[12/08 13:31:49     77s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[12/08 13:31:49     77s] Total number of identified usable delay cells: 8
+[12/08 13:31:49     77s] List of identified unusable delay cells:
+[12/08 13:31:49     77s] Total number of identified unusable delay cells: 0
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Deleting Cell Server Begin ...
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Deleting Cell Server End ...
+[12/08 13:31:49     77s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1222.3M, current mem=1222.3M)
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX8 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX4 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX2 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SMDFFHQX1 complicate code: 30.1
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX8 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX4 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX2 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: SEDFFHQX1 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[12/08 13:31:49     77s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[12/08 13:31:49     77s] Summary for sequential cells identification: 
+[12/08 13:31:49     77s]   Identified SBFF number: 104
+[12/08 13:31:49     77s]   Identified MBFF number: 0
+[12/08 13:31:49     77s]   Identified SB Latch number: 0
+[12/08 13:31:49     77s]   Identified MB Latch number: 0
+[12/08 13:31:49     77s]   Not identified SBFF number: 16
+[12/08 13:31:49     77s]   Not identified MBFF number: 0
+[12/08 13:31:49     77s]   Not identified SB Latch number: 0
+[12/08 13:31:49     77s]   Not identified MB Latch number: 0
+[12/08 13:31:49     77s]   Number of sequential cells which are not FFs: 32
+[12/08 13:31:49     77s]  Visiting view : view_setup
+[12/08 13:31:49     77s]    : PowerDomain = none : Weighted F : unweighted  = 37.80 (1.000) with rcCorner = 0
+[12/08 13:31:49     77s]    : PowerDomain = none : Weighted F : unweighted  = 20.10 (1.000) with rcCorner = -1
+[12/08 13:31:49     77s]  Visiting view : view_hold
+[12/08 13:31:49     77s]    : PowerDomain = none : Weighted F : unweighted  = 11.90 (1.000) with rcCorner = 1
+[12/08 13:31:49     77s]    : PowerDomain = none : Weighted F : unweighted  = 5.30 (1.000) with rcCorner = -1
+[12/08 13:31:49     77s] TLC MultiMap info (StdDelay):
+[12/08 13:31:49     77s]   : corner_fast + lib_fast + 1 + no RcCorner := 5.3ps
+[12/08 13:31:49     77s]   : corner_fast + lib_fast + 1 + rc_fast := 11.9ps
+[12/08 13:31:49     77s]   : corner_slow + lib_slow + 1 + no RcCorner := 20.1ps
+[12/08 13:31:49     77s]   : corner_slow + lib_slow + 1 + rc_slow := 37.8ps
+[12/08 13:31:49     77s]  Setting StdDelay to: 37.8ps
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Deleting Cell Server Begin ...
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] TimeStamp Deleting Cell Server End ...
+[12/08 13:31:49     77s] #% Begin Load MMMC data post ... (date=12/08 13:31:49, mem=1222.7M)
+[12/08 13:31:49     77s] #% End Load MMMC data post ... (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1222.7M, current mem=1222.7M)
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] *** Summary of all messages that are not suppressed in this session:
+[12/08 13:31:49     77s] Severity  ID               Count  Summary                                  
+[12/08 13:31:49     77s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/08 13:31:49     77s] WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+[12/08 13:31:49     77s] WARNING   TA-976               1  Path groups asserted by the group_path c...
+[12/08 13:31:49     77s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[12/08 13:31:49     77s] WARNING   TECHLIB-302          3  No function defined for cell '%s'. The c...
+[12/08 13:31:49     77s] *** Message Summary: 9 warning(s), 0 error(s)
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] <CMD> setDesignMode -process 45
+[12/08 13:31:49     77s] ##  Process: 45            (User Set)               
+[12/08 13:31:49     77s] ##     Node: (not set)                           
+[12/08 13:31:49     77s] 
+##  Check design process and node:  
+##  Design tech node is not set.
+
+[12/08 13:31:49     77s] Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+[12/08 13:31:49     77s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/08 13:31:49     77s] 	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+[12/08 13:31:49     77s] 	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+[12/08 13:31:49     77s] 	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+[12/08 13:31:49     77s] <CMD> setMultiCpuUsage -localCpu 4
+[12/08 13:31:49     77s] <CMD> floorPlan -site CoreSite -coreMarginsBy die -r 1.0 0.72 15 15 15 15
+[12/08 13:31:49     77s] **WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/08 13:31:49     77s] Type 'man IMPFP-3961' for more detail.
+[12/08 13:31:49     77s] **WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/08 13:31:49     77s] Type 'man IMPFP-3961' for more detail.
+[12/08 13:31:49     77s] Start create_tracks
+[12/08 13:31:49     77s] **WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+[12/08 13:31:49     77s] <CMD> placeInstance {u_fabric/u_sram/g_bank[0].u_macro} 23.0 23.56 MY
+[12/08 13:31:49     77s] <CMD> placeInstance {u_fabric/u_sram/g_bank[1].u_macro} 23.0 221.1 R180
+[12/08 13:31:49     77s] <CMD> placeInstance {u_fabric/u_sram/g_bank[2].u_macro} 244.6 23.56 R0
+[12/08 13:31:49     77s] <CMD> placeInstance {u_fabric/u_sram/g_bank[3].u_macro} 244.6 221.1 MX
+[12/08 13:31:49     77s] <CMD> setInstancePlacementStatus -allHardMacros -status fixed
+[12/08 13:31:49     77s] <CMD> addHaloToBlock 8 8 8 8 -snapToSite -allMacro
+[12/08 13:31:49     77s] <CMD> setPinAssignMode -pinEditInBatch true
+[12/08 13:31:49     77s] <CMD> editPin -pin clk -side LEFT -layer Metal3 -assign {0.0 167.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] #create default rule from bind_ndr_rule rule=0x7f953d943a80 0x7f9516a18568
+[12/08 13:31:49     77s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 via=610195162 routing_via=1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.1 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin rst_n -side LEFT -layer Metal3 -assign {0.0 187.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[0]} -side BOTTOM -layer Metal2 -assign {126.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[1]} -side BOTTOM -layer Metal2 -assign {128.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[2]} -side BOTTOM -layer Metal2 -assign {130.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[3]} -side BOTTOM -layer Metal2 -assign {132.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[4]} -side BOTTOM -layer Metal2 -assign {134.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[5]} -side BOTTOM -layer Metal2 -assign {136.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[6]} -side BOTTOM -layer Metal2 -assign {138.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[7]} -side BOTTOM -layer Metal2 -assign {140.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[8]} -side BOTTOM -layer Metal2 -assign {142.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[9]} -side BOTTOM -layer Metal2 -assign {144.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[10]} -side BOTTOM -layer Metal2 -assign {146.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[11]} -side BOTTOM -layer Metal2 -assign {148.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[12]} -side BOTTOM -layer Metal2 -assign {150.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[13]} -side BOTTOM -layer Metal2 -assign {152.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[14]} -side BOTTOM -layer Metal2 -assign {154.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_in[15]} -side BOTTOM -layer Metal2 -assign {156.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[0]} -side BOTTOM -layer Metal2 -assign {158.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[1]} -side BOTTOM -layer Metal2 -assign {160.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[2]} -side BOTTOM -layer Metal2 -assign {162.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[3]} -side BOTTOM -layer Metal2 -assign {164.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[4]} -side BOTTOM -layer Metal2 -assign {166.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[5]} -side BOTTOM -layer Metal2 -assign {168.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[6]} -side BOTTOM -layer Metal2 -assign {170.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[7]} -side BOTTOM -layer Metal2 -assign {172.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[8]} -side BOTTOM -layer Metal2 -assign {174.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[9]} -side BOTTOM -layer Metal2 -assign {176.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[10]} -side BOTTOM -layer Metal2 -assign {178.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[11]} -side BOTTOM -layer Metal2 -assign {180.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[12]} -side BOTTOM -layer Metal2 -assign {182.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[13]} -side BOTTOM -layer Metal2 -assign {184.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[14]} -side BOTTOM -layer Metal2 -assign {186.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_out[15]} -side BOTTOM -layer Metal2 -assign {188.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[0]} -side BOTTOM -layer Metal2 -assign {190.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[1]} -side BOTTOM -layer Metal2 -assign {192.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[2]} -side BOTTOM -layer Metal2 -assign {194.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[3]} -side BOTTOM -layer Metal2 -assign {196.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[4]} -side BOTTOM -layer Metal2 -assign {198.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[5]} -side BOTTOM -layer Metal2 -assign {200.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[6]} -side BOTTOM -layer Metal2 -assign {202.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[7]} -side BOTTOM -layer Metal2 -assign {204.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[8]} -side BOTTOM -layer Metal2 -assign {206.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[9]} -side BOTTOM -layer Metal2 -assign {208.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[10]} -side BOTTOM -layer Metal2 -assign {210.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[11]} -side BOTTOM -layer Metal2 -assign {212.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[12]} -side BOTTOM -layer Metal2 -assign {214.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[13]} -side BOTTOM -layer Metal2 -assign {216.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[14]} -side BOTTOM -layer Metal2 -assign {218.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin {gpio_oe[15]} -side BOTTOM -layer Metal2 -assign {220.8 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin uart_rx -side RIGHT -layer Metal3 -assign {347.6 162.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin uart_tx -side RIGHT -layer Metal3 -assign {347.6 177.33} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> editPin -pin cpu_halt -side TOP -layer Metal2 -assign {173.8 344.66} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+[12/08 13:31:49     77s] editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1675.5M).
+[12/08 13:31:49     77s] <CMD> setPinAssignMode -pinEditInBatch false
+[12/08 13:31:49     77s] <CMD> clearGlobalNets
+[12/08 13:31:49     77s] <CMD> globalNetConnect VDD -type pgpin -pin VDD -inst *
+[12/08 13:31:49     77s] <CMD> globalNetConnect VSS -type pgpin -pin VSS -inst *
+[12/08 13:31:49     77s] <CMD> globalNetConnect VDD -type tiehi -inst *
+[12/08 13:31:49     77s] <CMD> globalNetConnect VSS -type tielo -inst *
+[12/08 13:31:49     77s] <CMD> addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal7 bottom Metal7 left Metal8 right Metal8} -width 2.0 -spacing 1.0 -offset 1.5 -center 0
+[12/08 13:31:49     77s] #% Begin addRing (date=12/08 13:31:49, mem=1238.1M)
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] viaInitial starts at Tue Dec  8 13:31:49 2026
+viaInitial ends at Tue Dec  8 13:31:49 2026
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Ring generation is complete.
+[12/08 13:31:49     77s] vias are now being generated.
+[12/08 13:31:49     77s] addRing created 8 wires.
+[12/08 13:31:49     77s] ViaGen created 8 vias, deleted 0 via to avoid violation.
+[12/08 13:31:49     77s] +--------+----------------+----------------+
+[12/08 13:31:49     77s] |  Layer |     Created    |     Deleted    |
+[12/08 13:31:49     77s] +--------+----------------+----------------+
+[12/08 13:31:49     77s] | Metal7 |        4       |       NA       |
+[12/08 13:31:49     77s] |  Via7  |        8       |        0       |
+[12/08 13:31:49     77s] | Metal8 |        4       |       NA       |
+[12/08 13:31:49     77s] +--------+----------------+----------------+
+[12/08 13:31:49     77s] #% End addRing (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1240.6M, current mem=1240.6M)
+[12/08 13:31:49     77s] <CMD> setAddStripeMode -stacked_via_bottom_layer Metal7 -stacked_via_top_layer Metal8
+[12/08 13:31:49     77s] <CMD> addStripe -nets {VDD VSS} -layer Metal8 -direction vertical -width 1.5 -spacing 1.0 -set_to_set_distance 30.0 -start_from left -start_offset 21.8 -stop_offset 10.0 -snap_wire_center_to_grid Grid
+[12/08 13:31:49     77s] #% Begin addStripe (date=12/08 13:31:49, mem=1240.6M)
+[12/08 13:31:49     77s] 
+[12/08 13:31:49     77s] Initialize fgc environment(mem: 1671.5M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] **WARN: (IMPPP-149):	Half grid on layer Metal11 is not on manufacturing grid, so generated wires on layer Metal11 will be snapped to full grid.
+[12/08 13:31:49     77s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Starting stripe generation ...
+[12/08 13:31:49     77s] Non-Default Mode Option Settings :
+[12/08 13:31:49     77s]   NONE
+[12/08 13:31:49     77s] Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     77s] Stripe generation is complete.
+[12/08 13:31:49     77s] vias are now being generated.
+[12/08 13:31:49     77s] addStripe created 20 wires.
+[12/08 13:31:49     77s] ViaGen created 40 vias, deleted 0 via to avoid violation.
+[12/08 13:31:49     77s] +--------+----------------+----------------+
+[12/08 13:31:49     77s] |  Layer |     Created    |     Deleted    |
+[12/08 13:31:49     77s] +--------+----------------+----------------+
+[12/08 13:31:49     77s] |  Via7  |       40       |        0       |
+[12/08 13:31:49     77s] | Metal8 |       20       |       NA       |
+[12/08 13:31:49     77s] +--------+----------------+----------------+
+[12/08 13:31:49     77s] #% End addStripe (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1241.8M, current mem=1241.8M)
+[12/08 13:31:49     77s] <CMD> addStripe -nets {VDD VSS} -layer Metal7 -direction horizontal -width 1.5 -spacing 1.0 -set_to_set_distance 30.0 -start_from bottom -start_offset 20.32 -stop_offset 10.0 -snap_wire_center_to_grid Grid
+[12/08 13:31:49     78s] #% Begin addStripe (date=12/08 13:31:49, mem=1241.8M)
+[12/08 13:31:49     78s] 
+[12/08 13:31:49     78s] Initialize fgc environment(mem: 1671.5M) ...  fail and won't use fgc to check drc(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] **WARN: (IMPPP-149):	Half grid on layer Metal11 is not on manufacturing grid, so generated wires on layer Metal11 will be snapped to full grid.
+[12/08 13:31:49     78s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Starting stripe generation ...
+[12/08 13:31:49     78s] Non-Default Mode Option Settings :
+[12/08 13:31:49     78s]   NONE
+[12/08 13:31:49     78s] Completing 10% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 20% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 30% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 40% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 50% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 60% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 70% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 80% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 90% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Completing 100% stripe generation(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1671.5M)
+[12/08 13:31:49     78s] Stripe generation is complete.
+[12/08 13:31:49     78s] vias are now being generated.
+[12/08 13:31:49     78s] addStripe created 20 wires.
+[12/08 13:31:49     78s] ViaGen created 240 vias, deleted 0 via to avoid violation.
+[12/08 13:31:49     78s] +--------+----------------+----------------+
+[12/08 13:31:49     78s] |  Layer |     Created    |     Deleted    |
+[12/08 13:31:49     78s] +--------+----------------+----------------+
+[12/08 13:31:49     78s] | Metal7 |       20       |       NA       |
+[12/08 13:31:49     78s] |  Via7  |       240      |        0       |
+[12/08 13:31:49     78s] +--------+----------------+----------------+
+[12/08 13:31:49     78s] #% End addStripe (date=12/08 13:31:49, total cpu=0:00:00.0, real=0:00:00.0, peak res=1241.9M, current mem=1241.9M)
+[12/08 13:31:49     78s] <CMD> sroute -connect corePin -nets {VDD VSS} -corePinTarget firstAfterRowEnd -layerChangeRange {Metal1 Metal8} -crossoverViaLayerRange {Metal1 Metal8} -targetViaLayerRange {Metal1 Metal8} -allowLayerChange 1
+[12/08 13:31:49     78s] #% Begin sroute (date=12/08 13:31:49, mem=1241.9M)
+[12/08 13:31:49     78s] *** Begin SPECIAL ROUTE on Tue Dec  8 13:31:49 2026 ***
+[12/08 13:31:49     78s] SPECIAL ROUTE ran on directory: /home/s23521798/soc_project/soc_backend/work_pnr_140mhz
+[12/08 13:31:49     78s] SPECIAL ROUTE ran on machine: asiclab (Linux 3.10.0-1160.119.1.el7.x86_64 Xeon 2.40Ghz)
+[12/08 13:31:49     78s] 
+[12/08 13:31:49     78s] Begin option processing ...
+[12/08 13:31:49     78s] srouteConnectPowerBump set to false
+[12/08 13:31:49     78s] routeSelectNet set to "VDD VSS"
+[12/08 13:31:49     78s] routeSpecial set to true
+[12/08 13:31:49     78s] srouteBottomLayerLimit set to 1
+[12/08 13:31:49     78s] srouteBottomTargetLayerLimit set to 1
+[12/08 13:31:49     78s] srouteConnectBlockPin set to false
+[12/08 13:31:49     78s] srouteConnectConverterPin set to false
+[12/08 13:31:49     78s] srouteConnectPadPin set to false
+[12/08 13:31:49     78s] srouteConnectStripe set to false
+[12/08 13:31:49     78s] srouteCrossoverViaBottomLayer set to 1
+[12/08 13:31:49     78s] srouteCrossoverViaTopLayer set to 8
+[12/08 13:31:49     78s] srouteFollowCorePinEnd set to 3
+[12/08 13:31:49     78s] srouteFollowPadPin set to false
+[12/08 13:31:49     78s] srouteJogControl set to "preferWithChanges differentLayer"
+[12/08 13:31:49     78s] sroutePadPinAllPorts set to true
+[12/08 13:31:49     78s] sroutePreserveExistingRoutes set to true
+[12/08 13:31:49     78s] srouteRoutePowerBarPortOnBothDir set to true
+[12/08 13:31:49     78s] srouteTopLayerLimit set to 8
+[12/08 13:31:49     78s] srouteTopTargetLayerLimit set to 8
+[12/08 13:31:49     78s] End option processing: cpu: 0:00:00, real: 0:00:00, peak: 3129.00 megs.
+[12/08 13:31:49     78s] 
+[12/08 13:31:49     78s] Reading DB technology information...
+[12/08 13:31:49     78s] Finished reading DB technology information.
+[12/08 13:31:49     78s] Reading floorplan and netlist information...
+[12/08 13:31:49     78s] Finished reading floorplan and netlist information.
+[12/08 13:31:50     78s] Read in 24 layers, 11 routing layers, 1 overlap layer
+[12/08 13:31:50     78s] Read in 2 nondefault rules, 0 used
+[12/08 13:31:50     78s] Read in 575 macros, 105 used
+[12/08 13:31:50     78s] Read in 108 components
+[12/08 13:31:50     78s]   104 core components: 104 unplaced, 0 placed, 0 fixed
+[12/08 13:31:50     78s]   4 block/ring components: 0 unplaced, 0 placed, 4 fixed
+[12/08 13:31:50     78s] Read in 53 physical pins
+[12/08 13:31:50     78s]   53 physical pins: 0 unplaced, 0 placed, 53 fixed
+[12/08 13:31:50     78s] Read in 5 blockages
+[12/08 13:31:50     78s] Read in 53 nets
+[12/08 13:31:50     78s] Read in 2 special nets, 2 routed
+[12/08 13:31:50     78s] Read in 269 terminals
+[12/08 13:31:50     78s] 2 nets selected.
+[12/08 13:31:50     78s] 
+[12/08 13:31:50     78s] Begin power routing ...
+[12/08 13:31:50     78s] CPU time for VDD FollowPin 0 seconds
+[12/08 13:31:50     78s] CPU time for VSS FollowPin 0 seconds
+[12/08 13:31:50     79s]   Number of Core ports routed: 370
+[12/08 13:31:50     79s]   Number of Followpin connections: 185
+[12/08 13:31:50     79s] End power routing: cpu: 0:00:01, real: 0:00:00, peak: 3137.00 megs.
+[12/08 13:31:50     79s] 
+[12/08 13:31:50     79s] 
+[12/08 13:31:50     79s] 
+[12/08 13:31:50     79s]  Begin updating DB with routing results ...
+[12/08 13:31:50     79s]  Updating DB with 53 io pins ...
+[12/08 13:31:50     79s]  Updating DB with 21 via definition ...Extracting standard cell pins and blockage ...... 
+[12/08 13:31:50     79s] Pin and blockage extraction finished
+[12/08 13:31:50     79s] 
+[12/08 13:31:50     79s] 
+sroute post-processing starts at Tue Dec  8 13:31:50 2026
+The viaGen is rebuilding shadow vias for net VSS.
+[12/08 13:31:50     79s] sroute post-processing ends at Tue Dec  8 13:31:50 2026
+
+sroute post-processing starts at Tue Dec  8 13:31:50 2026
+The viaGen is rebuilding shadow vias for net VDD.
+[12/08 13:31:50     79s] sroute post-processing ends at Tue Dec  8 13:31:50 2026
+sroute created 845 wires.
+[12/08 13:31:50     79s] ViaGen created 9152 vias, deleted 16 vias to avoid violation.
+[12/08 13:31:50     79s] +--------+----------------+----------------+
+[12/08 13:31:50     79s] |  Layer |     Created    |     Deleted    |
+[12/08 13:31:50     79s] +--------+----------------+----------------+
+[12/08 13:31:50     79s] | Metal1 |       579      |       NA       |
+[12/08 13:31:50     79s] |  Via1  |      1316      |        0       |
+[12/08 13:31:50     79s] | Metal2 |       13       |       NA       |
+[12/08 13:31:50     79s] |  Via2  |      1316      |        0       |
+[12/08 13:31:50     79s] |  Via3  |      1316      |        0       |
+[12/08 13:31:50     79s] | Metal4 |       14       |       NA       |
+[12/08 13:31:50     79s] |  Via4  |      1316      |        0       |
+[12/08 13:31:50     79s] | Metal5 |       236      |       NA       |
+[12/08 13:31:50     79s] |  Via5  |      1316      |        0       |
+[12/08 13:31:50     79s] |  Via6  |      1316      |        0       |
+[12/08 13:31:50     79s] |  Via7  |      1256      |       16       |
+[12/08 13:31:50     79s] | Metal8 |        3       |       NA       |
+[12/08 13:31:50     79s] +--------+----------------+----------------+
+[12/08 13:31:51     79s] #% End sroute (date=12/08 13:31:50, total cpu=0:00:01.3, real=0:00:02.0, peak res=1273.1M, current mem=1251.6M)
+[12/08 13:31:51     79s] <CMD> sroute -connect blockPin -nets {VDD VSS} -blockPin useLef -blockPinTarget nearestTarget -layerChangeRange {Metal4 Metal8} -crossoverViaLayerRange {Metal4 Metal8} -targetViaLayerRange {Metal4 Metal8} -allowLayerChange 1 -allowJogging 1
+[12/08 13:31:51     79s] #% Begin sroute (date=12/08 13:31:51, mem=1251.6M)
+[12/08 13:31:51     79s] *** Begin SPECIAL ROUTE on Tue Dec  8 13:31:51 2026 ***
+[12/08 13:31:51     79s] SPECIAL ROUTE ran on directory: /home/s23521798/soc_project/soc_backend/work_pnr_140mhz
+[12/08 13:31:51     79s] SPECIAL ROUTE ran on machine: asiclab (Linux 3.10.0-1160.119.1.el7.x86_64 Xeon 2.40Ghz)
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Begin option processing ...
+[12/08 13:31:51     79s] srouteConnectPowerBump set to false
+[12/08 13:31:51     79s] routeSelectNet set to "VDD VSS"
+[12/08 13:31:51     79s] routeSpecial set to true
+[12/08 13:31:51     79s] srouteBlockPin set to "useLef"
+[12/08 13:31:51     79s] srouteBottomLayerLimit set to 4
+[12/08 13:31:51     79s] srouteBottomTargetLayerLimit set to 4
+[12/08 13:31:51     79s] srouteConnectConverterPin set to false
+[12/08 13:31:51     79s] srouteConnectCorePin set to false
+[12/08 13:31:51     79s] srouteConnectPadPin set to false
+[12/08 13:31:51     79s] srouteConnectStripe set to false
+[12/08 13:31:51     79s] srouteCrossoverViaBottomLayer set to 4
+[12/08 13:31:51     79s] srouteCrossoverViaTopLayer set to 8
+[12/08 13:31:51     79s] srouteFollowCorePinEnd set to 3
+[12/08 13:31:51     79s] srouteFollowPadPin set to false
+[12/08 13:31:51     79s] srouteJogControl set to "preferWithChanges differentLayer"
+[12/08 13:31:51     79s] sroutePadPinAllPorts set to true
+[12/08 13:31:51     79s] sroutePreserveExistingRoutes set to true
+[12/08 13:31:51     79s] srouteRoutePowerBarPortOnBothDir set to true
+[12/08 13:31:51     79s] srouteStopBlockPin set to "nearestTarget"
+[12/08 13:31:51     79s] srouteTopLayerLimit set to 8
+[12/08 13:31:51     79s] srouteTopTargetLayerLimit set to 8
+[12/08 13:31:51     79s] End option processing: cpu: 0:00:00, real: 0:00:00, peak: 3137.00 megs.
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Reading DB technology information...
+[12/08 13:31:51     79s] Finished reading DB technology information.
+[12/08 13:31:51     79s] Reading floorplan and netlist information...
+[12/08 13:31:51     79s] Finished reading floorplan and netlist information.
+[12/08 13:31:51     79s] Read in 24 layers, 11 routing layers, 1 overlap layer
+[12/08 13:31:51     79s] Read in 2 nondefault rules, 0 used
+[12/08 13:31:51     79s] Read in 105 macros, 105 used
+[12/08 13:31:51     79s] Read in 108 components
+[12/08 13:31:51     79s]   104 core components: 104 unplaced, 0 placed, 0 fixed
+[12/08 13:31:51     79s]   4 block/ring components: 0 unplaced, 0 placed, 4 fixed
+[12/08 13:31:51     79s] Read in 53 physical pins
+[12/08 13:31:51     79s]   53 physical pins: 0 unplaced, 0 placed, 53 fixed
+[12/08 13:31:51     79s] Read in 5 blockages
+[12/08 13:31:51     79s] Read in 53 nets
+[12/08 13:31:51     79s] Read in 2 special nets, 2 routed
+[12/08 13:31:51     79s] Read in 269 terminals
+[12/08 13:31:51     79s] 2 nets selected.
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Begin power routing ...
+[12/08 13:31:51     79s]   Number of Block ports routed: 8
+[12/08 13:31:51     79s]   Number of Power Bump ports routed: 0
+[12/08 13:31:51     79s] End power routing: cpu: 0:00:00, real: 0:00:00, peak: 3137.00 megs.
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s]  Begin updating DB with routing results ...
+[12/08 13:31:51     79s]  Updating DB with 53 io pins ...
+[12/08 13:31:51     79s]  Updating DB with 0 via definition ...
+[12/08 13:31:51     79s] sroute created 8 wires.
+[12/08 13:31:51     79s] ViaGen created 180 vias, deleted 33 vias to avoid violation.
+[12/08 13:31:51     79s] +--------+----------------+----------------+
+[12/08 13:31:51     79s] |  Layer |     Created    |     Deleted    |
+[12/08 13:31:51     79s] +--------+----------------+----------------+
+[12/08 13:31:51     79s] |  Via4  |       45       |        0       |
+[12/08 13:31:51     79s] | Metal5 |        4       |       NA       |
+[12/08 13:31:51     79s] |  Via5  |       45       |        9       |
+[12/08 13:31:51     79s] |  Via6  |       45       |        9       |
+[12/08 13:31:51     79s] | Metal7 |        4       |       NA       |
+[12/08 13:31:51     79s] |  Via7  |       45       |       15       |
+[12/08 13:31:51     79s] +--------+----------------+----------------+
+[12/08 13:31:51     79s] #% End sroute (date=12/08 13:31:51, total cpu=0:00:00.2, real=0:00:00.0, peak res=1253.9M, current mem=1253.9M)
+[12/08 13:31:51     79s] <CMD> checkFPlan -reportUtil -outFile /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/check_fplan.rpt
+[12/08 13:31:51     79s] Checking routing tracks.....
+[12/08 13:31:51     79s] Checking other grids.....
+[12/08 13:31:51     79s] Checking FINFET Grid is on Manufacture Grid.....
+[12/08 13:31:51     79s] Checking core/die box is on Grid.....
+[12/08 13:31:51     79s] Checking snap rule ......
+[12/08 13:31:51     79s] Checking Row is on grid......
+[12/08 13:31:51     79s] Checking AreaIO row.....
+[12/08 13:31:51     79s] Checking row out of die ...
+[12/08 13:31:51     79s] Checking routing blockage.....
+[12/08 13:31:51     79s] Checking components.....
+[12/08 13:31:51     79s] **WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[0].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+[12/08 13:31:51     79s] **WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[1].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+[12/08 13:31:51     79s] **WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[2].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+[12/08 13:31:51     79s] **WARN: (IMPFP-10013):	Halo should be created around block u_fabric/u_sram/g_bank[3].u_macro and snapping rules are not checked since it's height is not multiple of default tech site's height.
+[12/08 13:31:51     79s] Checking IO Pads out of die...
+[12/08 13:31:51     79s] Checking constraints (guide/region/fence).....
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Checking Preroutes.....
+[12/08 13:31:51     79s] No. of regular pre-routes not on tracks : 0 
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Reporting Utilizations.....
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Core utilization  = 85.031418
+[12/08 13:31:51     79s] Effective Utilizations
+[12/08 13:31:51     79s] Processing tracks to init pin-track alignment.
+[12/08 13:31:51     79s] z: 2, totalTracks: 1
+[12/08 13:31:51     79s] z: 4, totalTracks: 1
+[12/08 13:31:51     79s] z: 6, totalTracks: 1
+[12/08 13:31:51     79s] z: 8, totalTracks: 1
+[12/08 13:31:51     79s] #spOpts: N=45 hrOri=1 hrSnap=1 rpCkHalo=4 
+[12/08 13:31:51     79s] All LLGs are deleted
+[12/08 13:31:51     79s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/08 13:31:51     79s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/08 13:31:51     79s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1680.7M, EPOCH TIME: 1796711511.376799
+[12/08 13:31:51     79s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1680.7M, EPOCH TIME: 1796711511.377145
+[12/08 13:31:51     79s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1681.7M, EPOCH TIME: 1796711511.384646
+[12/08 13:31:51     79s] Multithreaded Timing Analysis is initialized with 4 threads
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/08 13:31:51     79s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/08 13:31:51     79s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1727.2M, EPOCH TIME: 1796711511.389054
+[12/08 13:31:51     79s] Max number of tech site patterns supported in site array is 256.
+[12/08 13:31:51     79s] Core basic site is CoreSite
+[12/08 13:31:51     79s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1727.2M, EPOCH TIME: 1796711511.414952
+[12/08 13:31:51     79s] After signature check, allow fast init is false, keep pre-filter is false.
+[12/08 13:31:51     79s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[12/08 13:31:51     79s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.003, MEM:1759.2M, EPOCH TIME: 1796711511.418254
+[12/08 13:31:51     79s] Use non-trimmed site array because memory saving is not enough.
+[12/08 13:31:51     79s] SiteArray: non-trimmed site array dimensions = 184 x 1588
+[12/08 13:31:51     79s] SiteArray: use 1,650,688 bytes
+[12/08 13:31:51     79s] SiteArray: current memory after site array memory allocation 1760.8M
+[12/08 13:31:51     79s] SiteArray: FP blocked sites are writable
+[12/08 13:31:51     79s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x3dfc5bc0): Create thread pool 0x7f9515c2e568.
+[12/08 13:31:51     79s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x3dfc5bc0): 0 out of 1 thread pools are available.
+[12/08 13:31:51     79s] Estimated cell power/ground rail width = 0.160 um
+[12/08 13:31:51     79s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[12/08 13:31:51     79s] OPERPROF:     Starting RoutingBlockageFromWireViaStBox at level 3, MEM:1888.8M, EPOCH TIME: 1796711511.426226
+[12/08 13:31:51     79s] Process 9694 wires and vias for routing blockage analysis
+[12/08 13:31:51     79s] OPERPROF:     Finished RoutingBlockageFromWireViaStBox at level 3, CPU:0.020, REAL:0.006, MEM:1888.8M, EPOCH TIME: 1796711511.432369
+[12/08 13:31:51     79s] SiteArray: number of non floorplan blocked sites for llg default is 292192
+[12/08 13:31:51     79s] Atter site array init, number of instance map data is 0.
+[12/08 13:31:51     79s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.090, REAL:0.051, MEM:1888.8M, EPOCH TIME: 1796711511.439736
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] Scanning PG Shapes for Pre-Colorizing...Done.
+[12/08 13:31:51     79s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[12/08 13:31:51     79s]  Pre_CCE_Colorizing is not ON! (0:0:574:0)
+[12/08 13:31:51     79s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.090, REAL:0.064, MEM:1888.8M, EPOCH TIME: 1796711511.448435
+[12/08 13:31:51     79s] Average module density = 0.726.
+[12/08 13:31:51     79s] Density for the design = 0.726.
+[12/08 13:31:51     79s]        = stdcell_area 115975 sites (39663 um^2) / alloc_area 159712 sites (54622 um^2).
+[12/08 13:31:51     79s] Pin Density = 0.1949.
+[12/08 13:31:51     79s]             = total # of pins 56948 / total area 292192.
+[12/08 13:31:51     79s] All LLGs are deleted
+[12/08 13:31:51     79s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:236).
+[12/08 13:31:51     79s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[12/08 13:31:51     79s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1888.8M, EPOCH TIME: 1796711511.457017
+[12/08 13:31:51     79s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.001, MEM:1888.8M, EPOCH TIME: 1796711511.458089
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] *** Summary of all messages that are not suppressed in this session:
+[12/08 13:31:51     79s] Severity  ID               Count  Summary                                  
+[12/08 13:31:51     79s] WARNING   IMPFP-10013          4  Halo should be created around block %s a...
+[12/08 13:31:51     79s] *** Message Summary: 4 warning(s), 0 error(s)
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] <CMD> checkPinAssignment -outFile /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/check_pin_assignment.rpt
+[12/08 13:31:51     79s] #% Begin checkPinAssignment (date=12/08 13:31:51, mem=1274.1M)
+[12/08 13:31:51     79s] ### import design signature (2): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 via=610195162 routing_via=1
+[12/08 13:31:51     79s] Checking pins of top cell soc_top ... completed
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s] ===========================================================================================================================
+[12/08 13:31:51     79s]                                                 checkPinAssignment Summary
+[12/08 13:31:51     79s] ===========================================================================================================================
+[12/08 13:31:51     79s] Partition   | pads  | pins   | legal  | illegal | internal | internal illegal | FT     | FT illegal | constant | unplaced |
+[12/08 13:31:51     79s] ===========================================================================================================================
+[12/08 13:31:51     79s] soc_top     |     0 |     53 |     53 |       0 |        0 |                0 |      0 |          0 |        0 |        0 |
+[12/08 13:31:51     79s] ===========================================================================================================================
+[12/08 13:31:51     79s] TOTAL       |     0 |     53 |     53 |       0 |        0 |                0 |      0 |          0 |        0 |        0 |
+[12/08 13:31:51     79s] ===========================================================================================================================
+[12/08 13:31:51     79s] #% End checkPinAssignment (date=12/08 13:31:51, total cpu=0:00:00.1, real=0:00:00.0, peak res=1275.8M, current mem=1275.8M)
+[12/08 13:31:51     79s] <CMD> verify_drc -check_only special -report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_drc_special.rpt
+[12/08 13:31:51     79s] #-check_only special                     # enums={all regular special selected_net selected cell default}, default=regular+special, user setting
+[12/08 13:31:51     79s] #-check_same_via_cell true               # bool, default=false, user setting
+[12/08 13:31:51     79s] #-report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_drc_special.rpt # string, default="", user setting
+[12/08 13:31:51     79s]  *** Starting Verify DRC (MEM: 1889.8) ***
+[12/08 13:31:51     79s] 
+[12/08 13:31:51     79s]   VERIFY DRC ...... Starting Verification
+[12/08 13:31:51     79s]   VERIFY DRC ...... Initializing
+[12/08 13:31:51     79s]   VERIFY DRC ...... Deleting Existing Violations
+[12/08 13:31:51     79s]   VERIFY DRC ...... Creating Sub-Areas
+[12/08 13:31:51     79s]   VERIFY DRC ...... Using new threading
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {0.000 0.000 87.360 86.400} 1 of 16  Thread : 1
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {174.720 0.000 262.080 86.400} 3 of 16  Thread : 0
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {174.720 172.800 262.080 259.200} 11 of 16  Thread : 2
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {0.000 172.800 87.360 259.200} 9 of 16  Thread : 3
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {262.080 0.000 347.600 86.400} 4 of 16  Thread : 1
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {87.360 0.000 174.720 86.400} 2 of 16  Thread : 0
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {87.360 172.800 174.720 259.200} 10 of 16  Thread : 3
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {262.080 172.800 347.600 259.200} 12 of 16  Thread : 2
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {262.080 259.200 347.600 344.660} 16 of 16  Thread : 1
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {87.360 259.200 174.720 344.660} 14 of 16  Thread : 0
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {0.000 86.400 87.360 172.800} 5 of 16  Thread : 3
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {174.720 86.400 262.080 172.800} 7 of 16  Thread : 2
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {0.000 259.200 87.360 344.660} 13 of 16  Thread : 0
+[12/08 13:31:51     80s]  VERIFY DRC ...... Thread : 0 finished.
+[12/08 13:31:51     80s]  VERIFY DRC ...... Sub-Area: {174.720 259.200 262.080 344.660} 15 of 16  Thread : 1
+[12/08 13:31:51     80s]  VERIFY DRC ...... Thread : 1 finished.
+[12/08 13:31:51     81s]  VERIFY DRC ...... Sub-Area: {87.360 86.400 174.720 172.800} 6 of 16  Thread : 2
+[12/08 13:31:51     81s]  VERIFY DRC ...... Thread : 2 finished.
+[12/08 13:31:51     81s]  VERIFY DRC ...... Sub-Area: {262.080 86.400 347.600 172.800} 8 of 16  Thread : 3
+[12/08 13:31:51     81s]  VERIFY DRC ...... Thread : 3 finished.
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s]   Verification Complete : 0 Viols.
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s]  *** End Verify DRC (CPU: 0:00:01.1  ELAPSED TIME: 0.00  MEM: 279.1M) ***
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] <CMD> verifyConnectivity -type special -net {VDD VSS} -report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_connectivity_special.rpt
+[12/08 13:31:51     81s] VERIFY_CONNECTIVITY use new engine.
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] ******** Start: VERIFY CONNECTIVITY ********
+[12/08 13:31:51     81s] Start Time: Tue Dec  8 13:31:51 2026
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] Design Name: soc_top
+[12/08 13:31:51     81s] Database Units: 2000
+[12/08 13:31:51     81s] Design Boundary: (0.0000, 0.0000) (347.6000, 344.6600)
+[12/08 13:31:51     81s] Error Limit = 1000; Warning Limit = 50
+[12/08 13:31:51     81s] Check specified nets
+[12/08 13:31:51     81s] Use 4 pthreads
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin D of net VDD has not been placed. Please make sure instance u_fabric/u_rst/sync_reg[0] is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST83/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST82/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST81/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST80/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST79/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST78/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST77/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST76/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST75/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST74/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST73/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST72/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST71/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST70/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST69/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST68/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_uart/RC_CG_HIER_INST67/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_timer/RC_CG_HIER_INST66/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (IMPVFC-96):	Instance pin SE of net VSS has not been placed. Please make sure instance u_fabric/u_timer/RC_CG_HIER_INST65/RC_CGIC_INST is placed and rerun verifyConnectivity.
+[12/08 13:31:51     81s] **WARN: (EMS-27):	Message (IMPVFC-96) has exceeded the current message display limit of 20.
+[12/08 13:31:51     81s] To increase the message display limit, refer to the product command reference manual.
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] Begin Summary 
+[12/08 13:31:51     81s]   Found no problems or warnings.
+[12/08 13:31:51     81s] End Summary
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] End Time: Tue Dec  8 13:31:51 2026
+[12/08 13:31:51     81s] Time Elapsed: 0:00:00.0
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] ******** End: VERIFY CONNECTIVITY ********
+[12/08 13:31:51     81s]   Verification Complete : 0 Viols.  0 Wrngs.
+[12/08 13:31:51     81s]   (CPU Time: 0:00:00.0  MEM: 0.000M)
+[12/08 13:31:51     81s] 
+[12/08 13:31:51     81s] <CMD> saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc
+[12/08 13:31:51     81s] #% Begin save design ... (date=12/08 13:31:51, mem=1284.6M)
+[12/08 13:31:51     81s] % Begin Save ccopt configuration ... (date=12/08 13:31:51, mem=1284.6M)
+[12/08 13:31:52     81s] % End Save ccopt configuration ... (date=12/08 13:31:51, total cpu=0:00:00.0, real=0:00:01.0, peak res=1285.7M, current mem=1285.7M)
+[12/08 13:31:52     81s] % Begin Save netlist data ... (date=12/08 13:31:52, mem=1285.7M)
+[12/08 13:31:52     81s] Writing Binary DB to /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/vbin/soc_top.v.bin in multi-threaded mode...
+[12/08 13:31:52     81s] % End Save netlist data ... (date=12/08 13:31:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=1286.3M, current mem=1286.3M)
+[12/08 13:31:52     81s] Saving symbol-table file in separate thread ...
+[12/08 13:31:52     81s] Saving congestion map file in separate thread ...
+[12/08 13:31:52     81s] Saving congestion map file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/soc_top.route.congmap.gz ...
+[12/08 13:31:52     81s] % Begin Save AAE data ... (date=12/08 13:31:52, mem=1287.2M)
+[12/08 13:31:52     81s] Saving AAE Data ...
+[12/08 13:31:52     81s] % End Save AAE data ... (date=12/08 13:31:52, total cpu=0:00:00.0, real=0:00:00.0, peak res=1287.2M, current mem=1287.2M)
+[12/08 13:31:52     81s] Saving preference file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/gui.pref.tcl ...
+[12/08 13:31:52     81s] Saving mode setting ...
+[12/08 13:31:52     81s] Saving global file ...
+[12/08 13:31:52     81s] Saving Drc markers ...
+[12/08 13:31:52     81s] ... No Drc file written since there is no markers found.
+[12/08 13:31:52     81s] % Begin Save routing data ... (date=12/08 13:31:52, mem=1291.2M)
+[12/08 13:31:52     81s] Saving route file ...
+[12/08 13:31:52     81s] *** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1896.4M) ***
+[12/08 13:31:52     81s] % End Save routing data ... (date=12/08 13:31:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=1291.3M, current mem=1291.3M)
+[12/08 13:31:52     81s] Saving special route data file in separate thread ...
+[12/08 13:31:52     81s] Saving PG file in separate thread ...
+[12/08 13:31:52     81s] Saving placement file in separate thread ...
+[12/08 13:31:52     81s] Saving PG file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/soc_top.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on Tue Dec  8 13:31:52 2026)
+[12/08 13:31:52     81s] ** Saving stdCellPlacement_binary (version# 2) ...
+[12/08 13:31:52     81s] Save Adaptive View Pruning View Names to Binary file
+[12/08 13:31:52     81s] *** Completed savePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1943.5M) ***
+[12/08 13:31:52     81s] TAT_INFO: ::saveSpecialRoute REAL = 0 : CPU = 0 : MEM = 0.
+[12/08 13:31:53     81s] *** Completed savePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=1935.5M) ***
+[12/08 13:31:53     81s] TAT_INFO: ::savePGFile REAL = 1 : CPU = 0 : MEM = 0.
+[12/08 13:31:53     81s] TAT_INFO: ::savePlace REAL = 0 : CPU = 0 : MEM = 0.
+[12/08 13:31:53     81s] Saving property file /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat/soc_top.prop
+[12/08 13:31:53     81s] *** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1919.5M) ***
+[12/08 13:31:53     81s] TAT_INFO: ::db::saveSymbolTable REAL = 0 : CPU = 0 : MEM = 0.
+[12/08 13:31:53     81s] TAT_INFO: ::saveCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[12/08 13:31:53     81s] % Begin Save power constraints data ... (date=12/08 13:31:53, mem=1293.1M)
+[12/08 13:31:53     81s] % End Save power constraints data ... (date=12/08 13:31:53, total cpu=0:00:00.0, real=0:00:00.0, peak res=1293.2M, current mem=1293.2M)
+[12/08 13:31:53     81s] Generated self-contained design 01_floorplan_powerplan_140mhz.enc.dat
+[12/08 13:31:53     81s] #% End save design ... (date=12/08 13:31:53, total cpu=0:00:00.7, real=0:00:02.0, peak res=1321.9M, current mem=1294.3M)
+[12/08 13:31:53     81s] *** Message Summary: 0 warning(s), 0 error(s)
+[12/08 13:31:53     81s] 
+[12/08 13:34:50     93s] <CMD> win
+[12/08 13:43:28    127s] <CMD> zoomBox -17.55350 -14.82750 698.25100 359.02500
+[12/08 13:52:23    163s] <CMD> set init_top_cell soc_top
+[12/08 13:52:23    163s] <CMD> set init_verilog /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v
+[12/08 13:52:23    163s] <CMD> set init_lef_file {/home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef}
+[12/08 13:52:23    163s] <CMD> set init_mmmc_file /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+[12/08 13:52:23    163s] <CMD> set init_pwr_net VDD
+[12/08 13:52:23    163s] <CMD> set init_gnd_net VSS
+[12/08 13:52:23    163s] <CMD> init_design
+[12/08 13:52:23    163s] **ERROR: (IMPSYT-7329):	Cannot load design with init_design, after design is already in memory.  This command is skipped.
+
+[12/08 13:52:29    163s] 
+[12/08 13:52:29    163s] *** Memory Usage v#1 (Current mem = 2782.965M, initial mem = 478.109M) ***
+[12/08 13:52:29    163s] 
+[12/08 13:52:29    163s] *** Summary of all messages that are not suppressed in this session:
+[12/08 13:52:29    163s] Severity  ID               Count  Summary                                  
+[12/08 13:52:29    163s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/08 13:52:29    163s] WARNING   IMPFP-10013          4  Halo should be created around block %s a...
+[12/08 13:52:29    163s] WARNING   IMPFP-325            1  Floorplan of the design is resized. All ...
+[12/08 13:52:29    163s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[12/08 13:52:29    163s] ERROR     IMPSYT-7329          1  Cannot load design with init_design, aft...
+[12/08 13:52:29    163s] WARNING   IMPVFC-96           85  Instance pin %s of net %s has not been p...
+[12/08 13:52:29    163s] WARNING   IMPPP-149            2  Half grid on layer %s is not on manufact...
+[12/08 13:52:29    163s] WARNING   TA-976               1  Path groups asserted by the group_path c...
+[12/08 13:52:29    163s] WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+[12/08 13:52:29    163s] WARNING   TECHLIB-302          3  No function defined for cell '%s'. The c...
+[12/08 13:52:29    163s] *** Message Summary: 103 warning(s), 1 error(s)
+[12/08 13:52:29    163s] 
+[12/08 13:52:29    163s] --- Ending "Innovus" (totcpu=0:02:44, real=0:34:28, mem=2783.0M) ---

@@ -1,0 +1,12 @@
+=== CELL STATS: 01_03a_setup_0184 ===
+Total insts : 16511
+CLKBUF/INV  : 156
+DLY* cells  : 0
+DLY4X1      : 0
+DLY4X4      : 0
+DLY3X4      : 0
+DLY2X1      : 0
+DLY1X4      : 0
+BUFX3       : 52
+BUFX8       : 0
+CLKBUFX20   : 1

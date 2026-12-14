@@ -1,0 +1,19 @@
+Usage: (7.5%H 8.6%V) = (1.737e+05um 1.859e+05um) = (101577 108724)
+Overflow: 2 = 2 (0.00% H) + 0 (0.00% V)
+
+Congestion distribution:
+
+Remain	cntH		cntV
+--------------------------------------
+ -3:	1	 0.00%	0	 0.00%
+--------------------------------------
+  2:	0	 0.00%	1	 0.00%
+  3:	1	 0.00%	12	 0.03%
+  4:	0	 0.00%	10	 0.03%
+  5:	38413	99.99%	38392	99.94%
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)

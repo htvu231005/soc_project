@@ -1,0 +1,12 @@
+=== CELL STATS: 02_03b_after_hold_dly4 ===
+Total insts : 17202
+CLKBUF/INV  : 182
+DLY* cells  : 239
+DLY4X1      : 15
+DLY4X4      : 8
+DLY3X4      : 6
+DLY2X1      : 35
+DLY1X4      : 146
+BUFX3       : 342
+BUFX8       : 33
+CLKBUFX20   : 27

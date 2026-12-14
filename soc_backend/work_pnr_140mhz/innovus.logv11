@@ -1,0 +1,15 @@
+[12/10 04:04:13      0s] 
+[12/10 04:04:13      0s] Cadence Innovus(TM) Implementation System.
+[12/10 04:04:13      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/10 04:04:13      0s] 
+[12/10 04:04:13      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/10 04:04:13      0s] Options:	-execute setMultiCpuUsage -localCpu 1 
+[12/10 04:04:13      0s] Date:		Thu Dec 10 04:04:13 2026
+[12/10 04:04:13      0s] Host:		asiclab (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (2cores*70cpus*Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz 36608KB)
+[12/10 04:04:14      0s] OS:		CentOS Linux 7 (Core)
+[12/10 04:04:14      0s] 
+[12/10 04:04:14      0s] License:
+[12/10 04:04:14      0s] 		[04:04:14.445801] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+[12/10 04:04:15      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/10 04:04:15      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.

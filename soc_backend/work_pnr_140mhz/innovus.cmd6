@@ -1,0 +1,259 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Dec  9 11:59:12 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+setMultiCpuUsage -localCpu 1
+is_common_ui_mode
+restoreDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/02_placement_140mhz.enc.dat soc_top
+win
+setLayerPreference node_net -isVisible 0
+zoomBox -36.93900 5.55450 594.48300 341.19900
+zoomBox -37.74300 -4.76400 705.10650 390.11200
+zoomBox -40.02900 -12.80450 833.91150 451.75550
+zoomBox -35.65400 -11.05450 595.76800 324.59000
+zoomBox -40.46650 -116.92850 833.47400 347.63150
+zoomBox -49.95300 -294.95450 1159.65300 348.03500
+zoomBox -36.20100 -49.36750 706.64950 345.50900
+setLayerPreference densityMap -isVisible 1
+zoomBox -68.59950 -93.03850 805.34250 371.52250
+zoomBox -8.66250 -12.24750 622.76050 323.39750
+zoomBox -68.59950 -93.03850 805.34250 371.52250
+setLayerPreference densityMap -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+setLayerPreference congestH -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+setLayerPreference congestV -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+fit
+setLayerPreference node_overlay -isVisible 0
+setLayerPreference node_net -isVisible 1
+setLayerPreference pgGround -isVisible 0
+setLayerPreference pgPower -isVisible 0
+setLayerPreference power -isVisible 0
+setLayerPreference net -isVisible 0
+zoomBox -290.10850 -80.04100 652.96950 421.27050
+zoomBox -175.38700 -16.46400 505.98700 345.73350
+zoomBox -130.58350 8.36500 448.58450 316.23300
+zoomBox -228.09700 -45.67600 573.51950 380.43900
+zoomBox -175.38750 -16.46500 505.98700 345.73300
+setLayerPreference clock -isVisible 0
+setLayerPreference pgGround -isVisible 1
+setLayerPreference pgGround -isVisible 0
+setLayerPreference pgGround -isVisible 1
+setLayerPreference pgGround -isVisible 0
+setLayerPreference node_net -isVisible 1
+setLayerPreference node_net -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+fit
+setLayerPreference congChan -isVisible 0
+setLayerPreference congChan -isVisible 1
+setLayerPreference densityMap -isVisible 0
+setLayerPreference densityMap -isVisible 1
+setLayerPreference densityMap -isVisible 0
+setLayerPreference pinDensityMap -isVisible 0
+setLayerPreference timingMap -isVisible 0
+setLayerPreference metalDensityMap -isVisible 0
+setLayerPreference powerDensity -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+fit
+setLayerPreference node_net -isVisible 1
+zoomBox -232.36250 -44.73500 569.25300 381.37950
+zoomBox -172.27800 -14.51200 509.09550 347.68550
+zoomBox -232.14650 -43.50650 569.47000 382.60850
+zoomBox -173.36350 -14.58500 508.01100 347.61300
+checkPlace
+reportCongestion -overflow
+setLayerPreference node_net -isVisible 0
+zoomBox -125.05750 7.17150 454.11150 315.04000
+zoomBox -177.35900 -19.01000 504.01600 343.18800
+reportCongestion -hotSpot
+timeDesign -preCTS -drvReports
+zoomBox -295.07100 -90.61350 648.00850 410.69900
+zoomBox -175.94350 -22.15850 505.43200 340.04000
+zoomBox -233.64300 -55.56350 567.97550 370.55250
+zoomBox -123.82350 7.30550 455.34650 315.17450
+zoomBox -174.28150 -21.58050 507.09500 340.61850
+setOptMode -maxDensity 0.99
+optDesign -preCTS -drv
+zoomBox -233.78850 -54.26250 567.83100 371.85400
+zoomBox -176.52300 -21.50850 504.85350 340.69050
+checkPlace
+reportCongestion -overflow
+timeDesign -preCTS -drvReports
+setOptMode -maxDensity 0.99 -setupTargetSlack 0.300
+optDesign -preCTS -incr
+setOptMode -setupTargetSlack 0.000
+zoomBox -309.50000 -90.59400 633.58200 410.71950
+zoomBox -175.57850 -23.08250 505.79800 339.11650
+setOptMode -setupTargetSlack 0.000
+checkPlace
+timeDesign -preCTS -drvReports
+reportCongestion -overflow
+zoomBox -235.80850 -54.82450 565.81100 371.29200
+zoomBox -122.51100 5.10150 456.66000 312.97100
+zoomBox -173.64500 -23.96900 507.73250 338.23050
+zoomBox -303.31800 -102.49650 639.76550 398.81800
+zoomBox -123.22200 3.41650 455.94950 311.28650
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement_fixed/check_place.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement_fixed/congestion_place.rpt
+reportCongestion -hotSpot > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement_fixed/congestion_hotspot.rpt
+timeDesign -preCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement_fixed/prects_timing
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/02_placement_fixed_140mhz.enc
+zoomBox -175.77000 -23.81000 505.60850 338.39000
+zoomBox -123.22250 3.41650 455.94950 311.28650
+zoomBox -175.77000 -23.81000 505.60850 338.39000
+zoomBox -40.59150 46.31850 377.86100 268.75500
+zoomBox -78.55750 26.55800 413.74000 288.24850
+zoomBox -175.77150 -24.03850 505.61000 338.16300
+zoomBox -238.17150 -56.86500 563.45400 369.25450
+zoomBox -122.73250 3.86400 456.44200 311.73550
+zoomBox -238.17200 -56.86500 563.45350 369.25450
+zoomBox -122.73300 3.86400 456.44150 311.73550
+zoomBox -179.46000 -23.23950 501.92150 338.96200
+setLayerPreference node_net -isVisible 1
+setLayerPreference node_overlay -isVisible 0
+setDesignMode -process 45
+setMultiCpuUsage -localCpu 4
+set_ccopt_property buffer_cells {CLKBUFX3 CLKBUFX4 CLKBUFX8 CLKBUFX12 CLKBUFX16}
+set_ccopt_property inverter_cells {CLKINVX3 CLKINVX4 CLKINVX8 CLKINVX12 CLKINVX16}
+set_ccopt_property target_skew 0.060
+set_ccopt_property target_max_trans 0.150
+setAnalysisMode -analysisType onChipVariation -cppr both
+add_ndr -name CLK_2W2S -width_multiplier {Metal3 2 Metal4 2 Metal5 2 Metal6 2} -spacing_multiplier {Metal3 2 Metal4 2 Metal5 2 Metal6 2}
+create_route_type -name clk_trunk_rule -non_default_rule CLK_2W2S -top_preferred_layer Metal6 -bottom_preferred_layer Metal3
+set_ccopt_property route_type clk_trunk_rule -net_type trunk
+create_ccopt_clock_tree_spec -file /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_140mhz.spec
+get_ccopt_clock_trees
+ccopt_check_and_flatten_ilms_no_restore
+set_ccopt_property insertion_delay -pin u_cpu/ex_use2_reg/CK 0.143
+set_ccopt_property insertion_delay -pin u_cpu/mem_exc_reg/CK 0.300
+set_ccopt_property insertion_delay -pin u_cpu/mem_load_reg/CK 0.299
+set_ccopt_property insertion_delay -pin u_cpu/mem_store_reg/CK 0.139
+set_ccopt_property insertion_delay -pin u_cpu/mem_valid_reg/CK 0.205
+set_ccopt_property insertion_delay -pin u_cpu/mem_we_reg/CK 0.177
+set_ccopt_property insertion_delay -pin u_cpu/trap_valid_reg/CK 0.249
+set_ccopt_property insertion_delay -pin {u_cpu/ex_rs2_reg[0]/CK} 0.208
+set_ccopt_property insertion_delay -pin {u_cpu/ex_rs2_reg[1]/CK} 0.210
+set_ccopt_property insertion_delay -pin {u_cpu/ex_rs2_reg[2]/CK} 0.245
+set_ccopt_property insertion_delay -pin {u_cpu/ex_rs2_reg[3]/CK} 0.209
+set_ccopt_property insertion_delay -pin {u_cpu/ex_rs2_reg[4]/CK} 0.218
+set_ccopt_property insertion_delay -pin {u_cpu/mem_rd_reg[0]/CK} 0.292
+set_ccopt_property insertion_delay -pin {u_cpu/mem_rd_reg[1]/CK} 0.270
+set_ccopt_property insertion_delay -pin {u_cpu/mem_rd_reg[2]/CK} 0.280
+set_ccopt_property insertion_delay -pin {u_cpu/mem_rd_reg[3]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_rd_reg[4]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[16]/CK} 0.147
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[17]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[18]/CK} 0.292
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[19]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[20]/CK} 0.252
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[21]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[22]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[23]/CK} 0.294
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[24]/CK} 0.266
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[25]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[26]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[27]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[28]/CK} 0.176
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[29]/CK} 0.133
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[30]/CK} 0.164
+set_ccopt_property insertion_delay -pin {u_cpu/mem_result_reg[31]/CK} 0.161
+set_ccopt_property insertion_delay -pin {u_cpu/wb_rd_reg[0]/CK} 0.177
+set_ccopt_property insertion_delay -pin {u_cpu/wb_rd_reg[1]/CK} 0.285
+set_ccopt_property insertion_delay -pin {u_cpu/wb_rd_reg[2]/CK} 0.268
+set_ccopt_property insertion_delay -pin {u_cpu/wb_rd_reg[3]/CK} 0.300
+set_ccopt_property insertion_delay -pin {u_cpu/wb_rd_reg[4]/CK} 0.253
+set_ccopt_property cts_is_sdc_clock_root -pin clk true
+create_ccopt_clock_tree -name clk -source clk -no_skew_group
+set_ccopt_property target_max_trans_sdc -delay_corner corner_slow -early -clock_tree clk 0.100
+set_ccopt_property target_max_trans_sdc -delay_corner corner_slow -late -clock_tree clk 0.100
+set_ccopt_property clock_period -pin clk 7.143
+set_ccopt_property timing_connectivity_info {}
+create_ccopt_skew_group -name clk/func_mode -sources clk -auto_sinks
+set_ccopt_property include_source_latency -skew_group clk/func_mode true
+set_ccopt_property extracted_from_clock_name -skew_group clk/func_mode clk
+set_ccopt_property extracted_from_constraint_mode_name -skew_group clk/func_mode func_mode
+set_ccopt_property extracted_from_delay_corners -skew_group clk/func_mode {corner_slow corner_fast}
+check_ccopt_clock_tree_convergence
+get_ccopt_property auto_design_state_for_ilms
+ccopt_design
+report_ccopt_skew_groups -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_skew_groups.rpt
+report_ccopt_clock_trees -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_clock_trees.rpt
+setOptMode -maxDensity 0.99 -setupTargetSlack 0.150 -holdTargetSlack 0.020
+optDesign -postCTS -hold
+optDesign -postCTS -drv
+optDesign -postCTS -hold -incr
+optDesign -postCTS -incr
+setOptMode -setupTargetSlack 0.000 -holdTargetSlack 0.000
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/check_place_postcts.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/congestion_postcts.rpt
+timeDesign -postCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_setup
+timeDesign -postCTS -hold -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_hold
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03_cts_140mhz.enc
+zoomBox -239.98000 -54.47550 561.64550 371.64400
+zoomBox -128.01950 3.31050 451.15600 311.18250
+zoomBox -239.98050 -54.47600 561.64600 371.64400
+zoomBox -179.46100 -23.24000 501.92150 338.96200
+report_ccopt_skew_groups -summary
+report_ccopt_clock_trees -summary
+checkPlace
+reportCongestion -overflow
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold
+zoomBox -241.78850 -56.78950 559.83800 369.33050
+zoomBox -179.82300 -21.57750 501.56000 340.62500
+setLayerPreference node_net -isVisible 0
+zoomBox -11.39300 53.62800 344.29350 242.70000
+zoomBox 90.45450 98.99100 248.27500 182.88350
+zoomBox 135.64450 119.10450 205.67100 156.32850
+zoomBox 152.87300 126.77300 189.42800 146.20450
+zoomBox 161.86650 130.77600 180.94900 140.91950
+zoomBox 165.65700 132.46250 177.37600 138.69200
+zoomBox 160.01900 129.37850 186.43250 143.41900
+zoomBox 147.31250 122.42800 206.84400 154.07300
+zoomBox 109.59400 101.79500 267.44100 185.70150
+zoomBox 35.38800 45.91600 391.13750 235.02150
+zoomBox -50.01800 -62.21250 631.48750 300.05500
+zoomBox -196.22500 -357.25000 1109.32700 336.74150
+zoomBox -415.54150 -492.90500 1710.33200 637.14450
+zoomBox -192.58000 -244.78600 1112.97200 449.20550
+zoomBox -72.31550 -83.92850 729.45750 342.26950
+setOptMode -maxDensity 0.999 -setupTargetSlack 0.000 -holdTargetSlack 0.000
+optDesign -postCTS -drv
+zoomBox -242.72500 -368.23800 1293.22050 448.22350
+zoomBox -76.73050 -91.87550 725.04250 334.32250
+zoomBox -219.44550 -333.55200 1086.10850 360.44050
+zoomBox -71.31100 -75.14900 730.46300 351.04950
+zoomBox -3.34600 37.50150 575.93600 345.43000
+zoomBox -142.41600 -69.67200 967.30800 520.22350
+zoomBox -61.49450 -7.08200 740.28150 419.11750
+zoomBox -187.81900 -92.51000 1117.73950 601.48500
+zoomBox -138.36050 -60.24400 971.36450 529.65200
+zoomBox -94.91900 -37.22200 848.34700 464.18950
+zoomBox -59.52500 -23.26850 742.25100 402.93100
+setLayerPreference node_overlay -isVisible 1
+fit
+zoomBox -234.45900 -45.24050 567.15600 380.87350
+zoomBox -124.23850 8.53250 454.92850 316.40000
+zoomBox -234.45950 -45.24100 567.15600 380.87350
+zoomBox -124.23950 8.53150 454.92850 316.39950
+zoomBox -234.46100 -45.24150 567.15600 380.87350
+zoomBox -172.85750 -14.58450 508.51700 347.61350
+zoomBox -233.37650 -45.02450 568.24050 381.09050
+zoomBox -121.14950 11.28950 458.01950 319.15800
+zoomBox -169.33350 -13.35600 512.04200 348.84250
+setLayerPreference node_overlay -isVisible 0

@@ -1,0 +1,35 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Dec 14 04:32:21 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+setMultiCpuUsage -localCpu 1
+restoreDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03c_core_clean_0106.enc soc_top
+restoreDesign ../outputs/pnr_140mhz/checkpoints/03c_core_clean_0106.enc.dat/ soc_top
+setOptMode -maxDensity 0.98 -setupTargetSlack 0.050 -holdTargetSlack 0.005 -fixDrc true -drcMargin 0.020 -fixHoldAllowResizing false -fixHoldAllowSetupTnsDegrade false -holdFixingCells {DLY4X4 DLY3X4 DLY2X4 DLY1X4 DLY4X1 DLY3X1 DLY2X1 BUFX3 BUFX4 BUFX6 BUFX8}
+optDesign -postCTS -hold
+win
+setLayerPreference node_route -isVisible 0
+zoomBox 140.96100 75.94150 476.94850 254.54200
+zoomBox 212.23150 108.48600 387.61950 201.71700
+zoomBox 258.20650 127.69250 349.76100 176.36000
+zoomBox 282.20500 137.71800 329.99800 163.12350
+checkFPlan -reportUtil
+setOptMode -reset
+setEcoMode -reset
+restoreDesign ../outputs/pnr_140mhz/checkpoints/03c_core_clean_0106.enc.dat/ soc_top

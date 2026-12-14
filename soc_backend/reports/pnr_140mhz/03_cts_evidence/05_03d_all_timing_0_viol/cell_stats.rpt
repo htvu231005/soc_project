@@ -1,0 +1,12 @@
+=== CELL STATS: 05_03d_all_timing_0_viol ===
+Total insts : 17287
+CLKBUF/INV  : 156
+DLY* cells  : 313
+DLY4X1      : 71
+DLY4X4      : 0
+DLY3X4      : 0
+DLY2X1      : 61
+DLY1X4      : 139
+BUFX3       : 366
+BUFX8       : 58
+CLKBUFX20   : 1

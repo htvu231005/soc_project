@@ -1,0 +1,141 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Dec  9 03:12:32 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+setMultiCpuUsage -localCpu 1
+is_common_ui_mode
+restoreDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc.dat soc_top
+setDesignMode -process 45
+setMultiCpuUsage -localCpu 4
+setDontUse CLKBUFX2 true
+setPlaceMode -place_design_floorplan_mode false
+setPlaceMode -place_global_cong_effort high
+setPlaceMode -place_global_timing_effort high
+setPlaceMode -place_global_place_io_pins false
+place_opt_design
+setOptMode -setupTargetSlack 0.300
+optDesign -preCTS -incr
+setOptMode -setupTargetSlack 0.000
+globalNetConnect VDD -type tiehi -inst *
+globalNetConnect VSS -type tielo -inst *
+setTieHiLoMode -cell {TIEHI TIELO}
+addTieHiLo
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/check_place.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/congestion_place.rpt
+reportCongestion -hotSpot > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/congestion_hotspot.rpt
+timeDesign -preCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/prects_timing
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/02_placement_140mhz.enc
+checkPlace -verbose
+reportCongestion -overflow
+reportCongestion -hotSpot
+timeDesign -preCTS -drvReports
+win
+zoomBox 16.57150 34.31200 335.10600 319.46850
+zoomBox -40.88150 -21.24150 399.99750 373.43950
+setLayerPreference congestion -isVisible 1
+redraw
+zoomBox -77.51850 -54.65700 441.16300 409.67350
+zoomBox -40.07700 -21.34250 400.80250 373.33900
+zoomBox -77.41850 -53.65150 441.26400 410.68000
+zoomBox -39.47350 -21.14150 401.40650 373.54000
+setDrawView place
+zoomBox -79.02900 -54.15500 439.65350 410.17650
+zoomBox -39.57450 -21.04150 401.30600 373.64050
+setLayerPreference congH -isVisible 1
+setLayerPreference congV -isVisible 1
+redraw
+zoomBox -75.40600 -55.56450 443.27700 408.76750
+zoomBox -39.57450 -21.04150 401.30600 373.64050
+zoomBox -74.90250 -58.28200 443.78050 406.05000
+zoomBox -37.96400 -21.84650 402.91650 372.83550
+zoomBox -75.20450 -58.28200 443.47850 406.05000
+zoomBox -37.76250 -22.14850 403.11800 372.53350
+zoomBox -32.04100 -17.52700 550.45200 292.10850
+zoomBox -79.57450 -70.80850 605.71150 293.46850
+zoomBox -203.18500 -207.87250 745.30800 296.31750
+zoomBox -370.11100 -234.59800 942.68300 463.24300
+zoomBox -214.35800 -114.11400 734.13600 390.07650
+zoomBox -100.40200 -28.33050 584.88550 335.94750
+zoomBox -212.14250 -32.92050 736.35250 471.27050
+zoomBox -154.48000 -3.66150 651.74100 424.90100
+zoomBox -213.93950 -17.09350 734.55650 487.09800
+zoomBox -154.90850 36.29150 651.31350 464.85450
+zoomBox -283.01700 -64.44500 832.86150 528.72200
+zoomBox -215.88350 -59.21100 732.61350 444.98100
+zoomBox -105.56750 7.26350 579.72200 371.54250
+zoomBox -155.96250 -19.93400 650.26050 408.62950
+setLayerPreference densityMap -isVisible 1
+setLayerPreference densityMap -isVisible 0
+setLayerPreference pinDensityMap -isVisible 1
+setLayerPreference pinDensityMap -isVisible 0
+setLayerPreference pinDensityMap -isVisible 1
+setLayerPreference pinDensityMap -isVisible 0
+setLayerPreference timingMap -isVisible 1
+setLayerPreference timingMap -isVisible 0
+setLayerPreference timingMap -isVisible 1
+setLayerPreference timingMap -isVisible 0
+setLayerPreference timingMap -isVisible 1
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference congestH -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+setLayerPreference congestV -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+zoomBox -273.27150 -79.89150 841.93750 513.27600
+zoomBox -157.26650 -20.30650 648.47200 408.25700
+setLayerPreference node_net -isVisible 0
+setLayerPreference node_net -isVisible 1
+setLayerPreference node_net -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference routeCongest -isVisible 1
+setLayerPreference node_power -isVisible 1
+setLayerPreference node_power -isSelectable 1
+setLayerPreference node_power -isVisible 0
+setLayerPreference node_power -isVisible 1
+zoomBox -138.72300 -7.36300 546.15500 356.91650
+zoomBox -158.06700 -20.59800 647.67250 407.96600
+zoomBox -149.70400 -6.27250 535.17450 358.00700
+zoomBox -164.32100 -21.54350 641.41850 407.02050
+setLayerPreference routeCongest -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference node_track -isVisible 1
+setLayerPreference node_track -isVisible 0
+setLayerPreference densityMap -isVisible 1
+setLayerPreference pinDensityMap -isVisible 1
+setLayerPreference densityMap -isVisible 0
+setLayerPreference densityMap -isVisible 1
+setLayerPreference pinDensityMap -isVisible 0
+setLayerPreference metalDensityMap -isVisible 1
+setLayerPreference powerDensity -isVisible 1
+fit
+setLayerPreference timingMap -isVisible 0
+setLayerPreference metalDensityMap -isVisible 0
+setLayerPreference powerDensity -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference routeCongest -isVisible 1
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference groupmain_Congestion -isVisible 0
+setLayerPreference powerDensity -isVisible 1
+fit
+setLayerPreference powerDensity -isVisible 0
+setLayerPreference groupmain_Congestion -isVisible 1
+setLayerPreference densityMap -isVisible 0
+setLayerPreference densityMap -isVisible 1
+zoomBox -137.58550 10.99150 489.32900 344.44050
+zoomBox -193.10100 -17.23250 544.44550 375.06050
+zoomBox -137.91800 9.52700 488.99650 342.97600
+zoomBox -193.10100 -17.23250 544.44550 375.06050

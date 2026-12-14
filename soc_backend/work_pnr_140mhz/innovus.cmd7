@@ -1,0 +1,259 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Dec  9 13:44:38 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+#@(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+#@(#)CDS: CPE v21.19-s026
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+setMultiCpuUsage -localCpu 1
+set init_top_cell soc_top
+set init_verilog /home/s23521798/soc_project/soc_backend/outputs/synthesis/soc_top_140mhz_cg_keep_blocks_1796630925_25893/soc_top_140mhz_cg_keep_blocks.v
+set init_lef_file {/home/s23521798/PDK_GPDK45/lef/gsclib045_tech.lef /home/s23521798/soc_project/soc_backend/inputs/lef/gsclib045_macro_local.lef /home/s23521798/PDK_GPDK45/lef/sram_2k_macro.lef}
+set init_mmmc_file /home/s23521798/soc_project/soc_backend/scripts/soc_top_140mhz.view
+set init_pwr_net VDD
+set init_gnd_net VSS
+init_design
+setDesignMode -process 45
+setMultiCpuUsage -localCpu 4
+floorPlan -site CoreSite -coreMarginsBy die -r 1.0 0.77 15 15 15 15
+placeInstance {u_fabric/u_sram/g_bank[0].u_macro} 23.0 23.56 MY
+placeInstance {u_fabric/u_sram/g_bank[1].u_macro} 23.0 210.84 R180
+placeInstance {u_fabric/u_sram/g_bank[2].u_macro} 234.0 23.56 R0
+placeInstance {u_fabric/u_sram/g_bank[3].u_macro} 234.0 210.84 MX
+setInstancePlacementStatus -allHardMacros -status fixed
+addHaloToBlock 8 8 8 8 -snapToSite -allMacro
+setPinAssignMode -pinEditInBatch true
+editPin -pin clk -side LEFT -layer Metal3 -assign {0.0 162.2} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin rst_n -side LEFT -layer Metal3 -assign {0.0 182.2} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[0]} -side BOTTOM -layer Metal2 -assign {121.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[1]} -side BOTTOM -layer Metal2 -assign {123.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[2]} -side BOTTOM -layer Metal2 -assign {125.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[3]} -side BOTTOM -layer Metal2 -assign {127.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[4]} -side BOTTOM -layer Metal2 -assign {129.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[5]} -side BOTTOM -layer Metal2 -assign {131.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[6]} -side BOTTOM -layer Metal2 -assign {133.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[7]} -side BOTTOM -layer Metal2 -assign {135.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[8]} -side BOTTOM -layer Metal2 -assign {137.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[9]} -side BOTTOM -layer Metal2 -assign {139.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[10]} -side BOTTOM -layer Metal2 -assign {141.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[11]} -side BOTTOM -layer Metal2 -assign {143.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[12]} -side BOTTOM -layer Metal2 -assign {145.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[13]} -side BOTTOM -layer Metal2 -assign {147.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[14]} -side BOTTOM -layer Metal2 -assign {149.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_in[15]} -side BOTTOM -layer Metal2 -assign {151.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[0]} -side BOTTOM -layer Metal2 -assign {153.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[1]} -side BOTTOM -layer Metal2 -assign {155.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[2]} -side BOTTOM -layer Metal2 -assign {157.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[3]} -side BOTTOM -layer Metal2 -assign {159.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[4]} -side BOTTOM -layer Metal2 -assign {161.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[5]} -side BOTTOM -layer Metal2 -assign {163.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[6]} -side BOTTOM -layer Metal2 -assign {165.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[7]} -side BOTTOM -layer Metal2 -assign {167.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[8]} -side BOTTOM -layer Metal2 -assign {169.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[9]} -side BOTTOM -layer Metal2 -assign {171.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[10]} -side BOTTOM -layer Metal2 -assign {173.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[11]} -side BOTTOM -layer Metal2 -assign {175.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[12]} -side BOTTOM -layer Metal2 -assign {177.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[13]} -side BOTTOM -layer Metal2 -assign {179.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[14]} -side BOTTOM -layer Metal2 -assign {181.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_out[15]} -side BOTTOM -layer Metal2 -assign {183.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[0]} -side BOTTOM -layer Metal2 -assign {185.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[1]} -side BOTTOM -layer Metal2 -assign {187.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[2]} -side BOTTOM -layer Metal2 -assign {189.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[3]} -side BOTTOM -layer Metal2 -assign {191.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[4]} -side BOTTOM -layer Metal2 -assign {193.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[5]} -side BOTTOM -layer Metal2 -assign {195.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[6]} -side BOTTOM -layer Metal2 -assign {197.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[7]} -side BOTTOM -layer Metal2 -assign {199.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[8]} -side BOTTOM -layer Metal2 -assign {201.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[9]} -side BOTTOM -layer Metal2 -assign {203.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[10]} -side BOTTOM -layer Metal2 -assign {205.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[11]} -side BOTTOM -layer Metal2 -assign {207.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[12]} -side BOTTOM -layer Metal2 -assign {209.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[13]} -side BOTTOM -layer Metal2 -assign {211.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[14]} -side BOTTOM -layer Metal2 -assign {213.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin {gpio_oe[15]} -side BOTTOM -layer Metal2 -assign {215.5 0.0} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin uart_rx -side RIGHT -layer Metal3 -assign {337.0 157.2} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin uart_tx -side RIGHT -layer Metal3 -assign {337.0 172.2} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+editPin -pin cpu_halt -side TOP -layer Metal2 -assign {168.5 334.4} -snap TRACK -pinWidth 0.08 -pinDepth 0.50 -fixedPin 1
+setPinAssignMode -pinEditInBatch false
+clearGlobalNets
+globalNetConnect VDD -type pgpin -pin VDD -inst *
+globalNetConnect VSS -type pgpin -pin VSS -inst *
+globalNetConnect VDD -type tiehi -inst *
+globalNetConnect VSS -type tielo -inst *
+addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal7 bottom Metal7 left Metal8 right Metal8} -width 2.0 -spacing 1.0 -offset 1.5 -center 0
+setAddStripeMode -stacked_via_bottom_layer Metal7 -stacked_via_top_layer Metal8
+addStripe -nets {VDD VSS} -layer Metal8 -direction vertical -width 1.5 -spacing 1.0 -set_to_set_distance 30.0 -start_from left -start_offset 16.5 -stop_offset 10.0 -snap_wire_center_to_grid Grid
+addStripe -nets {VDD VSS} -layer Metal7 -direction horizontal -width 1.5 -spacing 1.0 -set_to_set_distance 30.0 -start_from bottom -start_offset 15.19 -stop_offset 10.0 -snap_wire_center_to_grid Grid
+sroute -connect corePin -nets {VDD VSS} -corePinTarget firstAfterRowEnd -layerChangeRange {Metal1 Metal8} -crossoverViaLayerRange {Metal1 Metal8} -targetViaLayerRange {Metal1 Metal8} -allowLayerChange 1
+sroute -connect blockPin -nets {VDD VSS} -blockPin useLef -blockPinTarget nearestTarget -layerChangeRange {Metal4 Metal8} -crossoverViaLayerRange {Metal4 Metal8} -targetViaLayerRange {Metal4 Metal8} -allowLayerChange 1 -allowJogging 1
+checkFPlan -reportUtil -outFile /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/check_fplan.rpt
+checkPinAssignment -outFile /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/check_pin_assignment.rpt
+verify_drc -check_only special -report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_drc_special.rpt
+verifyConnectivity -type special -net {VDD VSS} -report /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/01_floorplan_powerplan/verify_connectivity_special.rpt
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/01_floorplan_powerplan_140mhz.enc
+win
+checkFPlan -reportUtil
+checkPinAssignment
+verify_drc -check_only special
+verifyConnectivity -type special -net {VDD VSS}
+setDesignMode -process 45
+setMultiCpuUsage -localCpu 4
+setDontUse CLKBUFX2 true
+setPlaceMode -place_design_floorplan_mode false
+setPlaceMode -place_global_cong_effort high
+setPlaceMode -place_global_timing_effort high
+setPlaceMode -place_global_place_io_pins false
+place_opt_design
+setOptMode -setupTargetSlack 0.300
+optDesign -preCTS -incr
+setOptMode -setupTargetSlack 0.000
+globalNetConnect VDD -type tiehi -inst *
+globalNetConnect VSS -type tielo -inst *
+setTieHiLoMode -cell {TIEHI TIELO}
+addTieHiLo
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/check_place.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/congestion_place.rpt
+reportCongestion -hotSpot > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/congestion_hotspot.rpt
+timeDesign -preCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/02_placement/prects_timing
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/02_placement_140mhz.enc
+zoomBox -109.97700 -99.03350 1273.61750 636.44300
+zoomBox -92.08200 -1.42850 630.16400 382.49550
+zoomBox -223.61450 -34.17550 952.44400 590.98150
+zoomBox -82.80600 -29.81000 639.44200 354.11500
+setLayerPreference node_net -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+setLayerPreference congestH -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+setLayerPreference congestV -color {#000066 #0000c9 #0053ff #00fcfa #00a953 #53a900 #f9fc00 #ff5300 #ff5858 #ffffff}
+fit
+setLayerPreference node_overlay -isVisible 0
+zoomBox -301.51600 -80.48850 656.25450 428.63300
+zoomBox -87.49050 25.23250 412.47250 290.99750
+zoomBox -239.17950 -52.02900 574.92850 380.72600
+zoomBox -180.21400 -21.99550 511.77750 345.84600
+checkPlace
+reportCongestion -overflow
+reportCongestion -hotSpot
+timeDesign -preCTS -drvReports
+zoomBox -242.48400 -55.18650 571.62400 377.56850
+zoomBox -180.21450 -21.99600 511.77750 345.84600
+zoomBox -242.48500 -55.18700 571.62400 377.56850
+zoomBox -180.21500 -21.99600 511.77750 345.84600
+setDesignMode -process 45
+setMultiCpuUsage -localCpu 4
+set_ccopt_property buffer_cells {CLKBUFX3 CLKBUFX4 CLKBUFX8 CLKBUFX12 CLKBUFX16}
+set_ccopt_property inverter_cells {CLKINVX3 CLKINVX4 CLKINVX8 CLKINVX12 CLKINVX16}
+set_ccopt_property target_skew 0.060
+set_ccopt_property target_max_trans 0.150
+setAnalysisMode -analysisType onChipVariation -cppr both
+add_ndr -name CLK_2W2S -width_multiplier {Metal3 2 Metal4 2 Metal5 2 Metal6 2} -spacing_multiplier {Metal3 2 Metal4 2 Metal5 2 Metal6 2}
+create_route_type -name clk_trunk_rule -non_default_rule CLK_2W2S -top_preferred_layer Metal6 -bottom_preferred_layer Metal3
+set_ccopt_property route_type clk_trunk_rule -net_type trunk
+create_ccopt_clock_tree_spec -file /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_140mhz.spec
+get_ccopt_clock_trees
+ccopt_check_and_flatten_ilms_no_restore
+set_ccopt_property cts_is_sdc_clock_root -pin clk true
+create_ccopt_clock_tree -name clk -source clk -no_skew_group
+set_ccopt_property target_max_trans_sdc -delay_corner corner_slow -early -clock_tree clk 0.100
+set_ccopt_property target_max_trans_sdc -delay_corner corner_slow -late -clock_tree clk 0.100
+set_ccopt_property clock_period -pin clk 7.143
+set_ccopt_property timing_connectivity_info {}
+create_ccopt_skew_group -name clk/func_mode -sources clk -auto_sinks
+set_ccopt_property include_source_latency -skew_group clk/func_mode true
+set_ccopt_property extracted_from_clock_name -skew_group clk/func_mode clk
+set_ccopt_property extracted_from_constraint_mode_name -skew_group clk/func_mode func_mode
+set_ccopt_property extracted_from_delay_corners -skew_group clk/func_mode {corner_slow corner_fast}
+check_ccopt_clock_tree_convergence
+get_ccopt_property auto_design_state_for_ilms
+ccopt_design
+report_ccopt_skew_groups -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_skew_groups.rpt
+report_ccopt_clock_trees -summary > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/ccopt_clock_trees.rpt
+setOptMode -maxDensity 0.99 -setupTargetSlack 0.150 -holdTargetSlack 0.020
+optDesign -postCTS -drv
+optDesign -postCTS -hold
+optDesign -postCTS -hold -incr
+optDesign -postCTS -incr
+setOptMode -setupTargetSlack 0.000 -holdTargetSlack 0.000
+checkPlace /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/check_place_postcts.rpt
+reportCongestion -overflow > /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/congestion_postcts.rpt
+timeDesign -postCTS -drvReports -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_setup
+timeDesign -postCTS -hold -outDir /home/s23521798/soc_project/soc_backend/reports/pnr_140mhz/03_cts/postcts_hold
+saveDesign /home/s23521798/soc_project/soc_backend/outputs/pnr_140mhz/checkpoints/03_cts_140mhz.enc
+zoomBox -241.67700 -55.40750 572.43200 377.34800
+setLayerPreference node_overlay -isVisible 1
+fit
+setLayerPreference node_overlay -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+fit
+report_ccopt_skew_groups -summary
+report_ccopt_clock_trees -summary
+checkPlace
+reportCongestion -overflow
+timeDesign -postCTS -drvReports
+timeDesign -postCTS -hold
+setOptMode -maxDensity 0.96 -setupTargetSlack 0.050 -holdTargetSlack 0.010
+optDesign -postCTS -drv
+optDesign -postCTS -hold
+setLayerPreference node_overlay -isVisible 0
+setLayerPreference node_overlay -isVisible 1
+fit
+setMultiCpuUsage -localCpu 4
+globalNetConnect VDD -type pgpin -pin VDD -inst *
+globalNetConnect VSS -type pgpin -pin VSS -inst *
+setAnalysisMode -analysisType onChipVariation -cppr both
+setNanoRouteMode -quiet -routeWithTimingDriven true
+setNanoRouteMode -quiet -routeWithSiDriven true
+setNanoRouteMode -quiet -routeSiEffort high
+setNanoRouteMode -quiet -drouteFixAntenna true
+setNanoRouteMode -quiet -drouteEndIteration 15
+routeDesign
+setOptMode -maxDensity 0.99 -setupTargetSlack 0.000 -holdTargetSlack 0.000
+optDesign -postRoute
+optDesign -postRoute -hold
+optDesign -postRoute -drv
+optDesign -postRoute -hold
+ecoRoute -fix_drc
+addFiller -cell {FILL64 FILL32 FILL16 FILL8 FILL4 FILL2 FILL1} -prefix FILLER
+globalNetConnect VDD -type pgpin -pin VDD -inst *
+globalNetConnect VSS -type pgpin -pin VSS -inst *
+ecoRoute -fix_drc
+verify_drc
+verifyConnectivity -type all
+verifyProcessAntenna -report /tmp/route140_trial_118611/antenna.rpt
+timeDesign -postRoute -drvReports -outDir /tmp/route140_trial_118611/postroute_setup
+timeDesign -postRoute -hold -outDir /tmp/route140_trial_118611/postroute_hold
+report_area
+report_power
+verify_drc
+verifyConnectivity -type all
+verifyProcessAntenna
+timeDesign -postRoute -drvReports
+timeDesign -postRoute -hold
+report_area
+report_power
+zoomBox -235.79900 -44.84400 578.30550 387.90900
+zoomBox -127.66450 7.45700 460.52600 320.12100
+zoomBox -177.34800 -16.57350 514.64100 351.26650
+setLayerPreference node_overlay -isVisible 0
+deleteFiller -prefix FILLER
+setOptMode -maxDensity 0.99 -setupTargetSlack 0.000 -holdTargetSlack 0.000
+optDesign -postRoute -drv
+optDesign -postRoute -hold
+ecoRoute -fix_drc
+addFiller -cell {FILL64 FILL32 FILL16 FILL8 FILL4 FILL2 FILL1} -prefix FILLER
+globalNetConnect VDD -type pgpin -pin VDD -inst *
+globalNetConnect VSS -type pgpin -pin VSS -inst *

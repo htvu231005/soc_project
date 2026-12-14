@@ -1,0 +1,12 @@
+=== CELL STATS: 04_03c_core_clean_0106 ===
+Total insts : 17198
+CLKBUF/INV  : 181
+DLY* cells  : 227
+DLY4X1      : 16
+DLY4X4      : 0
+DLY3X4      : 0
+DLY2X1      : 30
+DLY1X4      : 139
+BUFX3       : 363
+BUFX8       : 33
+CLKBUFX20   : 26

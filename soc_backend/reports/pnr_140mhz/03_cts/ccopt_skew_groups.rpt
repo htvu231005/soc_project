@@ -1,0 +1,78 @@
+Ignoring AAE DB Resetting ...
+Updating timing graph...
+  
+  Leaving CCOpt scope - BuildTimeGraph...
+AAE_INFO: opIsDesignInPostRouteState() is 0
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: soc_top
+# Design Mode: 45nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2276.42)
+*** Calculating scaling factor for lib_slow libraries using the default operating condition of each library.
+Total number of fetched objects 18505
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+End delay calculation. (MEM=2328.64 CPU=0:00:02.4 REAL=0:00:03.0)
+End delay calculation (fullDC). (MEM=2328.64 CPU=0:00:03.0 REAL=0:00:03.0)
+  Leaving CCOpt scope - BuildTimeGraph done. (took cpu=0:00:03.7 real=0:00:03.7)
+Updating timing graph done.
+Updating latch analysis...
+  Leaving CCOpt scope - Updating latch analysis...
+  Leaving CCOpt scope - Updating latch analysis done. (took cpu=0:00:00.5 real=0:00:00.5)
+Updating latch analysis done.
+Clock tree timing engine global stage delay update for corner_slow:setup.early...
+Clock tree timing engine global stage delay update for corner_slow:setup.early done. (took cpu=0:00:00.2 real=0:00:00.2)
+Clock tree timing engine global stage delay update for corner_slow:setup.late...
+Clock tree timing engine global stage delay update for corner_slow:setup.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for corner_fast:hold.early...
+Clock tree timing engine global stage delay update for corner_fast:hold.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for corner_fast:hold.late...
+Clock tree timing engine global stage delay update for corner_fast:hold.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+
+Skew Group Structure:
+=====================
+
+--------------------------------------------------------------------
+Skew Group       Sources    Constrained Sinks    Unconstrained Sinks
+--------------------------------------------------------------------
+clk/func_mode       1             2816                    0
+--------------------------------------------------------------------
+
+Skew Group Summary:
+===================
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Timing Corner              Skew Group       ID Target    Min ID    Max ID    Avg ID    Std.Dev. ID    Skew Target Type    Skew Target    Skew     Skew window occupancy
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+corner_slow:setup.early    clk/func_mode        -        0.387     0.471     0.440        0.016       ignored                  -         0.085              -
+corner_slow:setup.late     clk/func_mode    none         0.387     0.472     0.441        0.016       explicit            *0.060         0.085    95.5% {0.422, 0.472}
+corner_fast:hold.early     clk/func_mode        -        0.095     0.135     0.122        0.007       ignored                  -         0.040              -
+corner_fast:hold.late      clk/func_mode        -        0.096     0.136     0.123        0.007       ignored                  -         0.041              -
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+* - indicates that target was not met.
+
+Skew Group Min/Max path pins:
+=============================
+
+--------------------------------------------------------------------------------
+Timing Corner              Skew Group       Min ID    PathID    Max ID    PathID
+--------------------------------------------------------------------------------
+corner_slow:setup.early    clk/func_mode    0.387       -       0.471       -
+-    min u_fabric/u_apb/s_axil_bresp_reg[1]/CK
+-    max u_cpu/ex_pc_reg[31]/CK
+corner_slow:setup.late     clk/func_mode    0.387       -       0.472       -
+-    min u_fabric/u_apb/s_axil_bresp_reg[1]/CK
+-    max u_cpu/ex_pc_reg[31]/CK
+corner_fast:hold.early     clk/func_mode    0.095       -       0.135       -
+-    min u_fabric/u_accel/t_reg[3]/CK
+-    max u_cpu/ex_pc_reg[29]/CK
+corner_fast:hold.late      clk/func_mode    0.096       -       0.136       -
+-    min u_fabric/u_accel/t_reg[3]/CK
+-    max u_cpu/ex_pc_reg[31]/CK
+--------------------------------------------------------------------------------
+
+
